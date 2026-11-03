@@ -1,0 +1,1416 @@
+{
+  "modules": [
+    {
+      "id": "r1",
+      "title": "Ryzyko: od zagrożenia do oceny",
+      "subtitle": "Składniki ryzyka, dane i przejście od analizy do decyzji",
+      "minutes": 5,
+      "pages": [
+        121,
+        123,
+        124,
+        125,
+        127,
+        129,
+        134,
+        137,
+        143,
+        145
+      ],
+      "sections": [
+        {
+          "title": "Zagrożenie, narażenie i ryzyko",
+          "body": "<p><strong>Zagrożenie</strong> jest potencjalnym źródłem szkody, np. ruchem nieosłoniętej przekładni. <strong>Sytuacja zagrożenia</strong> oznacza narażenie człowieka na to źródło. Pochwycenie rękawa jest niebezpiecznym zdarzeniem, a uraz dłoni możliwą szkodą.</p><p><strong>Ryzyko zawodowe</strong> łączy prawdopodobieństwo szkody i ciężkość jej skutków. Czas narażenia wpływa na prawdopodobieństwo, ale procent zmiany spędzony w zagrożeniu nie jest procentowym prawdopodobieństwem szkody. Porównania wymagają jednakowego okresu odniesienia.</p>"
+        },
+        {
+          "title": "Opisywanie i porównywanie ryzyka",
+          "body": "<p>Opis <strong>jakościowy</strong> wyraża składniki słowami, np. „mało prawdopodobne, ciężkie następstwa”. Opis ilościowy wykorzystuje liczby. Większe prawdopodobieństwo przy takich samych skutkach oznacza większe ryzyko. Gdy jeden składnik rośnie, a drugi maleje, do uporządkowania wyników potrzebna jest przyjęta metoda.</p><p>Skutki finansowe i ryzyko dla zdrowia wymagają odrębnej oceny. Otrzymane odszkodowanie może zmniejszyć stratę firmy, ale samo nie ogranicza prawdopodobieństwa ani ciężkości urazu.</p>"
+        },
+        {
+          "title": "Od informacji do działania",
+          "body": "<ol><li>Zbierz dane o pracy, ludziach i warunkach.</li><li><strong>Zidentyfikuj zagrożenia:</strong> rozpoznaj je, opisz i zapisz.</li><li><strong>Oszacuj ryzyko:</strong> określ prawdopodobieństwo i ciężkość szkody.</li><li><strong>Wyznacz dopuszczalność:</strong> porównaj wynik z odpowiednim kryterium.</li></ol><p>Pierwsze trzy etapy tworzą <strong>analizę ryzyka</strong>. Ocena obejmuje również wyznaczenie dopuszczalności. Następnie planuje się i wdraża potrzebne zabezpieczenia, sprawdza ich skuteczność oraz okresowo i po istotnych zmianach ponawia ocenę.</p>"
+        },
+        {
+          "title": "Dane i obowiązki",
+          "body": "<p>Źródłami danych są zakresy zadań, instrukcje, informacje producentów, pomiary środowiska pracy, obserwacje oraz dokumentacja wypadków i chorób. <strong>Chronometraż</strong> mierzy czas czynności. Łączny czas powtarzalnego narażenia to liczba powtórzeń razy czas jednego narażenia.</p><p>Pomiary muszą odpowiadać rzeczywistym warunkom i miejscom pracy. Parametr emisji maszyny podany dla biegu jałowego nie zastępuje pomiaru narażenia operatora podczas pracy pod obciążeniem. Czas przy maszynie trzeba odróżnić od czasu całej zmiany.</p><p>Pracodawca ocenia i dokumentuje ryzyko, stosuje profilaktykę oraz informuje pracowników o ryzyku i ochronie. Pomoc eksperta nie przenosi odpowiedzialności pracodawcy.</p>"
+        }
+      ],
+      "takeaways": [
+        "Ryzyko łączy prawdopodobieństwo szkody z ciężkością jej skutków.",
+        "Analiza obejmuje dane, identyfikację i szacowanie; ocena dodaje dopuszczalność.",
+        "Pomiary i chronometraż powinny opisywać rzeczywistą pracę."
+      ],
+      "trap": "Udział czasu narażenia w zmianie roboczej nie jest prawdopodobieństwem szkody.",
+      "abstract": "Ryzyko łączy prawdopodobieństwo szkody z ciężkością jej skutków. Ocena wymaga danych o rzeczywistej pracy, rozpoznania zagrożeń, oszacowania ryzyka i sprawdzenia jego dopuszczalności. Wynik służy doborowi zabezpieczeń i kontroli ich skuteczności.",
+      "references": [
+        {
+          "title": "CIOP-PIB: pojęcia związane z zagrożeniami mechanicznymi",
+          "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P30001831335539182278&html_klucz=19558&html_klucz_spis=&html_tresc_id=23439&html_tresc_root_id=23438"
+        },
+        {
+          "title": "PIP: ocena ryzyka zawodowego",
+          "url": "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego"
+        },
+        {
+          "title": "CIOP-PIB: oszacowanie ryzyka zawodowego",
+          "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P66400571381697553397993&html_klucz=98765&html_tresc_id=300015109&html_tresc_root_id=300015104"
+        },
+        {
+          "title": "MRPiPS: prawa i obowiązki BHP pracodawcy",
+          "url": "https://www.gov.pl/web/rodzina/informacje-dla-pracodawcy-BHP"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Metody i macierz ryzyka",
+      "subtitle": "HAZOP, drzewa błędów i porównywanie ryzyka",
+      "minutes": 6,
+      "pages": [
+        123,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "abstract": "Ryzyko zależy od ciężkości możliwej szkody i prawdopodobieństwa jej wystąpienia. HAZOP pomaga znaleźć odchylenia procesu, a FTA porządkuje ich przyczyny, macierz lub rachunek liczbowy pozwalają następnie oszacować ryzyko.",
+      "sections": [
+        {
+          "title": "Identyfikacja zagrożeń",
+          "body": "<p><strong>Lista kontrolna</strong> prowadzi przez pytania o znane zagrożenia. <strong>HAZOP</strong> systematycznie bada odchylenia od zamierzonego działania procesu, ich przyczyny i skutki.</p><table><thead><tr><th>Hasło</th><th>Przykład odchylenia</th></tr></thead><tbody><tr><td>Brak</td><td>Zanik zasilania</td></tr><tr><td>Więcej / mniej</td><td>Zwiększony / zmniejszony przepływ</td></tr><tr><td>Odwrotnie</td><td>Przepływ wsteczny</td></tr><tr><td>Inaczej niż</td><td>Inny gaz zamiast zaplanowanego</td></tr></tbody></table><p>Zabezpieczenie trzeba powiązać z konkretnym odchyleniem. Czujnik nadmiernego przepływu nie musi wykrywać przepływu wstecznego.</p>"
+        },
+        {
+          "title": "Dobór metody",
+          "body": "<p><strong>Opis jakościowy</strong> używa kategorii słownych, np. „mało prawdopodobne, duża szkoda”. Metody <strong>wskaźnikowe</strong>, np. Risk Score, łączą punktowe oceny czynników. Punkty nie są bezpośrednio prawdopodobieństwem.</p><p><strong>FTA – drzewo błędów</strong> – rozpoczyna się od określonego niepożądanego skutku i szuka prowadzących do niego zdarzeń oraz ich kombinacji. Daje wyniki jakościowe. Po uzupełnieniu danych pozwala też obliczać prawdopodobieństwo. Gdy dana droga do szkody wymaga dwóch zdarzeń jednocześnie, zapobieżenie jednemu z nich przerywa tę drogę.</p>"
+        },
+        {
+          "title": "Obliczanie i porównywanie strat",
+          "body": "<p>Jeżeli strata wynosi <strong>S</strong> z prawdopodobieństwem <strong>p</strong>, a w pozostałych przypadkach zero, jej <strong>wartość oczekiwana = p × S</strong>. Dla p = 0,66 i S = 160 000 zł otrzymujemy 105 600 zł.</p><p>Porównuj warianty w tym samym okresie. Osobno oblicz wynik każdego, następnie różnicę. Mniejsze prawdopodobieństwo nie gwarantuje mniejszej oczekiwanej straty, jeżeli możliwy skutek jest większy.</p>"
+        },
+        {
+          "title": "Macierz i klasy szkód",
+          "body": "<p>Macierz łączy prawdopodobieństwo z ciężkością szkody. Przykładowa macierz 3 × 3 przypisuje pięć poziomów ryzyka:</p><table><thead><tr><th>Prawdopodobieństwo / szkoda</th><th>Mała</th><th>Średnia</th><th>Duża</th></tr></thead><tbody><tr><td>Mało prawdopodobne</td><td>Bardzo małe</td><td>Małe</td><td>Średnie</td></tr><tr><td>Prawdopodobne</td><td>Małe</td><td>Średnie</td><td>Duże</td></tr><tr><td>Wysoce prawdopodobne</td><td>Średnie</td><td>Duże</td><td>Bardzo duże</td></tr></tbody></table><p>Pomocnicza klasyfikacja szkód: <strong>W1</strong> – niezdolność do pracy do 28 dni, <strong>W2</strong> – od 29 dni bez trwałej niepełnosprawności, <strong>W3</strong> – trwała niepełnosprawność, <strong>W4</strong> – śmierć jednej osoby, <strong>W5</strong> – śmierć kilku osób. W1 oznacza małą, W2 średnią, a W3–W5 dużą szkodliwość.</p><p>Prawdopodobieństwo ocenia się odrębnie. Ograniczenie częstości zdarzenia nie musi zmieniać ciężkości jego możliwych następstw.</p>"
+        }
+      ],
+      "takeaways": [
+        "HAZOP bada odchylenia, zabezpieczenie musi odpowiadać konkretnemu zagrożeniu.",
+        "FTA służy analizie jakościowej i, przy odpowiednich danych, ilościowej.",
+        "W macierzy uwzględnia się jednocześnie prawdopodobieństwo i ciężkość szkody."
+      ],
+      "trap": "Jedna kategoria ciężkości może obejmować różne skutki. Sama ciężkość szkody nie wyznacza poziomu ryzyka.",
+      "references": [
+        {
+          "title": "NASA – Fault Tree Handbook with Aerospace Applications, rozdziały 1.2–1.3",
+          "url": "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf"
+        },
+        {
+          "title": "NASA-STD-8729.1A – zastosowania jakościowe i ilościowe FTA, tabela metod",
+          "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/A/0/nasa-std-87291a.pdf"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Dopuszczalność i ograniczanie ryzyka",
+      "subtitle": "Kiedy można pracować i co poprawiać najpierw",
+      "minutes": 5,
+      "pages": [
+        134,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145
+      ],
+      "sections": [
+        {
+          "title": "Poziom ryzyka a decyzja o pracy",
+          "body": "<p>W pięciostopniowej skali PN-N-18002 <strong>duże i bardzo duże ryzyko są niedopuszczalne</strong>. Pozostałe poziomy są dopuszczalne, lecz mogą wymagać dalszego ograniczania.</p><table><thead><tr><th>Ryzyko</th><th>Działanie</th></tr></thead><tbody><tr><td>Bardzo duże</td><td>Nie rozpoczynać ani nie kontynuować pracy przed obniżeniem ryzyka do poziomu dopuszczalnego.</td></tr><tr><td>Duże</td><td>Przy pracy trwającej podjąć działania natychmiast. Planowanej pracy nie zaczynać przed obniżeniem ryzyka do poziomu dopuszczalnego.</td></tr><tr><td>Średnie</td><td>Zaplanować i podjąć działania zmniejszające ryzyko.</td></tr><tr><td>Małe</td><td>Rozważyć dalsze zmniejszenie lub zapewnić utrzymanie ryzyka co najwyżej na obecnym poziomie.</td></tr><tr><td>Bardzo małe</td><td>Dodatkowe działania zmniejszające ryzyko nie są konieczne.</td></tr></tbody></table><p>W skali trójstopniowej małe i średnie ryzyko są dopuszczalne, a duże jest niedopuszczalne. <strong>Poprawa wyniku nie wystarcza:</strong> spadek z bardzo dużego do dużego nadal pozostawia ryzyko niedopuszczalne.</p>"
+        },
+        {
+          "title": "Kolejność ograniczania zagrożeń",
+          "body": "<ol><li><strong>Eliminacja:</strong> zmiana technologii usuwa dane zagrożenie, np. rezygnacja z niebezpiecznego reagenta.</li><li><strong>Ochrona zbiorowa:</strong> zabezpieczenie oddziela ludzi od istniejącego zagrożenia, np. osłona maszyny, zamknięcie instalacji lub odciąg pyłu u źródła.</li><li><strong>Organizacja i procedury:</strong> ograniczenie dostępu, czasu narażenia, instrukcje pracy.</li><li><strong>Ochrona indywidualna:</strong> wyposażenie noszone przez pracownika, np. okulary, rękawice i ochronniki słuchu.</li></ol><p>Jeśli eliminacja jest niemożliwa, pierwszeństwo ma ochrona zbiorowa. Osłona ogranicza kontakt z zagrożeniem, ale nie usuwa jego źródła. Różne zabezpieczenia mogą się uzupełniać.</p>"
+        },
+        {
+          "title": "ALARP, GAMAB i MEM",
+          "body": "<p><strong>ALARP</strong> oznacza ograniczanie ryzyka tak dalece, jak jest to racjonalnie wykonalne. Rozróżnia się ryzyko nieakceptowalne, tolerowalne pod warunkiem takiego ograniczania oraz akceptowalne. Samo znalezienie się w strefie tolerowalnej nie kończy działań.</p><p><strong>GAMAB:</strong> nowy system powinien być co najmniej tak bezpieczny jak porównywalny system istniejący. Porównanie obejmuje cały system, prawdopodobieństwo i ciężkość szkód. Sama liczba zdarzeń lub zabezpieczeń nie wystarcza.</p><p><strong>MEM (Minimum Endogenous Mortality, minimalna śmiertelność endogenna):</strong> dopuszczalne indywidualne ryzyko śmierci powodowane przez system techniczny wyznacza się na podstawie minimalnej śmiertelności z przyczyn naturalnych. Ryzyko dodawane przez system powinno być na tyle małe, aby nie zwiększało znacząco tej wartości odniesienia.</p>"
+        },
+        {
+          "title": "Sprawdzenie skuteczności i dalsza ocena",
+          "body": "<p>Ocena obejmuje zebranie informacji, identyfikację zagrożeń, oszacowanie ryzyka i wyznaczenie jego dopuszczalności. Trzeba uwzględnić wszystkie wykonywane czynności, również czyszczenie i konserwację. Gdy potrzebne są działania, przygotowuje się i realizuje plan, a następnie sprawdza wynik. Ryzyko pozostające po zastosowaniu zabezpieczeń to <strong>ryzyko resztkowe</strong>.</p><p>Skuteczność ocenia się na podstawie działania zabezpieczenia i rzeczywistego narażenia, np. porównania pomiarów przed i po zmianie. Ocenę powtarza się okresowo i po zmianach wpływających na ryzyko. Pracownik powinien znać zagrożenia, poziom ryzyka oraz sposoby ochrony.</p><p>Wyniki służą też analizie ekonomicznych skutków zagrożeń. Przy porównywaniu wariantów można uwzględniać koszty zabezpieczeń i przewidywane straty. Niższy koszt nie uzasadnia rozpoczęcia pracy przy ryzyku niedopuszczalnym.</p>"
+        }
+      ],
+      "takeaways": [
+        "Duże i bardzo duże ryzyko są niedopuszczalne w skali pięciostopniowej PN-N-18002.",
+        "Średnie ryzyko jest dopuszczalne, ale zaleca się działania zmniejszające.",
+        "Eliminacja, ochrona zbiorowa, organizacja, ochrona indywidualna."
+      ],
+      "trap": "Spadek ryzyka nie dowodzi jeszcze jego dopuszczalności. Liczy się poziom pozostały po wdrożeniu zabezpieczeń.",
+      "abstract": "Ryzyko dopuszczalne nadal wymaga kontroli. Zagrożenia ogranicza się najpierw u źródła, potem przez ochronę zbiorową, organizację pracy i ochronę indywidualną. Po zmianach trzeba sprawdzić skuteczność zabezpieczeń i ponownie ocenić ryzyko.",
+      "references": [
+        {
+          "title": "CIOP-PIB: działania wynikające z oceny ryzyka zawodowego",
+          "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P640019441340266433694&html_klucz=28690&html_tresc_id=28723&html_tresc_root_id=28690"
+        },
+        {
+          "title": "PIP: ocena ryzyka zawodowego",
+          "url": "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego"
+        },
+        {
+          "title": "VTT: Comparison of Risk Criteria in Safety-Critical Industries",
+          "url": "https://publications.vtt.fi/julkaisut/muut/2010/PSAM10_paper_17_1.pdf"
+        },
+        {
+          "title": "Maritime and Coastguard Agency: ALARP i strefy tolerowania ryzyka",
+          "url": "https://www.gov.uk/government/publications/a-guide-to-good-practice-on-port-marine-operations/a-guide-to-good-practice-on-port-and-marine-facilities"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "title": "Pierwsza pomoc",
+      "subtitle": "Rozpoznanie zatrzymania krążenia i RKO dorosłego",
+      "minutes": 4,
+      "pages": [
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "abstract": "Brak reakcji wymaga natychmiastowego telefonu pod 112 lub 999. Jeśli dorosły nie oddycha prawidłowo, rozpocznij RKO: 100–120 uciśnięć/min na głębokość 5–6 cm, w proporcji 30:2, gdy umiesz wykonywać oddechy, i jak najszybciej użyj AED.",
+      "sections": [
+        {
+          "title": "Rozpoznanie i wezwanie pomocy",
+          "body": "<p>Sprawdź bezpieczeństwo miejsca i reakcję poszkodowanego. <strong>Nie reaguje: dzwoń 112 lub 999, włącz głośnik.</strong> 112 to ogólny numer alarmowy, a 999 to pogotowie. W trakcie łączenia udrożnij drogi oddechowe przez odchylenie głowy i uniesienie brody. Oceń oddech przez najwyżej 10 sekund: obserwuj klatkę piersiową, słuchaj i wyczuwaj wydychane powietrze.</p><p><strong>Brak reakcji i brak prawidłowego oddechu oznaczają konieczność RKO.</strong> Pojedyncze, nieregularne westchnięcia to oddech agonalny. Świadek zdarzenia nie sprawdza tętna przed rozpoczęciem uciskania. Podaj dyspozytorowi miejsce, opis zdarzenia, stan osoby i udzielaną pomoc. Wykonuj jego polecenia.</p>"
+        },
+        {
+          "title": "Uciskanie i oddechy",
+          "body": "<p><strong>RKO to resuscytacja krążeniowo-oddechowa.</strong> Ułóż nasadę dłoni na dolnej połowie mostka, drugą dłoń na pierwszej. Wyprostuj łokcie i ustaw barki nad klatką. Uciskaj <strong>100–120 razy/min, na głębokość 5–6 cm</strong>. Po każdym ucisku pozwól klatce w pełni wrócić do położenia wyjściowego. Ogranicz przerwy. Nie poprzedzaj RKO uderzeniem pięścią w mostek.</p><p>Jeśli jesteś przeszkolony i możesz wykonywać oddechy, stosuj <strong>30 uciśnięć i 2 oddechy</strong>, także przy dwóch ratownikach. Każdy oddech powinien trwać około sekundy i unieść klatkę. Po najwyżej dwóch próbach wróć do uciskania, nawet gdy oddechy były nieskuteczne. Przerwa na oddechy nie powinna przekroczyć 10 sekund. Usuwaj z ust tylko widoczne, dostępne ciało obce. Nie szukaj go palcem na ślepo. Jeśli nie potrafisz wykonać oddechów, prowadź same uciski.</p>"
+        },
+        {
+          "title": "AED i kontynuowanie pomocy",
+          "body": "<p><strong>AED to automatyczny defibrylator zewnętrzny.</strong> Poproś inną osobę o jego przyniesienie. Włącz urządzenie, przyklej elektrody zgodnie z rysunkami i wykonuj komunikaty. Jeśli pomagacie we dwoje, uciskaj podczas przyklejania elektrod. <strong>Podczas analizy rytmu i wyładowania nikt nie dotyka poszkodowanego.</strong> Po wyładowaniu lub komunikacie, że wyładowanie nie jest zalecane, od razu wznów RKO zgodnie z poleceniami AED. Brak wskazań do wyładowania nie oznacza powrotu krążenia.</p><p>Kontynuuj do przejęcia działań przez profesjonalną pomoc, polecenia zakończenia RKO lub wyczerpania uniemożliwiającego dalsze działanie. Jeśli osoba zacznie świadomie reagować lub prawidłowo oddychać, przerwij uciski i ponownie oceń jej stan. Sam upływ czasu ani przyjazd karetki nie wystarczają do przerwania RKO.</p>"
+        },
+        {
+          "title": "Znaczenie ABC",
+          "body": "<p><strong>A – Airway:</strong> drożność dróg oddechowych. <strong>B – Breathing:</strong> oddychanie. <strong>C – Circulation:</strong> krążenie. Odchylenie głowy z uniesieniem brody dotyczy A, ocena oddechu i wentylacja – B, a uciskanie klatki wspomaga C.</p>"
+        }
+      ],
+      "takeaways": [
+        "Brak reakcji: 112/999. Brak prawidłowego oddechu: RKO.",
+        "Dorosły: 100–120/min i 5–6 cm. Z oddechami: 30:2.",
+        "AED: nie dotykaj podczas analizy i wyładowania, potem wznów RKO zgodnie z poleceniami."
+      ],
+      "trap": "Pojedyncze westchnięcia nie potwierdzają prawidłowego oddychania. Komunikat AED o braku wskazań do wyładowania nie potwierdza powrotu krążenia.",
+      "references": [
+        {
+          "title": "PRC/ERC 2025: podstawowe zabiegi resuscytacyjne u dorosłych",
+          "url": "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf"
+        },
+        {
+          "title": "PRC/ERC 2025: pierwsza pomoc",
+          "url": "https://www.prc.krakow.pl/wp-content/uploads/2026/10/wytyczne-ERC-2025_pierwsza-pomoc_i_C.pdf"
+        },
+        {
+          "title": "RCUK 2025: BLS dorosłych",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+        },
+        {
+          "title": "RCUK 2025: pierwsza pomoc i ABCDE",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "title": "Pacjent.gov.pl: pogotowie i numer alarmowy",
+          "url": "https://pacjent.gov.pl/pogotowie-i-numer-alarmowy"
+        },
+        {
+          "title": "AHA 2025: rozpoznawanie zatrzymania krążenia przez świadka",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+        },
+        {
+          "title": "RCUK: uderzenie przedsercowe nie zastępuje RKO",
+          "url": "https://www.resus.org.uk/about-us/news-and-events/tv-and-film-thump-not-effective-alternative-cpr-researchers-university"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "rq01",
+      "level": 1,
+      "module": "r1",
+      "question": "Jakie dwa składniki służą do oszacowania ryzyka zawodowego?",
+      "options": [
+        "Prawdopodobieństwo szkody i ciężkość jej skutków",
+        "Czas narażenia i liczba wykonywanych czynności",
+        "Częstość kontaktu z zagrożeniem i czas narażenia",
+        "Ciężkość możliwego urazu i koszt zabezpieczenia"
+      ],
+      "answer": 0,
+      "explanation": "Ryzyko łączy prawdopodobieństwo wystąpienia szkody z ciężkością jej skutków. Czas i częstość narażenia pomagają oszacować prawdopodobieństwo, ale nie zastępują obu składników.",
+      "pages": [
+        124,
+        134
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P66400571381697553397993&html_klucz=98765&html_tresc_id=300015109&html_tresc_root_id=300015104"
+      ]
+    },
+    {
+      "id": "rq02",
+      "level": 1,
+      "module": "r1",
+      "question": "Na czym polega identyfikacja zagrożeń?",
+      "options": [
+        "Na ustaleniu prawdopodobieństwa i ciężkości szkody",
+        "Na porównaniu wyniku ryzyka z kryterium dopuszczalności",
+        "Na sprawdzeniu skuteczności zastosowanych środków ochrony",
+        "Na rozpoznaniu i zapisaniu zagrożeń na stanowisku"
+      ],
+      "answer": 3,
+      "explanation": "Identyfikacja rozpoznaje zagrożenia i opisuje ich charakterystykę. Określenie prawdopodobieństwa i ciężkości szkody to szacowanie, a porównanie wyniku z kryterium służy ustaleniu dopuszczalności.",
+      "pages": [
+        125,
+        129
+      ]
+    },
+    {
+      "id": "rq03",
+      "level": 1,
+      "module": "r1",
+      "question": "Co należy zrobić na początku oceny ryzyka zawodowego na stanowisku?",
+      "options": [
+        "Porównać poziom ryzyka z kryterium dopuszczalności",
+        "Dobrać środki ochrony do oszacowanego ryzyka",
+        "Zebrać informacje o zadaniach i warunkach pracy",
+        "Sprawdzić skuteczność wdrożonych środków ochrony"
+      ],
+      "answer": 2,
+      "explanation": "Dane o zadaniach, technologii, pracownikach i warunkach pracy stanowią podstawę identyfikacji zagrożeń. Dopiero ich rozpoznanie pozwala oszacować ryzyko i dobrać potrzebne działania.",
+      "pages": [
+        125,
+        127
+      ]
+    },
+    {
+      "id": "rq04",
+      "level": 1,
+      "module": "r1",
+      "question": "Na czym polega jakościowe wyrażenie składników ryzyka?",
+      "options": [
+        "Na podaniu prawdopodobieństwa i kwoty szkody liczbowo",
+        "Na słownym opisaniu prawdopodobieństwa i ciężkości szkody",
+        "Na wyrażeniu obu składników jedną oczekiwaną kwotą straty",
+        "Na liczbowym podaniu prawdopodobieństwa i słownym opisaniu szkody"
+      ],
+      "answer": 1,
+      "explanation": "Opis jakościowy podaje oba składniki słownie, np. „mało prawdopodobne” i „ciężkie następstwa”. Liczbowe określenie prawdopodobieństwa lub wartości oczekiwanej wprowadza ilościowy sposób wyrażania ryzyka.",
+      "pages": [
+        123
+      ]
+    },
+    {
+      "id": "rq05",
+      "level": 1,
+      "module": "r1",
+      "question": "Które źródło danych bezpośrednio określa poziom hałasu docierającego do pracownika?",
+      "options": [
+        "Pomiar hałasu na stanowisku podczas wykonywania pracy",
+        "Chronometraż czynności wykonywanych podczas zmiany",
+        "Rejestr dolegliwości zgłaszanych przez operatorów maszyny",
+        "Instrukcja opisująca sposób obsługi i konserwacji maszyny"
+      ],
+      "answer": 0,
+      "explanation": "Pomiar opisuje fizyczny poziom hałasu w badanych warunkach. Chronometraż określa czas czynności, a dokumentacja zdrowotna i instrukcje dostarczają innych informacji potrzebnych do oceny.",
+      "pages": [
+        127
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego"
+      ]
+    },
+    {
+      "id": "rq06",
+      "level": 1,
+      "module": "r2",
+      "question": "Co systematycznie analizuje HAZOP?",
+      "options": [
+        "Koszty strat i odszkodowań po awariach",
+        "Zgodność stanowiska z gotową listą wymagań",
+        "Wymiary stanowiska i zasięgi ruchów pracownika",
+        "Odstępstwa od planowanego przebiegu procesu"
+      ],
+      "answer": 3,
+      "explanation": "HAZOP szuka odchyleń od zamierzonego działania procesu i rozważa ich przyczyny oraz możliwe skutki. Gotowy zestaw pytań kontrolnych charakteryzuje listę kontrolną.",
+      "pages": [
+        130,
+        131,
+        132
+      ]
+    },
+    {
+      "id": "rq07",
+      "level": 1,
+      "module": "r2",
+      "question": "Jakim rodzajem metody oceny ryzyka jest Risk Score?",
+      "options": [
+        "Metodą jakościowego opisu ryzyka",
+        "Metodą obliczania prawdopodobieństwa awarii",
+        "Metodą wskaźnikową",
+        "Metodą analizy odchyleń procesu"
+      ],
+      "answer": 2,
+      "explanation": "Risk Score jest metodą wskaźnikową: łączy punktowe oceny czynników ryzyka. Wynik punktowy nie jest tym samym co prawdopodobieństwo awarii.",
+      "pages": [
+        136
+      ]
+    },
+    {
+      "id": "rq08",
+      "level": 1,
+      "module": "r2",
+      "question": "Jakie dwie wielkości są podstawą oszacowania ryzyka zawodowego w macierzy ryzyka?",
+      "options": [
+        "Ciężkość możliwej szkody i koszt zabezpieczeń",
+        "Ciężkość możliwej szkody i prawdopodobieństwo jej wystąpienia",
+        "Prawdopodobieństwo szkody i koszt zabezpieczeń",
+        "Liczba dotychczasowych wypadków i liczba zatrudnionych"
+      ],
+      "answer": 1,
+      "explanation": "Macierz łączy ocenę ciężkości możliwych następstw z oceną prawdopodobieństwa ich wystąpienia. Liczba wcześniejszych wypadków może dostarczać informacji, ale nie zastępuje tych dwóch składników.",
+      "pages": [
+        134
+      ]
+    },
+    {
+      "id": "rq09",
+      "level": 1,
+      "module": "r2",
+      "question": "Dlaczego rzadka awaria nie musi oznaczać małego ryzyka zawodowego?",
+      "options": [
+        "Ponieważ trzeba uwzględnić także ciężkość możliwych następstw",
+        "Ponieważ o poziomie ryzyka decyduje liczba zastosowanych zabezpieczeń",
+        "Ponieważ czas narażenia jest ważniejszy od ciężkości następstw",
+        "Ponieważ ryzyko zawodowe określa średni koszt naprawy urządzenia"
+      ],
+      "answer": 0,
+      "explanation": "Ryzyko łączy prawdopodobieństwo szkody z jej ciężkością. Małe prawdopodobieństwo samo nie wystarcza do przypisania małego ryzyka, jeśli możliwe następstwa są poważne.",
+      "pages": [
+        134
+      ]
+    },
+    {
+      "id": "rq10",
+      "level": 1,
+      "module": "r2",
+      "question": "Jakim sposobem opisu jest zapis „mało prawdopodobne zdarzenie, duża szkoda”?",
+      "options": [
+        "Liczbowym oszacowaniem prawdopodobieństwa",
+        "Punktowym wskaźnikiem metody Risk Score",
+        "Pieniężną wartością oczekiwaną straty",
+        "Jakościowym opisem składników ryzyka"
+      ],
+      "answer": 3,
+      "explanation": "Prawdopodobieństwo i ciężkość szkody opisano kategoriami słownymi. Nie podano liczbowego prawdopodobieństwa, wskaźnika punktowego ani oczekiwanej straty w pieniądzu.",
+      "pages": [
+        123
+      ]
+    },
+    {
+      "id": "rq11",
+      "level": 1,
+      "module": "r3",
+      "question": "Które poziomy ryzyka są niedopuszczalne w pięciostopniowej skali PN-N-18002?",
+      "options": [
+        "Bardzo duże",
+        "Średnie i duże",
+        "Duże i bardzo duże",
+        "Średnie, duże i bardzo duże"
+      ],
+      "answer": 2,
+      "explanation": "Granica dopuszczalności przebiega między ryzykiem średnim a dużym. Ryzyko średnie jest dopuszczalne, choć zaleca się jego zmniejszenie. Duże i bardzo duże są niedopuszczalne.",
+      "pages": [
+        140
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P640019441340266433694&html_klucz=28690&html_tresc_id=28723&html_tresc_root_id=28690"
+      ]
+    },
+    {
+      "id": "rq12",
+      "level": 1,
+      "module": "r3",
+      "question": "Które działanie ma pierwszeństwo w hierarchii ograniczania ryzyka zawodowego?",
+      "options": [
+        "Dobranie pracownikom środków ochrony indywidualnej",
+        "Zmiana technologii usuwająca źródło danego zagrożenia",
+        "Ograniczenie czasu przebywania w strefie zagrożenia",
+        "Oddzielenie stanowiska od źródła zagrożenia osłoną"
+      ],
+      "answer": 1,
+      "explanation": "Najpierw dąży się do usunięcia zagrożenia przez zmianę rozwiązania technicznego lub technologii. Osłona ogranicza kontakt z istniejącym zagrożeniem, organizacja ogranicza narażenie, a środki indywidualne chronią użytkownika.",
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "rq13",
+      "level": 1,
+      "module": "r3",
+      "question": "Co jest przykładem środka ochrony indywidualnej?",
+      "options": [
+        "Ochronniki słuchu noszone przez pracownika",
+        "Osłona odgradzająca ruchomą część maszyny",
+        "Wentylacja miejscowa przy źródle emisji",
+        "Wydzielenie strefy zakazu wstępu"
+      ],
+      "answer": 0,
+      "explanation": "Ochronnik noszony przez konkretną osobę to ŚOI. Osłona i wentylacja działają jako zabezpieczenia zbiorowe.",
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "rq14",
+      "level": 1,
+      "module": "r3",
+      "question": "Na czym opiera się zasada GAMAB przy ocenie nowego systemu?",
+      "options": [
+        "Na odniesieniu dodatkowego ryzyka śmierci do minimalnej śmiertelności naturalnej",
+        "Na ograniczaniu ryzyka tak dalece, jak jest to racjonalnie wykonalne",
+        "Na zastosowaniu tej samej liczby zabezpieczeń co w systemie odniesienia",
+        "Na uzyskaniu bezpieczeństwa co najmniej tak dobrego jak w systemie odniesienia"
+      ],
+      "answer": 3,
+      "explanation": "GAMAB porównuje bezpieczeństwo nowego systemu z bezpieczeństwem porównywalnego systemu istniejącego. Równa liczba zabezpieczeń nie dowodzi równego poziomu bezpieczeństwa. MEM wyznacza limit dodatkowego ryzyka śmierci na podstawie minimalnej śmiertelności naturalnej.",
+      "pages": [
+        142
+      ],
+      "sources": [
+        "https://publications.vtt.fi/julkaisut/muut/2010/PSAM10_paper_17_1.pdf"
+      ]
+    },
+    {
+      "id": "rq15",
+      "level": 1,
+      "module": "r3",
+      "question": "Który zestaw informacji z oceny ryzyka bezpośrednio pomaga pracownikowi bezpiecznie wykonywać pracę?",
+      "options": [
+        "Koszty zakupu zabezpieczeń, ich amortyzacja i terminy płatności",
+        "Nazwiska oceniających, data sporządzenia dokumentu i numer jego wersji",
+        "Występujące zagrożenia, poziom ryzyka i sposoby ochrony przed nimi",
+        "Nazwa metody oceny, liczba jej kategorii i wzór formularza"
+      ],
+      "answer": 2,
+      "explanation": "Pracownik potrzebuje informacji o tym, co może mu zagrażać, jak duże jest ryzyko i jak utrzymywać je pod kontrolą. Dane o dokumencie lub kosztach nie zastępują wiedzy o zagrożeniach i zabezpieczeniach.",
+      "pages": [
+        145
+      ]
+    },
+    {
+      "id": "rq16",
+      "level": 1,
+      "module": "r4",
+      "question": "Co oznacza litera A w schemacie ABC pierwszej pomocy?",
+      "options": [
+        "Krążenie krwi",
+        "Drożność dróg oddechowych",
+        "Oddychanie",
+        "Stan świadomości"
+      ],
+      "answer": 1,
+      "explanation": "A oznacza Airway, czyli drożność dróg oddechowych. B dotyczy oddychania, a C krążenia.",
+      "pages": [
+        148
+      ],
+      "sources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ]
+    },
+    {
+      "id": "rq17",
+      "level": 1,
+      "module": "r4",
+      "question": "Która para zawiera ogólny numer alarmowy oraz numer pogotowia ratunkowego w Polsce?",
+      "options": [
+        "112 i 999",
+        "112 i 998",
+        "997 i 999",
+        "997 i 998"
+      ],
+      "answer": 0,
+      "explanation": "112 jest ogólnym numerem alarmowym, a 999 numerem pogotowia ratunkowego. Pod oba można zgłosić nagłe zagrożenie życia.",
+      "pages": [
+        146,
+        151
+      ],
+      "sources": [
+        "https://pacjent.gov.pl/pogotowie-i-numer-alarmowy"
+      ]
+    },
+    {
+      "id": "rq18",
+      "level": 1,
+      "module": "r4",
+      "question": "Jaka jest proporcja uciśnięć klatki piersiowej do oddechów podczas RKO dorosłego, gdy ratownik wykonuje oddechy?",
+      "options": [
+        "15:2",
+        "30:1",
+        "15:1",
+        "30:2"
+      ],
+      "answer": 3,
+      "explanation": "Po 30 uciśnięciach wykonuje się 2 oddechy. U dorosłego ta proporcja nie zmienia się po dołączeniu drugiego ratownika.",
+      "pages": [
+        151
+      ],
+      "sources": [
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/01/WytResusc2025_20a.pdf",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf"
+      ]
+    },
+    {
+      "id": "rq19",
+      "level": 1,
+      "module": "r4",
+      "question": "Z jaką częstością należy uciskać klatkę piersiową dorosłego podczas RKO?",
+      "options": [
+        "60–80 uciśnięć/min",
+        "80–100 uciśnięć/min",
+        "100–120 uciśnięć/min",
+        "120–140 uciśnięć/min"
+      ],
+      "answer": 2,
+      "explanation": "Zalecana częstość to 100–120 uciśnięć/min. Dotyczy tempa uciskania, z ograniczaniem przerw w RKO.",
+      "pages": [
+        150
+      ],
+      "sources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf"
+      ]
+    },
+    {
+      "id": "rq20",
+      "level": 1,
+      "module": "r4",
+      "question": "Na jaką głębokość należy uciskać klatkę piersiową dorosłego podczas RKO?",
+      "options": [
+        "2–3 cm",
+        "5–6 cm",
+        "3–4 cm",
+        "7–8 cm"
+      ],
+      "answer": 1,
+      "explanation": "U dorosłego uciska się klatkę na głębokość co najmniej 5 cm i nie więcej niż 6 cm. Po ucisku pozwala się jej w pełni powrócić do położenia wyjściowego.",
+      "pages": [
+        150
+      ],
+      "sources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf"
+      ]
+    },
+    {
+      "id": "rq21",
+      "level": 2,
+      "module": "r1",
+      "question": "Wskaż prawidłową kolejność etapów oceny ryzyka zawodowego.",
+      "options": [
+        "Informacje → dopuszczalność → identyfikacja → szacowanie",
+        "Informacje → identyfikacja → szacowanie → dopuszczalność",
+        "Identyfikacja → szacowanie → informacje → dopuszczalność",
+        "Identyfikacja → informacje → dopuszczalność → szacowanie"
+      ],
+      "answer": 1,
+      "explanation": "Informacje pozwalają rozpoznać zagrożenia, którym następnie przypisuje się prawdopodobieństwo i ciężkość szkody. Dopiero oszacowany wynik można porównać z kryterium dopuszczalności.",
+      "pages": [
+        125
+      ]
+    },
+    {
+      "id": "rq22",
+      "level": 2,
+      "module": "r1",
+      "question": "Dla możliwego urazu zespół przyjął „mało prawdopodobny” i „ciężkie następstwa”. Nie porównano jeszcze wyniku z kryterium dopuszczalności. Jaki etap opisują te ustalenia?",
+      "options": [
+        "Szacowanie ryzyka",
+        "Identyfikację zagrożeń",
+        "Wyznaczanie dopuszczalności",
+        "Kontrolę skuteczności ochrony"
+      ],
+      "answer": 0,
+      "explanation": "Przypisanie prawdopodobieństwa i ciężkości możliwej szkody jest szacowaniem ryzyka. Ocena jego dopuszczalności wymaga jeszcze zastosowania odpowiedniego kryterium.",
+      "pages": [
+        125,
+        134
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P66400571381697553397993&html_klucz=98765&html_tresc_id=300015109&html_tresc_root_id=300015104"
+      ]
+    },
+    {
+      "id": "rq23",
+      "level": 2,
+      "module": "r1",
+      "question": "Pracownik przebywa w strefie pyłu przez 2 godziny z 8-godzinnej zmiany. Oceniający przyjął z tego powodu 25% prawdopodobieństwa szkody. Jak ocenić takie przeliczenie?",
+      "options": [
+        "25% określa prawdopodobieństwo szkody, jeżeli stężenie pyłu pozostaje stałe",
+        "25% określa ciężkość szkody, jeżeli długość zmiany pozostaje stała",
+        "25% określa poziom ryzyka, jeżeli taki przebieg pracy powtarza się codziennie",
+        "25% określa udział czasu narażenia, a nie samo prawdopodobieństwo szkody"
+      ],
+      "answer": 3,
+      "explanation": "2 h / 8 h × 100% = 25% czasu zmiany. Czas narażenia może wpływać na prawdopodobieństwo szkody, lecz nie jest tym prawdopodobieństwem. Potrzebne są również informacje o czynniku, jego poziomie i możliwych następstwach.",
+      "pages": [
+        124,
+        127,
+        134
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego"
+      ]
+    },
+    {
+      "id": "rq24",
+      "level": 2,
+      "module": "r1",
+      "question": "Chronometraż wykazał 12 wejść do strefy narażenia podczas zmiany. Każde trwało 5 minut, a między wejściami narażenie nie występowało. Jaki łączny czas narażenia należy przyjąć?",
+      "options": [
+        "5 minut",
+        "12 minut",
+        "60 minut",
+        "480 minut"
+      ],
+      "answer": 2,
+      "explanation": "Łączny czas wynosi 12 × 5 min = 60 min, czyli 1 godzinę. To czas rzeczywistego narażenia, a nie automatycznie cała długość zmiany roboczej.",
+      "pages": [
+        127
+      ]
+    },
+    {
+      "id": "rq25",
+      "level": 2,
+      "module": "r1",
+      "question": "Która czynność rozstrzyga dopuszczalność oszacowanego ryzyka?",
+      "options": [
+        "Przypisanie możliwemu urazowi kategorii ciężkości",
+        "Porównanie wyniku szacowania z kryterium akceptacji",
+        "Ustalenie częstości dostępu do strefy zagrożenia",
+        "Określenie prawdopodobieństwa wystąpienia urazu"
+      ],
+      "answer": 1,
+      "explanation": "Dopuszczalność wynika z porównania oszacowanego ryzyka z przyjętym kryterium, uwzględniającym wymagania bezpieczeństwa. Opis ciężkości, częstości narażenia i prawdopodobieństwa dostarcza danych do szacowania.",
+      "pages": [
+        125,
+        140
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego"
+      ]
+    },
+    {
+      "id": "rq26",
+      "level": 2,
+      "module": "r2",
+      "question": "Natężenie przepływu gazu wzrasta dwukrotnie, a jego kierunek i skład się nie zmieniają. Które hasło HAZOP opisuje to odchylenie?",
+      "options": [
+        "Więcej / większe",
+        "Odwrotnie",
+        "Inaczej niż",
+        "Brak"
+      ],
+      "answer": 0,
+      "explanation": "Wzrosła ilość gazu przepływającego w jednostce czasu, więc jest to odchylenie ilościowe „więcej”. „Odwrotnie” oznaczałoby zmianę kierunku, a „inaczej niż” może oznaczać podanie innego gazu.",
+      "pages": [
+        132
+      ]
+    },
+    {
+      "id": "rq27",
+      "level": 2,
+      "module": "r2",
+      "question": "Dla średniej szkodliwości przyjęta macierz daje: mało prawdopodobne → małe ryzyko, prawdopodobne → średnie, wysoce prawdopodobne → duże. Po awarii zabezpieczenia prawdopodobieństwo wzrosło z małego do wysokiego, a szkodliwość pozostała średnia. Jakie ryzyko należy teraz przypisać?",
+      "options": [
+        "Bardzo małe",
+        "Małe",
+        "Średnie",
+        "Duże"
+      ],
+      "answer": 3,
+      "explanation": "Po awarii trzeba użyć nowej oceny prawdopodobieństwa: „wysoce prawdopodobne”. Przy niezmienionej średniej szkodliwości podana macierz przypisuje tej kombinacji duże ryzyko.",
+      "pages": [
+        134
+      ]
+    },
+    {
+      "id": "rq28",
+      "level": 2,
+      "module": "r2",
+      "question": "Zespół zbudował drzewo błędów FTA pokazujące kombinacje awarii prowadzących do utraty szczelności, lecz nie ma danych o ich prawdopodobieństwie. Co może uzyskać z tej analizy?",
+      "options": [
+        "Liczbową ocenę prawdopodobieństwa utraty szczelności",
+        "Wartość wskaźnika Risk Score dla instalacji",
+        "Jakościowe wskazanie kombinacji przyczyn utraty szczelności",
+        "Pieniężną wartość oczekiwaną straty po awarii"
+      ],
+      "answer": 2,
+      "explanation": "FTA może służyć analizie jakościowej: pokazuje, jakie zdarzenia lub ich kombinacje prowadzą do określonego skutku. Obliczenie prawdopodobieństwa wymaga dodatkowych danych liczbowych, a samo zbudowanie drzewa ich nie zastępuje.",
+      "pages": [
+        136
+      ],
+      "sources": [
+        "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf",
+        "https://standards.nasa.gov/sites/default/files/standards/NASA/A/0/nasa-std-87291a.pdf"
+      ]
+    },
+    {
+      "id": "rq29",
+      "level": 2,
+      "module": "r2",
+      "question": "Przyjęto klasy szkód: W1 – niezdolność do pracy do 28 dni, W2 – od 29 dni bez trwałej niepełnosprawności, W3 – trwała niepełnosprawność, W4 – śmierć jednej osoby. Do której klasy należy niezdolność do pracy przez 35 dni, bez trwałych następstw?",
+      "options": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ],
+      "answer": 1,
+      "explanation": "35 dni przekracza granicę 28 dni, a brak trwałej niepełnosprawności wyklucza W3. Zgodnie z podaną regułą jest to W2. Te oznaczenia opisują klasy szkód w przyjętym modelu oceny ryzyka.",
+      "pages": [
+        135
+      ]
+    },
+    {
+      "id": "rq30",
+      "level": 2,
+      "module": "r2",
+      "question": "Prawdopodobieństwo awarii w rozpatrywanym okresie wynosi 0,66. Awaria powoduje stratę 160 000 zł, a przy jej braku strata wynosi 0 zł. Jaka jest wartość oczekiwana straty?",
+      "options": [
+        "105 600 zł",
+        "54 400 zł",
+        "160 000 zł",
+        "242 424 zł"
+      ],
+      "answer": 0,
+      "explanation": "Wartość oczekiwana wynosi 0,66 × 160 000 zł + 0,34 × 0 zł = 105 600 zł. To średnia ważona możliwych strat, a nie kwota straty w każdej pojedynczej awarii.",
+      "pages": [
+        123
+      ]
+    },
+    {
+      "id": "rq31",
+      "level": 2,
+      "module": "r3",
+      "question": "Ryzyko na stanowisku oceniono jako średnie w pięciostopniowej skali PN-N-18002. Jakie postępowanie odpowiada temu wynikowi?",
+      "options": [
+        "Wstrzymanie pracy do czasu osiągnięcia poziomu dopuszczalnego",
+        "Utrzymanie obecnego poziomu bez rozważania jego obniżenia",
+        "Ograniczanie ryzyka dopiero po zmianie technologii lub organizacji",
+        "Dopuszczenie pracy oraz zaplanowanie i podjęcie działań zmniejszających ryzyko"
+      ],
+      "answer": 3,
+      "explanation": "Ryzyko średnie jest dopuszczalne, więc sam ten wynik nie wymaga wstrzymania pracy. Zaleca się jednak zaplanowanie i podjęcie działań zmniejszających ryzyko. Dopuszczalność nie oznacza rezygnacji z poprawy.",
+      "pages": [
+        140
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P640019441340266433694&html_klucz=28690&html_tresc_id=28723&html_tresc_root_id=28690"
+      ]
+    },
+    {
+      "id": "rq32",
+      "level": 2,
+      "module": "r3",
+      "question": "Podczas obróbki powstaje pył, którego źródła nie można usunąć przez zmianę technologii. Które rozwiązanie ma pierwszeństwo zgodnie z hierarchią ograniczania ryzyka?",
+      "options": [
+        "Wyposażenie operatorów w odpowiednie półmaski filtrujące",
+        "Skrócenie czasu narażenia poszczególnych operatorów",
+        "Zainstalowanie skutecznego odciągu pyłu przy jego źródle",
+        "Wprowadzenie instrukcji ograniczającej przebywanie przy maszynie"
+      ],
+      "answer": 2,
+      "explanation": "Odciąg u źródła jest ochroną zbiorową. Gdy eliminacja zagrożenia jest niemożliwa, ma ona pierwszeństwo przed ograniczeniami organizacyjnymi i środkami noszonymi przez pracowników. Zabezpieczenia te mogą następnie uzupełniać odciąg.",
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "rq33",
+      "level": 2,
+      "module": "r3",
+      "question": "Które porównanie odpowiada zasadzie MEM przy ocenie wpływu nowego systemu technicznego?",
+      "options": [
+        "Bezpieczeństwo nowego systemu z bezpieczeństwem podobnego systemu istniejącego",
+        "Dodatkowe indywidualne ryzyko śmierci z limitem wyprowadzonym z minimalnej śmiertelności naturalnej",
+        "Koszt dalszej redukcji ryzyka z korzyścią wynikającą z tej redukcji",
+        "Liczba zastosowanych zabezpieczeń z liczbą zabezpieczeń w starszej instalacji"
+      ],
+      "answer": 1,
+      "explanation": "MEM (Minimum Endogenous Mortality) wyznacza dopuszczalne indywidualne ryzyko śmierci powodowane przez system techniczny na podstawie minimalnej śmiertelności z przyczyn naturalnych. GAMAB porównuje bezpieczeństwo nowego i istniejącego systemu, a ALARP wymaga ograniczania ryzyka tak dalece, jak jest to racjonalnie wykonalne.",
+      "pages": [
+        142
+      ],
+      "sources": [
+        "https://publications.vtt.fi/julkaisut/muut/2010/PSAM10_paper_17_1.pdf",
+        "https://cris.vtt.fi/ws/files/46422713/VTT_R_00390_21.pdf"
+      ]
+    },
+    {
+      "id": "rq34",
+      "level": 2,
+      "module": "r3",
+      "question": "Zamontowano odciąg pyłu. Które dane najlepiej pozwolą sprawdzić, czy ograniczył narażenie operatorów?",
+      "options": [
+        "Wyniki pomiarów narażenia przed montażem i po nim w porównywalnych warunkach pracy",
+        "Koszt instalacji odciągu i porównanie go z kosztem podobnych urządzeń",
+        "Liczba przeszkolonych operatorów i liczba godzin szkolenia z obsługi odciągu",
+        "Data odbioru instalacji i termin najbliższego przeglądu technicznego odciągu"
+      ],
+      "answer": 0,
+      "explanation": "Porównywalne pomiary pokazują zmianę rzeczywistego narażenia. Koszt zakupu, szkolenie i harmonogram przeglądów mogą wspierać wdrożenie, ale nie wykazują same w sobie, że odciąg obniżył narażenie.",
+      "pages": [
+        145
+      ]
+    },
+    {
+      "id": "rq35",
+      "level": 2,
+      "module": "r3",
+      "question": "Co oznacza zaliczenie ryzyka do strefy tolerowalnej w podejściu ALARP?",
+      "options": [
+        "Osiągnięto taki poziom bezpieczeństwa, że dalsza analiza możliwości poprawy jest zbędna",
+        "Do akceptacji wystarcza wykazanie, że nowe rozwiązanie jest równie bezpieczne jak wcześniejsze",
+        "Pracę można dopuścić dopiero po przeniesieniu ryzyka do strefy akceptowalnej",
+        "Ryzyko można tolerować pod warunkiem ograniczania go tak dalece, jak jest to racjonalnie wykonalne"
+      ],
+      "answer": 3,
+      "explanation": "Strefa tolerowalna ALARP wiąże się z warunkiem dalszego racjonalnie wykonalnego ograniczania ryzyka. Samo przypisanie do tej strefy nie wystarcza. Ryzyko nieakceptowalne wymaga zmniejszenia, a strefa akceptowalna oznacza niższy poziom ryzyka.",
+      "pages": [
+        142
+      ],
+      "sources": [
+        "https://www.gov.uk/government/publications/a-guide-to-good-practice-on-port-marine-operations/a-guide-to-good-practice-on-port-and-marine-facilities"
+      ]
+    },
+    {
+      "id": "rq36",
+      "level": 2,
+      "module": "r4",
+      "question": "Dorosły nie reaguje i wykonuje pojedyncze, nieregularne westchnięcia. Drugi świadek już wzywa pomoc. Co należy zrobić?",
+      "options": [
+        "Ułożyć go na boku i obserwować oddech",
+        "Wykonywać oddechy ratownicze bez uciskania",
+        "Rozpocząć RKO od uciskania klatki piersiowej",
+        "Sprawdzić tętno przed decyzją o uciskaniu"
+      ],
+      "answer": 2,
+      "explanation": "Pojedyncze westchnięcia mogą być oddechem agonalnym. Brak reakcji i nieprawidłowy oddech wystarczają świadkowi do rozpoczęcia RKO, bez badania tętna.",
+      "pages": [
+        147,
+        150
+      ],
+      "sources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ]
+    },
+    {
+      "id": "rq37",
+      "level": 2,
+      "module": "r4",
+      "question": "Nieprzeszkolony świadek wezwał pomoc do dorosłego, który nie reaguje i nie oddycha prawidłowo. Nie potrafi wykonywać oddechów ratowniczych. Jak powinien prowadzić RKO?",
+      "options": [
+        "Po 30 uciśnięciach przerywać na ocenę tętna",
+        "Uciskać klatkę bez przerw na oddechy",
+        "Wykonywać po 15 uciśnięć i 2 oddechy",
+        "Rozpocząć od 5 prób oddechu, potem uciskać"
+      ],
+      "answer": 1,
+      "explanation": "W tej sytuacji należy prowadzić RKO z samymi uciśnięciami i wykonywać polecenia dyspozytora. Brak umiejętności oddechów nie uzasadnia odkładania uciskania.",
+      "pages": [
+        149,
+        150,
+        151
+      ],
+      "sources": [
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/01/WytResusc2025_20a.pdf",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf"
+      ]
+    },
+    {
+      "id": "rq38",
+      "level": 2,
+      "module": "r4",
+      "question": "AED zapowiada analizę rytmu serca podczas RKO dorosłego. Jak powinny zachować się osoby udzielające pomocy?",
+      "options": [
+        "Odsunąć ręce, aby nikt nie dotykał poszkodowanego",
+        "Dokończyć rozpoczęte uciski mimo trwającej analizy",
+        "Trzymać dłoń na klatce, aby kontrolować jej ruchy",
+        "Prowadzić oddechy ratownicze do końca analizy"
+      ],
+      "answer": 0,
+      "explanation": "Na czas analizy rytmu należy przerwać dotykanie poszkodowanego. Ta sama zasada obowiązuje przy wyładowaniu. Dalej wykonuje się polecenia AED.",
+      "pages": [],
+      "sources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf"
+      ]
+    },
+    {
+      "id": "rq39",
+      "level": 2,
+      "module": "r4",
+      "question": "Ratownik odchyla głowę i unosi brodę poszkodowanego, a następnie ocenia jego oddech. Którym obszarom ABC odpowiadają kolejno te czynności?",
+      "options": [
+        "C, następnie A",
+        "B, następnie C",
+        "C, następnie B",
+        "A, następnie B"
+      ],
+      "answer": 3,
+      "explanation": "Udrożnienie dróg oddechowych należy do A, a ocena oddychania do B. C dotyczy krążenia, które podczas RKO wspomaga uciskanie klatki piersiowej.",
+      "pages": [
+        147,
+        148,
+        149,
+        150
+      ],
+      "sources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf"
+      ]
+    },
+    {
+      "id": "rq40",
+      "level": 2,
+      "module": "r4",
+      "question": "Pomoc została wezwana do dorosłego, który nie reaguje i nie oddycha prawidłowo. Którą z proponowanych czynności należy pominąć podczas rozpoczynania RKO?",
+      "options": [
+        "Ułożenie dłoni na dolnej połowie mostka",
+        "Wyprostowanie ramion przed uciskaniem",
+        "Uderzenie pięścią w mostek przed uciskaniem",
+        "Ustawienie barków nad klatką piersiową"
+      ],
+      "answer": 2,
+      "explanation": "RKO rozpoczyna się od uciśnięć. Uderzenie przedsercowe nie jest działaniem zalecanym świadkowi i może opóźnić pomoc. Pozostałe czynności zapewniają właściwą pozycję do uciskania.",
+      "pages": [
+        150
+      ],
+      "sources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf",
+        "https://www.resus.org.uk/about-us/news-and-events/tv-and-film-thump-not-effective-alternative-cpr-researchers-university"
+      ]
+    },
+    {
+      "id": "rq41",
+      "level": 3,
+      "module": "r1",
+      "question": "Wariant A zmniejsza prawdopodobieństwo urazu dzięki skutecznej osłonie, bez zmiany możliwych skutków. Wariant B zwiększa zwrot kosztów od ubezpieczyciela, bez zmiany warunków pracy i zabezpieczeń. Który wariant daje podstawę do obniżenia oceny ryzyka urazu?",
+      "options": [
+        "Oba: osłona i zwrot kosztów zmniejszają różne składniki ryzyka urazu.",
+        "Tylko B: zwrot kosztów zmniejsza ciężkość skutków urazu operatora.",
+        "Tylko A: osłona zmniejsza prawdopodobieństwo urazu, a zwrot kosztów zmienia bilans finansowy.",
+        "Żaden: obniżenie ryzyka wymaga jednoczesnego zmniejszenia prawdopodobieństwa i ciężkości urazu."
+      ],
+      "answer": 2,
+      "explanation": "Zmniejszenie prawdopodobieństwa przy tych samych możliwych skutkach obniża ryzyko urazu. Większy zwrot kosztów może zmniejszyć stratę finansową firmy, lecz nie zmienia prawdopodobieństwa ani ciężkości urazu operatora. Nie jest więc dowodem skuteczności ochrony.",
+      "pages": [
+        123,
+        124,
+        134,
+        145
+      ]
+    },
+    {
+      "id": "rq42",
+      "level": 3,
+      "module": "r1",
+      "question": "Przyjęta metoda zwiększa ryzyko, gdy rośnie jeden składnik przy niezmienionym drugim. Dla tego samego okresu ustalono: A: małe prawdopodobieństwo, ciężkie skutki, B: duże prawdopodobieństwo, lekkie skutki, C: małe prawdopodobieństwo, lekkie skutki. Bez dodatkowej reguły łączenia składników można stwierdzić, że:",
+      "options": [
+        "A ma największe ryzyko, a B i C mają ryzyko jednakowe",
+        "C ma najmniejsze ryzyko, a kolejność A i B pozostaje nieustalona",
+        "B ma największe ryzyko, a A i C mają ryzyko jednakowe",
+        "A i B mają jednakowe ryzyko, a C ma od nich ryzyko mniejsze"
+      ],
+      "answer": 1,
+      "explanation": "C ma to samo prawdopodobieństwo co A, ale lżejsze skutki. Ma też te same skutki co B, ale mniejsze prawdopodobieństwo. Z podanej reguły wynika więc, że C ma mniejsze ryzyko od obu. W A skutki są cięższe niż w B, lecz prawdopodobieństwo mniejsze, więc ich kolejność wymaga dodatkowej reguły.",
+      "pages": [
+        124,
+        134
+      ]
+    },
+    {
+      "id": "rq43",
+      "level": 3,
+      "module": "r1",
+      "question": "Dla stanowiska A oszacowano 1% prawdopodobieństwa lekkiego urazu w ciągu roku. Dla B podano 1% prawdopodobieństwa ciężkiego urazu w ciągu miesiąca. Zespół uznał ryzyka za równe, bo obie liczby wynoszą 1%. Co pominięto?",
+      "options": [
+        "Różne okresy prawdopodobieństwa oraz różną ciężkość możliwych urazów",
+        "Różne okresy prawdopodobieństwa, przy prawidłowym uznaniu skutków za jednakowe",
+        "Różną ciężkość urazów, przy prawidłowym uznaniu prawdopodobieństw za porównywalne",
+        "Liczbę pracowników, przy prawidłowym porównaniu obu podanych składników ryzyka"
+      ],
+      "answer": 0,
+      "explanation": "1% w miesiącu i 1% w roku odnoszą się do różnych okresów, więc nie są porównywalnymi prawdopodobieństwami. Dodatkowo lekki i ciężki uraz różnią się następstwami. Równość samej liczby procentowej nie dowodzi równego ryzyka. Nie trzeba przeliczać prawdopodobieństw, aby wskazać oba błędy.",
+      "pages": [
+        123,
+        124,
+        134
+      ]
+    },
+    {
+      "id": "rq44",
+      "level": 3,
+      "module": "r1",
+      "question": "Do oceny hałasu przyjęto parametr emisji maszyny z instrukcji dla biegu jałowego i 8 godzin pracy przy maszynie. Obserwacja wykazała 6 godzin pracy operatora pod obciążeniem i 2 godziny w osobnym cichym pomieszczeniu. Jaki zestaw danych powinien zastąpić te założenia?",
+      "options": [
+        "Dane emisji z instrukcji, przy maszynie 6 h, poza nią 2 h",
+        "Pomiary w obu miejscach, przy maszynie 8 h, poza nią 0 h",
+        "Dane emisji z instrukcji, przy maszynie 8 h, poza nią 0 h",
+        "Pomiary w obu miejscach, przy maszynie 6 h, poza nią 2 h"
+      ],
+      "answer": 3,
+      "explanation": "Trzeba skorygować zarówno opis warunków, jak i czas. Emisja przy biegu jałowym nie określa narażenia operatora pod obciążeniem. Należy ustalić poziomy hałasu w rzeczywistych miejscach pracy i uwzględnić czasy 6 h oraz 2 h. Samo poprawienie czasu albo samego poziomu nie wystarczy.",
+      "pages": [
+        127,
+        129
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego"
+      ]
+    },
+    {
+      "id": "rq45",
+      "level": 3,
+      "module": "r1",
+      "question": "Zespół zebrał dane, rozpoznał zagrożenia i oszacował ryzyko na 7 punktów. W użytej metodzie dopuszczalne są wyniki do 5 punktów włącznie. Raport kończy się zdaniem: „Analiza jest gotowa, więc działania ograniczające ryzyko są zbędne”. Która ocena raportu jest poprawna?",
+      "options": [
+        "Analiza jest nieukończona, bo powinna obejmować również wykonanie zabezpieczeń",
+        "Ocenę zakończono prawidłowo, bo wynik liczbowy rozstrzyga również potrzebę działań",
+        "Analizę wykonano, ale wynik jest niedopuszczalny i wymaga działań zmniejszających ryzyko",
+        "Ocenę zakończono prawidłowo, bo różnica dwóch punktów mieści się w dopuszczalnym poziomie"
+      ],
+      "answer": 2,
+      "explanation": "Zebranie informacji, identyfikacja i oszacowanie stanowią analizę. Porównanie 7 z granicą 5 daje ryzyko niedopuszczalne. Ukończenie analizy nie uzasadnia więc rezygnacji z ograniczania ryzyka. Ocena dopuszczalności jest podstawą planu dalszych działań.",
+      "pages": [
+        125,
+        143
+      ]
+    },
+    {
+      "id": "rq46",
+      "level": 3,
+      "module": "r2",
+      "question": "W ciągu roku może wystąpić jedna awaria powodująca stratę 100 000 zł, a przy braku awarii strata wynosi 0 zł. Zabezpieczenie zmniejsza roczne prawdopodobieństwo awarii z 0,10 do 0,02, bez zmiany jej skutków. O ile zmniejsza się roczna wartość oczekiwana straty?",
+      "options": [
+        "O 2 000 zł",
+        "O 8 000 zł",
+        "O 10 000 zł",
+        "O 80 000 zł"
+      ],
+      "answer": 1,
+      "explanation": "Przed zabezpieczeniem: 0,10 × 100 000 zł = 10 000 zł. Po zabezpieczeniu: 0,02 × 100 000 zł = 2 000 zł. Spadek wynosi 10 000 − 2 000 = 8 000 zł w rozpatrywanym roku. Potencjalna strata podczas samej awarii pozostaje taka sama.",
+      "pages": [
+        123,
+        134
+      ]
+    },
+    {
+      "id": "rq47",
+      "level": 3,
+      "module": "r2",
+      "question": "Dla tego samego okresu wariant A ma prawdopodobieństwo awarii 0,02 i stratę 100 000 zł, a wariant B – 0,05 i 30 000 zł. W każdym wariancie przy braku awarii strata wynosi 0 zł. Który wariant ma mniejszą wartość oczekiwaną straty i o ile?",
+      "options": [
+        "B – o 500 zł",
+        "A – o 500 zł",
+        "B – o 70 000 zł",
+        "A – o 3 000 zł"
+      ],
+      "answer": 0,
+      "explanation": "Dla A: 0,02 × 100 000 zł = 2 000 zł. Dla B: 0,05 × 30 000 zł = 1 500 zł. B ma mniejszą wartość oczekiwaną o 500 zł, choć awaria jest w nim bardziej prawdopodobna. Porównanie dotyczy podanego kryterium pieniężnego.",
+      "pages": [
+        123,
+        134
+      ]
+    },
+    {
+      "id": "rq48",
+      "level": 3,
+      "module": "r2",
+      "question": "HAZOP ujawnił zagrożenie związane z przepływem wstecznym. Zamontowany czujnik zatrzymuje proces tylko po przekroczeniu maksymalnego natężenia przepływu, a nie reaguje na zmianę kierunku przy normalnym natężeniu. Jak ocenić jego wpływ na ryzyko takiego przepływu wstecznego?",
+      "options": [
+        "Zmniejsza prawdopodobieństwo odwrócenia przepływu, bez zmiany ciężkości skutków",
+        "Zmniejsza ciężkość skutków przepływu wstecznego, bez zmiany jego prawdopodobieństwa",
+        "Zmniejsza oba składniki ryzyka, ponieważ nadzoruje natężenie przepływu",
+        "Nie uzasadnia obniżenia oceny ryzyka, ponieważ nie reaguje na to odchylenie"
+      ],
+      "answer": 3,
+      "explanation": "Odchylenie „odwrotnie” dotyczy kierunku. Czujnik reagujący wyłącznie na zbyt duże natężenie nie wykrywa opisanego przepływu wstecznego, więc samo jego zamontowanie nie dowodzi zmniejszenia prawdopodobieństwa ani ciężkości skutków tego scenariusza.",
+      "pages": [
+        131,
+        132,
+        133,
+        134
+      ]
+    },
+    {
+      "id": "rq49",
+      "level": 3,
+      "module": "r2",
+      "question": "HAZOP wskazał możliwość podania innego gazu niż zaplanowany. Analiza przyczyn wykazała, że szkoda wymaga jednocześnie pomylenia butli i nieskuteczności kontroli składu, która powinna zablokować podanie gazu. Który wniosek wynika z tej zależności?",
+      "options": [
+        "Zmniejszenie liczby pomyłek przy podłączaniu butli pozwala pominąć kontrolę składu",
+        "Kontrola składu obniża ciężkość szkody po podaniu niewłaściwego gazu",
+        "Skuteczna kontrola składu może przerwać drogę do szkody mimo pomylenia butli",
+        "Przy ocenie ryzyka wystarczy rozpatrzyć częstsze z dwóch zdarzeń składowych"
+      ],
+      "answer": 2,
+      "explanation": "Podanie innego gazu to odchylenie „inaczej niż”. Skoro opisana droga do szkody wymaga obu zdarzeń, skuteczna blokada przerywa ją mimo pomyłki przy butli. Działa na możliwość wystąpienia szkody, a nie na jej ciężkość po podaniu gazu. Takie zależności przyczynowe można uporządkować w FTA.",
+      "pages": [
+        131,
+        132,
+        133,
+        136
+      ],
+      "sources": [
+        "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf"
+      ]
+    },
+    {
+      "id": "rq50",
+      "level": 3,
+      "module": "r2",
+      "question": "Przyjęto: W3 – trwała niepełnosprawność, W5 – śmierć kilku osób, obie klasy oznaczają dużą szkodliwość. Przy dużej szkodliwości macierz daje: mało prawdopodobne → średnie ryzyko, prawdopodobne → duże, wysoce prawdopodobne → bardzo duże. Scenariusz A ma skutek W3 i wysokie prawdopodobieństwo, a B – W5 i małe prawdopodobieństwo. Jaki wynik daje ta macierz?",
+      "options": [
+        "A – duże ryzyko, B – bardzo duże ryzyko",
+        "A – bardzo duże ryzyko, B – średnie ryzyko",
+        "A – średnie ryzyko, B – bardzo duże ryzyko",
+        "A – bardzo duże ryzyko, B – bardzo duże ryzyko"
+      ],
+      "answer": 1,
+      "explanation": "Oba skutki trafiają do tej samej kategorii dużej szkodliwości. W niej wysokie prawdopodobieństwo A daje bardzo duże ryzyko, a małe prawdopodobieństwo B – średnie. Wynik odzwierciedla uproszczenie tej macierzy. Wspólna kategoria szkody nie oznacza identycznych następstw.",
+      "pages": [
+        134,
+        135
+      ]
+    },
+    {
+      "id": "rq51",
+      "level": 3,
+      "module": "r3",
+      "question": "Maszynę zatrzymano z powodu bardzo dużego ryzyka. Po zamontowaniu osłony ponowna ocena w pięciostopniowej skali PN-N-18002 wykazała ryzyko duże. Który wniosek jest prawidłowy?",
+      "options": [
+        "Przed wznowieniem pracy trzeba dalej obniżyć ryzyko i potwierdzić poziom dopuszczalny",
+        "Można wznowić pracę, ponieważ osłona zmniejszyła ryzyko o jedną kategorię",
+        "Można wznowić pracę po wpisaniu dalszej poprawy do planu na kolejny miesiąc",
+        "Można uznać ryzyko za dopuszczalne po poinformowaniu operatorów o nowym wyniku"
+      ],
+      "answer": 0,
+      "explanation": "Spadek z bardzo dużego do dużego oznacza poprawę, ale obie kategorie są niedopuszczalne. Planowane wznowienie pracy wymaga dalszego ograniczenia ryzyka i sprawdzenia efektu. Sam plan ani poinformowanie operatorów nie zmieniają poziomu ryzyka.",
+      "pages": [
+        140,
+        143
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P640019441340266433694&html_klucz=28690&html_tresc_id=28723&html_tresc_root_id=28690"
+      ]
+    },
+    {
+      "id": "rq52",
+      "level": 3,
+      "module": "r3",
+      "question": "W procesie A zmieniono technologię tak, że niebezpieczny reagent nie jest już używany. W procesie B reagent pozostał, lecz instalację szczelnie zamknięto, a operatorom zapewniono odpowiednie rękawice. Jak sklasyfikować te trzy działania?",
+      "options": [
+        "A: ochrona zbiorowa, zamknięcie instalacji B: eliminacja, rękawice: ochrona indywidualna",
+        "A: eliminacja, zamknięcie instalacji B: organizacja pracy, rękawice: ochrona indywidualna",
+        "A: ochrona zbiorowa, zamknięcie instalacji B: ochrona zbiorowa, rękawice: organizacja pracy",
+        "A: eliminacja, zamknięcie instalacji B: ochrona zbiorowa, rękawice: ochrona indywidualna"
+      ],
+      "answer": 3,
+      "explanation": "W A usunięto zagrożenie związane z używaniem danego reagenta. W B reagent nadal występuje, a zamknięcie instalacji oddziela ludzi od niego, więc jest ochroną zbiorową. Rękawice chronią noszącego je pracownika.",
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "rq53",
+      "level": 3,
+      "module": "r3",
+      "question": "Nowy system zmniejsza liczbę drobnych urazów, ale zwiększa możliwość ciężkiego wypadku. Projektant uznaje zasadę GAMAB za spełnioną, ponieważ łączna liczba zdarzeń będzie mniejsza. Która ocena jest prawidłowa?",
+      "options": [
+        "Warunek spełniono, ponieważ GAMAB porównuje częstość zdarzeń bez uwzględniania ich skutków.",
+        "Warunek spełniono, jeżeli nowy system ma co najmniej tyle zabezpieczeń co dotychczasowy.",
+        "Wniosek nie jest uzasadniony; trzeba porównać bezpieczeństwo całego systemu, uwzględniając także ciężkość szkód.",
+        "Warunku nie można spełnić, jeżeli nowy system różni się rodzajem zagrożeń od dotychczasowego."
+      ],
+      "answer": 2,
+      "explanation": "GAMAB wymaga bezpieczeństwa co najmniej tak dobrego jak w porównywalnym systemie istniejącym. Sama mniejsza liczba zdarzeń nie dowodzi spełnienia tego warunku, jeśli możliwe skutki stają się cięższe. Trzeba ocenić cały system, uwzględniając prawdopodobieństwo i ciężkość szkód.",
+      "pages": [
+        134,
+        142
+      ]
+    },
+    {
+      "id": "rq54",
+      "level": 3,
+      "module": "r3",
+      "question": "Po zamontowaniu osłony ryzyko podczas zwykłej obsługi maszyny oceniono jako małe. Nie przeanalizowano czyszczenia, które wymaga zdjęcia osłony i wiąże się z innymi zagrożeniami. Co należy zrobić przed uznaniem oceny całej pracy za kompletną?",
+      "options": [
+        "Przypisać wszystkim czynnościom małe ryzyko na podstawie wyniku dla zwykłej obsługi",
+        "Uzupełnić ocenę o czyszczenie i dobrać zabezpieczenia do zagrożeń tej czynności",
+        "Przywrócić wcześniejszy wynik dla całej pracy, pomijając wpływ zamontowanej osłony",
+        "Uwzględnić czyszczenie w instrukcji, pozostawiając zakres oceny ryzyka bez zmian"
+      ],
+      "answer": 1,
+      "explanation": "Skuteczność osłony podczas zwykłej obsługi nie określa ryzyka podczas czyszczenia po jej zdjęciu. Ocena musi obejmować wszystkie wykonywane czynności i ich warunki. Dopiero uzupełnienie identyfikacji zagrożeń pozwala dobrać i sprawdzić właściwe środki.",
+      "pages": [
+        138,
+        143,
+        145
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego"
+      ]
+    },
+    {
+      "id": "rq55",
+      "level": 3,
+      "module": "r3",
+      "question": "Przed rozpoczęciem pracy można wybrać jeden z trzech wariantów. A: ryzyko niedopuszczalne, koszt wdrożenia 1 tys. zł, przewidywane straty roczne 1 tys. zł. B: ryzyko dopuszczalne, koszt 5 tys. zł, straty 2 tys. zł. C: ryzyko dopuszczalne, koszt 4 tys. zł, straty 4 tys. zł. Łączny koszt pierwszego roku to koszt wdrożenia plus przewidywane straty. Który wybór spełnia warunek dopuszczalności i ma najniższy łączny koszt?",
+      "options": [
+        "Wariant B, z łącznym kosztem 7 tys. zł",
+        "Wariant A, z łącznym kosztem 2 tys. zł",
+        "Wariant C, z łącznym kosztem 8 tys. zł",
+        "Wariant B, z łącznym kosztem 5 tys. zł"
+      ],
+      "answer": 0,
+      "explanation": "A kosztowałby 1 + 1 = 2 tys. zł, ale odpada z powodu niedopuszczalnego ryzyka. Spośród wariantów dopuszczalnych B kosztuje 5 + 2 = 7 tys. zł, a C kosztuje 4 + 4 = 8 tys. zł. B ma niższy łączny koszt. Kalkulacja ekonomiczna nie zastępuje warunku dopuszczalności.",
+      "pages": [
+        140,
+        145
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P640019441340266433694&html_klucz=28690&html_tresc_id=28723&html_tresc_root_id=28690"
+      ]
+    },
+    {
+      "id": "rq56",
+      "level": 3,
+      "module": "r4",
+      "question": "Jesteś sam przy dorosłym, który nagle upadł i nie reaguje. Miejsce jest bezpieczne, masz telefon z głośnikiem. Który plan postępowania jest właściwy?",
+      "options": [
+        "Oceniać oddech przez minutę, wezwać pomoc i uciskać dopiero po potwierdzeniu braku tętna",
+        "Najpierw prowadzić RKO przez dwie minuty, potem przerwać i zadzwonić po pomoc",
+        "Ułożyć osobę na boku, wezwać pomoc i rozpocząć uciski dopiero po zaniku westchnięć",
+        "Zadzwonić 112/999 na głośniku, ocenić oddech w trakcie łączenia i rozpocząć RKO, jeśli jest nieprawidłowy"
+      ],
+      "answer": 3,
+      "explanation": "Brak reakcji jest wskazaniem do niezwłocznego wezwania pomocy. W trakcie łączenia udrażnia się drogi oddechowe i krótko ocenia oddech. Nieprawidłowy oddech wymaga natychmiastowego RKO.",
+      "pages": [
+        146,
+        147
+      ],
+      "sources": [
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf",
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+        "https://pacjent.gov.pl/pogotowie-i-numer-alarmowy"
+      ]
+    },
+    {
+      "id": "rq57",
+      "level": 3,
+      "module": "r4",
+      "question": "Prowadzisz RKO dorosłego w stosunku 30:2. Po 30 uciśnięciach dwie próby oddechu nie unoszą klatki, mimo poprawienia ułożenia głowy. W ustach nie widać ciała obcego. Co robisz dalej?",
+      "options": [
+        "Przedłużasz przerwę i ponawiasz oddechy, aż klatka się uniesie",
+        "Przeszukujesz palcem jamę ustną, zanim wrócisz do uciskania",
+        "Wracasz do uciskania, a przed kolejnymi oddechami ponownie udrażniasz drogi oddechowe",
+        "Układasz osobę na boku i czekasz na odkrztuszenie przeszkody"
+      ],
+      "answer": 2,
+      "explanation": "Po dwóch próbach wróć do uciskania. Nie wydłużaj przerwy na oddechy ponad 10 sekund. Niewidocznego ciała obcego nie wolno szukać palcem, bo można pogorszyć niedrożność lub uszkodzić tkanki.",
+      "pages": [
+        148,
+        149,
+        151
+      ],
+      "sources": [
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/10/wytyczne-ERC-2025_pierwsza-pomoc_i_C.pdf"
+      ]
+    },
+    {
+      "id": "rq58",
+      "level": 3,
+      "module": "r4",
+      "question": "AED po analizie informuje, że wyładowanie nie jest zalecane. Dorosły nadal nie reaguje i nie oddycha prawidłowo. Co oznacza ten wynik dla dalszej pomocy?",
+      "options": [
+        "Przejdź do obserwacji, ponieważ AED potwierdził skuteczne krążenie",
+        "Od razu wznów RKO, ponieważ brak wskazań do wyładowania nie wyklucza zatrzymania krążenia",
+        "Odczekaj do następnej analizy, ponieważ najpierw trzeba potwierdzić wynik urządzenia",
+        "Prowadź same oddechy, ponieważ AED wykluczył potrzebę uciskania klatki"
+      ],
+      "answer": 1,
+      "explanation": "AED ocenia potrzebę wyładowania, a nie skuteczność krążenia. Są zatrzymania krążenia z rytmem niewymagającym defibrylacji. Przy utrzymujących się objawach natychmiast wznów RKO według poleceń AED.",
+      "pages": [],
+      "sources": [
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf"
+      ]
+    },
+    {
+      "id": "rq59",
+      "level": 3,
+      "module": "r4",
+      "question": "Podczas ćwiczenia RKO dorosłego wykonano równomiernie 28 uciśnięć w ciągu 15 sekund, bez przerw. Manekin pokazuje głębokość 4 cm i pełny powrót klatki. Co należy poprawić?",
+      "options": [
+        "Zachować tempo i zwiększyć głębokość do 5–6 cm",
+        "Zwolnić do 80–100/min i zwiększyć głębokość do 5–6 cm",
+        "Przyspieszyć do 120–140/min i zwiększyć głębokość do 5–6 cm",
+        "Zachować tempo i głębokość 4 cm"
+      ],
+      "answer": 0,
+      "explanation": "28 ÷ 15 × 60 = 112 uciśnięć/min, więc tempo mieści się w zakresie 100–120/min. Głębokość 4 cm jest za mała: trzeba uzyskać 5–6 cm, nadal pozwalając klatce w pełni wracać.",
+      "pages": [
+        150
+      ],
+      "sources": [
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf",
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+      ]
+    },
+    {
+      "id": "rq60",
+      "level": 3,
+      "module": "r4",
+      "question": "Zespół ratownictwa medycznego dotarł na miejsce i przygotowuje sprzęt, ale jeszcze nie przejął RKO. Poszkodowany nadal nie reaguje i nie oddycha prawidłowo, a Ty możesz dalej uciskać. Co robisz?",
+      "options": [
+        "Przerywasz RKO, ponieważ zespół już dotarł na miejsce",
+        "Przechodzisz na same oddechy do czasu podłączenia sprzętu",
+        "Robisz przerwę na samodzielną ocenę tętna przed przekazaniem pomocy",
+        "Kontynuujesz RKO do przejęcia działań lub polecenia ratowników"
+      ],
+      "answer": 3,
+      "explanation": "Przybycie zespołu nie oznacza jeszcze przejęcia resuscytacji. Przy utrzymujących się objawach kontynuuj pomoc do przejęcia działań lub polecenia ratowników, ograniczając przerwy.",
+      "pages": [
+        146,
+        149
+      ],
+      "sources": [
+        "https://www.prc.krakow.pl/wp-content/uploads/2026/07/wytyczne-ERC-2025_BLS_final.pdf",
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+      ]
+    }
+  ]
+}

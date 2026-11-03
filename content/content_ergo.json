@@ -1,0 +1,1341 @@
+{
+  "modules": [
+    {
+      "id": "e1",
+      "title": "Ergonomia i układ człowiek–maszyna",
+      "subtitle": "Dopasowanie pracy do człowieka i przepływ informacji podczas obsługi maszyny.",
+      "minutes": 6,
+      "pages": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        91
+      ],
+      "sections": [
+        {
+          "title": "Cel i zakres ergonomii",
+          "body": "<p><strong>Ergonomia</strong> dostosowuje narzędzia, stanowiska, organizację i środowisko pracy do budowy oraz możliwości psychofizycznych człowieka. Celem jest sprawna i bezpieczna praca przy możliwie małym <strong>koszcie biologicznym</strong>, czyli obciążeniu organizmu. Wzrost wydajności sam nie dowodzi poprawy ergonomii, jeśli jednocześnie rosną zmęczenie lub liczba błędów.</p><p>Interdyscyplinarność oznacza łączenie wiedzy o człowieku z techniką i organizacją. Przykładowo wymiary i zasięg rąk pomagają rozmieścić przyciski, wiedza o przetwarzaniu informacji pomaga dobrać ich opisy, a konstrukcja maszyny musi umożliwić te rozwiązania.</p>"
+        },
+        {
+          "title": "Etapy wprowadzania rozwiązań",
+          "body": "<table><thead><tr><th>Kierunek</th><th>Zakres</th></tr></thead><tbody><tr><td>Ergonomia koncepcyjna (prospektywna)</td><td>Uwzględnianie człowieka podczas projektowania nowych maszyn, stanowisk i pomieszczeń.</td></tr><tr><td>Ergonomia korekcyjna</td><td>Analiza i poprawa już istniejących stanowisk.</td></tr><tr><td>Atestacja prototypów</td><td>Ocena wykonanego prototypu przed produkcją seryjną, obejmująca wymagania bezpieczeństwa i ergonomii.</td></tr></tbody></table><p>Poprawka w dokumentacji nowego stanowiska nadal należy do projektowania koncepcyjnego. Atestacja łączy oba podejścia: pozwala zmienić istniejący prototyp i zapobiec powieleniu jego wad w serii.</p>"
+        },
+        {
+          "title": "Sygnał, decyzja i działanie",
+          "body": "<p>Maszyna przekazuje informację przez <strong>element sygnalizacyjny</strong>, np. wskaźnik temperatury. <strong>Receptory</strong>, czyli narządy zmysłów, odbierają bodźce. Układ nerwowy przetwarza informację i wybiera odpowiedź. <strong>Efektory</strong>, przede wszystkim mięśnie rąk i nóg, wykonują ruch oddziałujący na <strong>element sterowniczy</strong>, np. przycisk lub dźwignię.</p><p>Łańcuch obsługi to <strong>sygnał → odbiór → przetwarzanie i decyzja → ruch sterujący → zmiana stanu maszyny</strong>. Informacja o nowym stanie pozwala operatorowi sprawdzić skutek działania. Potwierdzenie wysłania polecenia nie musi oznaczać, że maszyna już je wykonała.</p>"
+        },
+        {
+          "title": "Ocena całego układu",
+          "body": "<p>Trzeba dopasować człowieka, maszynę i środowisko jako współdziałający układ. Hałas może zagłuszać alarm, nieczytelne opisy utrudniać wybór odpowiedzi, a odległy przycisk wydłużać ruch. Pomocna zmiana usuwa przyczynę trudności: sprawny słuch nie zapewnia odbioru alarmu w hałasie, a skrócenie zasięgu do przycisku nie wyjaśnia jego niejednoznacznego opisu.</p><p>Ocena usprawnienia obejmuje obciążenie i bezpieczeństwo człowieka, błędy oraz sprawność pracy. Korzyści mogą obejmować mniejsze zmęczenie, mniej braków produkcyjnych, niższą absencję i większą satysfakcję. Spadek kosztu braków opisuje tylko jedną część korzyści; obciążenie pracowników, samopoczucie i koszt samej przebudowy wymagają odrębnej oceny.</p>"
+        }
+      ],
+      "takeaways": [
+        "Ergonomia łączy wiedzę o człowieku, technice i organizacji pracy.",
+        "Etap interwencji odróżnia projektowanie, korekcję i ocenę prototypu.",
+        "Odbiór sygnału, decyzja i ruch mogą wymagać różnych usprawnień."
+      ],
+      "trap": "Potwierdzenie przyjęcia polecenia nie jest potwierdzeniem jego wykonania.",
+      "abstract": "Ergonomia dostosowuje pracę do możliwości człowieka, ograniczając obciążenie i błędy. Rozróżnia projektowanie nowych rozwiązań, poprawianie istniejących oraz ocenę prototypów. Obsługa maszyny obejmuje odbiór sygnału, decyzję i działanie, na które wpływają warunki otoczenia.",
+      "references": []
+    },
+    {
+      "id": "e2",
+      "title": "Wzrok, słuch i decybele",
+      "subtitle": "Działanie wzroku i słuchu oraz przeliczanie zmian natężenia na decybele.",
+      "minutes": 6,
+      "pages": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "sections": [
+        {
+          "title": "Oko: odbiór światła i ostrość",
+          "body": "<p><strong>Soczewka</strong> skupia światło na <strong>siatkówce</strong>, której fotoreceptory zamieniają je w sygnały nerwowe. Nerw wzrokowy przekazuje je do mózgu. <strong>Tęczówka</strong> reguluje wielkość źrenicy, czyli otworu wpuszczającego światło.</p><p><strong>Akomodacja</strong> dostosowuje ostrość do odległości: przy patrzeniu z bliska soczewka staje się bardziej wypukła i silniej skupia światło; w dal — spłaszcza się. Mięsień rzęskowy przy patrzeniu z bliska kurczy się, a napięcie więzadełek soczewki maleje. <strong>Adaptacja</strong> dostosowuje widzenie do jasności.</p><p><strong>Punkt bliży</strong> to najbliższy punkt ostrego widzenia, a <strong>punkt dali</strong> odpowiada widzeniu bez akomodacji. Przedział między nimi to zakres akomodacji. Punkt bliży oddala się z wiekiem. W oku miarowym punkt dali leży w nieskończoności optycznej.</p>"
+        },
+        {
+          "title": "Światło i barwy",
+          "body": "<p>Światło widzialne obejmuje orientacyjnie <strong>400–800 nm</strong>. Trzy typy <strong>czopków</strong> różnią się czułością na długość fali i umożliwiają rozróżnianie barw.</p><p><strong>Protanopia</strong> dotyczy mechanizmu czerwieni, a <strong>deuteranopia</strong> — zieleni. Obie utrudniają rozróżnianie czerwieni i zieleni, ale nie oznaczają całkowitego braku widzenia barw. Dlatego sygnały na panelu powinny różnić się także napisem lub kształtem.</p>"
+        },
+        {
+          "title": "Ucho i fala dźwiękowa",
+          "body": "<p><strong>Ucho zewnętrzne</strong> kieruje fale do błony bębenkowej. W jamie bębenkowej <strong>ucha środkowego</strong> młoteczek, kowadełko i strzemiączko przekazują drgania dalej. <strong>Trąbka Eustachiusza</strong> łączy jamę z gardłem i wyrównuje ciśnienie. W <strong>uchu wewnętrznym</strong> ślimak przekształca drgania w sygnały nerwowe; kanały półkoliste uczestniczą w utrzymaniu równowagi.</p><p>Dźwięk w powietrzu jest <strong>falą mechaniczną podłużną</strong>: cząstki drgają równolegle do kierunku rozchodzenia się fali. Nie wędrują z falą od źródła do odbiorcy. Ciśnienie akustyczne to odchylenie ciśnienia od wartości otoczenia.</p>"
+        },
+        {
+          "title": "Czułość słuchu",
+          "body": "<p><strong>Próg słyszalności</strong> to najmniejsze wykrywane natężenie dla danej częstotliwości. Wzrost progu oznacza gorszą czułość. <strong>Próg bólu</strong> oznacza pojawienie się bólu. Oba zależą od częstotliwości.</p><p>Orientacyjny zakres słuchu: <strong>20 Hz–20 kHz</strong>, największa czułość: kilka kHz. Z wiekiem zwykle najpierw pogarsza się słyszenie wysokich częstotliwości. Sygnał może wtedy przestać być wykrywany mimo niezmienionej emisji.</p>"
+        },
+        {
+          "title": "Decybele: natężenie a jego poziom",
+          "body": "<p>Natężenie <strong>I</strong> mierzymy w W/m², a jego poziom <strong>L</strong> w dB. <strong>ΔL = 10 log₁₀(I₂/I₁)</strong>; odwrotnie: <strong>I₂/I₁ = 10<sup>ΔL/10</sup></strong>. Natężenia w ilorazie muszą mieć te same jednostki.</p><table><thead><tr><th>Natężenie</th><th>Zmiana poziomu</th></tr></thead><tbody><tr><td>×2</td><td>około +3 dB</td></tr><tr><td>×10</td><td>+10 dB</td></tr><tr><td>×100</td><td>+20 dB</td></tr></tbody></table><p>Dwa podwojenia to ×4 i około +6 dB. Dziesięciokrotny spadek daje −10 dB. Nie utożsamiaj mnożnika fizycznego natężenia z mnożnikiem odczuwanej głośności.</p>"
+        }
+      ],
+      "takeaways": [
+        "Akomodacja zmienia kształt soczewki i ostrość dla danej odległości. Adaptacja dotyczy oświetlenia.",
+        "Próg słyszalności rośnie przy pogorszeniu słuchu. Zmiany związane z wiekiem dotyczą zwykle najpierw wysokich częstotliwości.",
+        "+3 dB ≈ ×2 natężenia, +10 dB = ×10, +20 dB = ×100."
+      ],
+      "trap": "Wzrost poziomu o 20 dB oznacza 100 razy większe natężenie, a nie wzrost o 20%.",
+      "abstract": "Akomodacja ustawia ostrość, a adaptacja dostosowuje wzrok do oświetlenia. Kosteczki słuchowe przekazują drgania do ucha wewnętrznego. Podwojenie natężenia dźwięku to około +3 dB, a wzrost dziesięciokrotny to +10 dB.",
+      "references": [
+        {
+          "title": "National Eye Institute: How the Eyes Work",
+          "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"
+        },
+        {
+          "title": "Moran Eye Center: Objective Refraction Techniques",
+          "url": "https://morancore.utah.edu/section-03-clinical-optics/objective-refraction-techniques-retinoscopy/"
+        },
+        {
+          "title": "National Eye Institute: Types of Color Vision Deficiency",
+          "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency"
+        },
+        {
+          "title": "MedlinePlus Genetics: Color vision deficiency",
+          "url": "https://www.medlineplus.gov/genetics/condition/color-vision-deficiency/"
+        },
+        {
+          "title": "NIDCD: How Do We Hear?",
+          "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+        },
+        {
+          "title": "MedlinePlus Genetics: Age-related hearing loss",
+          "url": "https://medlineplus.gov/genetics/condition/age-related-hearing-loss/"
+        },
+        {
+          "title": "OSHA Technical Manual: Noise",
+          "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+        },
+        {
+          "title": "National Eye Institute: How eyes adapt to the dark",
+          "url": "https://www.nei.nih.gov/research-and-training/research-news/scientists-shine-light-how-eyes-adapt-dark"
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "title": "Pamięć, decyzje i czas odpowiedzi",
+      "subtitle": "Zapamiętywanie, ocena informacji i wykonanie działania.",
+      "minutes": 5,
+      "pages": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "abstract": "Pamięć obejmuje kodowanie, przechowywanie i odtwarzanie. Porcjowanie porządkuje materiał, a samosprawdzanie ćwiczy jego wydobywanie. Czas odpowiedzi to suma czasu reakcji i ruchu, dlatego sprawniejsza decyzja i krótsze sięganie wpływają na różne części odpowiedzi.",
+      "sections": [
+        {
+          "title": "Pamięć",
+          "body": "<p><strong>Kodowanie</strong> tworzy zapis nowej informacji. <strong>Przechowywanie</strong> utrzymuje ten zapis, a <strong>odtwarzanie</strong> pozwala wydobyć informację, np. podać zapamiętaną instrukcję. Kolejność tych faz to: kodowanie → przechowywanie → odtwarzanie.</p><p>Pamięć <strong>jawna</strong> ujawnia się w świadomym przypominaniu. Pamięć <strong>ukryta</strong> wpływa na wykonanie zadania bez świadomego przypominania wcześniejszego doświadczenia. Kryterium tego podziału jest sposób wydobycia informacji, a nie długość jej przechowywania.</p>"
+        },
+        {
+          "title": "Zapamiętywanie i powtórki",
+          "body": "<p><strong>Porcjowanie</strong> łączy elementy według znaczenia lub podobieństwa, np. kroki procedury w etapy: przygotowanie, wykonanie, kontrola. <strong>Przeuczenie</strong> oznacza dalsze powtarzanie materiału już opanowanego. <strong>Przeglądanie</strong> to okresowe wracanie do treści i uzupełnianie pominięć.</p><p><strong>Aktywne powtarzanie</strong> polega na odtwarzaniu treści, np. własnymi słowami. <strong>Egzaminowanie siebie</strong> łączy pytanie, odpowiedź z pamięci i sprawdzenie. Rozpoznanie poprawnego opisu nie gwarantuje, że uda się samodzielnie odtworzyć całość.</p><p>Typowa krzywa Ebbinghausa przedstawia szybki początkowy spadek pamiętania, który później zwalnia. Powtórki pomagają utrwalać materiał. Tempo zapominania zależy od warunków nauki i materiału.</p>"
+        },
+        {
+          "title": "Decyzje i błędy oceny",
+          "body": "<p>Decyzja wymaga tworzenia i oceny możliwych rozwiązań oraz wyboru działania. <strong>Błędy poznawcze</strong> zniekształcają ocenę, np. przez selektywne przypominanie zdarzeń lub błędne ocenianie prawdopodobieństwa.</p><p><strong>Atrybucja</strong> to wnioskowanie o przyczynach zachowania, np. przypisywanie go cechom lub intencjom osoby. Uznanie pracownika za nieuważnego na podstawie jednego błędu jest atrybucją. Pominięcie warunków pracy może prowadzić do błędnej oceny. <strong>Stereotyp</strong> to utrwalone, uproszczone przekonanie, np. o grupie osób, podtrzymywane mimo informacji, które mu przeczą.</p>"
+        },
+        {
+          "title": "Reakcja i ruch",
+          "body": "<p><strong>Czas odpowiedzi = czas reakcji + czas ruchu.</strong> Czas reakcji biegnie od pojawienia się bodźca do rozpoczęcia ruchu. Obejmuje odbiór sygnału, jego uświadomienie, przetwarzanie i wybór odpowiedzi. Czas ruchu obejmuje wykonanie czynności i zależy m.in. od odległości, kierunku i rodzaju ruchu.</p><p>Uproszczenie wyboru odpowiedzi może skrócić reakcję. Zmniejszenie odległości do przycisku może skrócić ruch. Przy reakcji 0,25 s i ruchu 0,40 s odpowiedź trwa 0,65 s. Jeżeli znamy czas odpowiedzi i ruchu, czas reakcji wyznaczamy przez odejmowanie.</p>"
+        }
+      ],
+      "takeaways": [
+        "Kodowanie → przechowywanie → odtwarzanie.",
+        "Porcjowanie porządkuje materiał, a samosprawdzanie ćwiczy jego odtwarzanie.",
+        "Czas odpowiedzi = czas reakcji + czas ruchu."
+      ],
+      "trap": "Rozpoczęcie ruchu kończy czas reakcji, ale wykonanie działania wymaga jeszcze czasu ruchu.",
+      "references": [
+        {
+          "title": "Schacter: Implicit Memory: History and Current Status",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/3/137/files/2022/06/schacter1987.pdf"
+        },
+        {
+          "title": "Murre i Dros: Replication and Analysis of Ebbinghaus’ Forgetting Curve",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644"
+        },
+        {
+          "title": "Roediger i Karpicke: Test-Enhanced Learning",
+          "url": "https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.2006.01693.x/"
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "title": "Antropometria i projektowanie stanowisk",
+      "subtitle": "Wymiary ciała, zasięgi rąk i sens 5., 50. oraz 95. centyla.",
+      "minutes": 6,
+      "pages": [
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "sections": [
+        {
+          "title": "Pomiary ciała",
+          "body": "<p><strong>Antropometria</strong> obejmuje pomiary ciała. Klasyczna opisuje sylwetkę w określonych pozycjach pomiarowych, ergonomiczna uwzględnia naturalną pozycję podczas czynności. Pomiary <strong>statyczne</strong> dotyczą ustalonej pozycji: wysokości, długości, szerokości, obwodów i kątów ustawienia części ciała. Pomiary <strong>dynamiczne</strong> opisują zasięgi i zakresy ruchu, np. skrętu głowy. Goniometria to pomiar kątów, statycznych lub zakresów ruchu.</p>"
+        },
+        {
+          "title": "Płaszczyzny pomiarowe",
+          "body": "<p><strong>Strzałkowa środkowa</strong> dzieli ciało na stronę lewą i prawą. <strong>Czołowa</strong> dzieli je na część przednią i tylną, czyli brzuszną i grzbietową. <strong>Pozioma</strong> oddziela część górną od dolnej.</p>"
+        },
+        {
+          "title": "Zasięgi i rozmieszczenie elementów",
+          "body": "<p><strong>Normalny</strong> wyznacza ruch przedramienia względem łokcia. To dogodna strefa częstej manipulacji. Wspólny obszar normalnych zasięgów obu rąk służy pracy oburęcznej. <strong>Maksymalny</strong> wyznacza ruch wyprostowanej kończyny względem barku, bez pochylania tułowia. Można tam umieszczać rzadziej używane elementy. <strong>Wymuszony</strong> przekracza ten zasięg i wymaga ruchu tułowia. Samo dosięganie nie potwierdza wygody częstej pracy.</p>"
+        },
+        {
+          "title": "Centyle i dobór wymiarów",
+          "body": "<p><strong>5. centyl</strong> oznacza wartość, której nie przekracza około 5% populacji. Dla <strong>95. centyla</strong> jest to około 95%. <strong>50. centyl to mediana</strong>, czyli środek uporządkowanego rozkładu, a nie definicja średniej arytmetycznej. Przedział 5.–95. centyla obejmuje środkowe <strong>90% wartości jednej cechy</strong>. Ten sam centyl wzrostu nie oznacza tego samego centyla zasięgu. Dopasowanie kilku wymiarów wymaga wspólnej oceny.</p><p>Przy przyjęciu progów 5. i 95. centyla odległość elementów ogranicza krótszy zasięg, czyli 5. centyl. Wolną przestrzeń, np. na kolana, dobiera się do większych wymiarów, czyli 95. centyla. Regulacja pozwala objąć szerszy zakres użytkowników. Wymagany ruch musi mieścić się w ich możliwościach.</p>"
+        },
+        {
+          "title": "Sprawdzanie projektu",
+          "body": "<p><strong>Metoda statystyczna</strong> obejmuje doświadczalne dopasowanie urządzeń z udziałem użytkowników. <strong>Manekiny płaskie</strong> odwzorowują proporcje sylwetki w skali 1:1, lecz nie pokazują odczuć ani rzeczywistej dynamiki pracy. <strong>Metoda graficzna</strong> porównuje warianty komputerowo. <strong>Eksperymentalna</strong> wykorzystuje modele stanowiska i użytkowników reprezentujących wartości progowe oraz medianę. Do oceny ruchu i wygody służą próby czynności na modelu w skali rzeczywistej. Dobiera się uczestników według wymiarów istotnych dla zadania.</p>"
+        }
+      ],
+      "takeaways": [
+        "Pomiary statyczne opisują ustaloną pozycję, a dynamiczne zakresy ruchu i zasięgi.",
+        "Częsta praca wymaga zasięgu normalnego, a praca oburęczna wspólnego pola obu rąk.",
+        "Przedział 5.–95. centyla obejmuje 90% wartości jednej cechy."
+      ],
+      "trap": "Dopasowanie jednej cechy do 90% populacji nie dowodzi dopasowania kilku cech do tych samych osób.",
+      "abstract": "Wymiary statyczne opisują wielkość ciała, a dynamiczne jego możliwości ruchu. Częstą pracę umieszcza się w zasięgu normalnym. Centyle dobiera się do funkcji: krótszy zasięg ogranicza odległość elementów, a większe wymiary ciała wyznaczają potrzebną wolną przestrzeń.",
+      "references": [
+        {
+          "title": "FAA, Human Factors Design Standard, antropometria: wymiary ograniczające i wolna przestrzeń",
+          "url": "https://hf.tc.faa.gov/publications/2016-12-human-factors-design-standard/full_text.pdf"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "eq01",
+      "level": 1,
+      "module": "e1",
+      "question": "Co jest podstawowym celem ergonomii?",
+      "options": [
+        "Dostosowanie pracy do możliwości psychofizycznych człowieka",
+        "Dobór pracowników do niezmiennych wymagań stanowiska",
+        "Zwiększenie tempa produkcji przez skracanie cyklu maszyny",
+        "Ujednolicenie sposobu obsługi wszystkich urządzeń w zakładzie"
+      ],
+      "answer": 0,
+      "explanation": "Ergonomia dopasowuje pracę, wyposażenie i warunki otoczenia do człowieka. Wydajność i jakość są korzyściami tego dopasowania, a nie miarami zastępującymi zdrowie i bezpieczeństwo.",
+      "pages": [
+        77,
+        78
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq02",
+      "level": 1,
+      "module": "e1",
+      "question": "Ergonomia koncepcyjna polega na:",
+      "options": [
+        "Modyfikowaniu stanowisk będących już w użytkowaniu",
+        "Uwzględnianiu możliwości człowieka w projekcie nowego stanowiska",
+        "Sprawdzaniu wykonanego prototypu przed produkcją seryjną",
+        "Ocenianiu obciążenia pracowników na istniejącym stanowisku"
+      ],
+      "answer": 1,
+      "explanation": "Ergonomia koncepcyjna działa podczas projektowania nowego rozwiązania. Analiza istniejącego stanowiska i jego poprawa należą do ergonomii korekcyjnej, a badanie wykonanego prototypu jest odrębnym etapem oceny.",
+      "pages": [
+        80
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq03",
+      "level": 1,
+      "module": "e1",
+      "question": "Która czynność jest przykładem odbioru informacji przez receptory?",
+      "options": [
+        "Wybranie sposobu reakcji na usłyszany alarm",
+        "Przypomnienie sobie znaczenia usłyszanego alarmu",
+        "Usłyszenie dźwięku alarmu uruchomionego przez maszynę",
+        "Naciśnięcie przycisku po usłyszeniu alarmu"
+      ],
+      "answer": 2,
+      "explanation": "Narząd słuchu jako receptor odbiera bodziec dźwiękowy. Rozpoznanie znaczenia i wybór odpowiedzi należą do przetwarzania informacji, a naciśnięcie przycisku jest działaniem wykonawczym.",
+      "pages": [
+        81,
+        84
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq04",
+      "level": 1,
+      "module": "e1",
+      "question": "Który element maszyny przekazuje operatorowi informację o jej stanie?",
+      "options": [
+        "Przycisk wyboru kierunku obrotów",
+        "Dźwignia zmiany przełożenia",
+        "Pokrętło ustawiania prędkości",
+        "Wskaźnik aktualnej temperatury"
+      ],
+      "answer": 3,
+      "explanation": "Wskaźnik temperatury jest elementem sygnalizacyjnym. Przyciski, dźwignie i pokrętła z podanych odpowiedzi są elementami sterowniczymi, przez które operator zmienia działanie maszyny.",
+      "pages": [
+        81
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq05",
+      "level": 1,
+      "module": "e1",
+      "question": "Co oznacza interdyscyplinarny charakter ergonomii?",
+      "options": [
+        "Łączenie wiedzy o człowieku z wiedzą techniczną i organizacyjną",
+        "Badanie reakcji człowieka na pracę z perspektywy nauk medycznych",
+        "Opisywanie sprawności maszyn za pomocą techniki i ekonomiki produkcji",
+        "Badanie zachowania pracownika za pomocą psychologii i socjologii pracy"
+      ],
+      "answer": 0,
+      "explanation": "Ergonomia łączy nauki o człowieku z naukami technicznymi i organizacyjnymi. Każda z pozostałych odpowiedzi opisuje część potrzebnej wiedzy, lecz pomija współdziałanie człowieka z techniką i organizacją.",
+      "pages": [
+        78,
+        79
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq06",
+      "level": 1,
+      "module": "e2",
+      "question": "Akomodacja oka to:",
+      "options": [
+        "Dostosowanie widzenia do poziomu oświetlenia",
+        "Dostosowanie ostrości do odległości przedmiotu",
+        "Regulacja ilości światła przez zmianę źrenicy",
+        "Zmiana kierunku patrzenia przez obrót gałki ocznej"
+      ],
+      "answer": 1,
+      "explanation": "Akomodacja zmienia kształt soczewki, a przez to ogniskowanie. Nie jest tym samym co adaptacja do oświetlenia.",
+      "pages": [
+        87,
+        88
+      ]
+    },
+    {
+      "id": "eq07",
+      "level": 1,
+      "module": "e2",
+      "question": "Która struktura oka reguluje wielkość źrenicy?",
+      "options": [
+        "Siatkówka",
+        "Nerw wzrokowy",
+        "Tęczówka",
+        "Ciało szkliste"
+      ],
+      "answer": 2,
+      "explanation": "Źrenica jest otworem, a tęczówka działa jak regulowana przesłona. Siatkówka odbiera światło.",
+      "pages": [
+        85
+      ]
+    },
+    {
+      "id": "eq08",
+      "level": 1,
+      "module": "e2",
+      "question": "W której strukturze znajdują się młoteczek, kowadełko i strzemiączko?",
+      "options": [
+        "W przewodzie słuchowym zewnętrznym",
+        "W ślimaku",
+        "W przedsionku",
+        "W jamie bębenkowej"
+      ],
+      "answer": 3,
+      "explanation": "Kosteczki słuchowe leżą w jamie bębenkowej ucha środkowego. Przekazują drgania błony bębenkowej do ucha wewnętrznego. Ślimak i przedsionek należą do ucha wewnętrznego.",
+      "pages": [
+        92
+      ],
+      "sources": [
+        "https://www.nidcd.nih.gov/health/how-do-we-hear"
+      ]
+    },
+    {
+      "id": "eq09",
+      "level": 1,
+      "module": "e2",
+      "question": "Dwukrotny wzrost natężenia dźwięku oznacza wzrost poziomu natężenia o około:",
+      "options": [
+        "3 dB",
+        "2 dB",
+        "10 dB",
+        "20 dB"
+      ],
+      "answer": 0,
+      "explanation": "Poziom natężenia ma skalę logarytmiczną. Dwukrotny wzrost natężenia daje zmianę 10 log₁₀(2) ≈ 3 dB.",
+      "pages": [
+        95
+      ],
+      "sources": [
+        "https://www.osha.gov/otm/section-3-health-hazards/chapter-5"
+      ]
+    },
+    {
+      "id": "eq10",
+      "level": 1,
+      "module": "e2",
+      "question": "Próg słyszalności oznacza:",
+      "options": [
+        "Największe natężenie przed pojawieniem się bólu",
+        "Najmniejsze wykrywane natężenie dźwięku",
+        "Najwyższą częstotliwość możliwą do usłyszenia",
+        "Najmniejszy poziom umożliwiający zrozumienie mowy"
+      ],
+      "answer": 1,
+      "explanation": "Próg słyszalności to najmniejsze natężenie, przy którym wykrywa się dźwięk o danej częstotliwości. Wykrycie dźwięku nie musi jeszcze oznaczać zrozumienia mowy. Próg bólu opisuje inną granicę.",
+      "pages": [
+        96
+      ]
+    },
+    {
+      "id": "eq11",
+      "level": 1,
+      "module": "e3",
+      "question": "Prawidłowa kolejność faz pamięci to:",
+      "options": [
+        "Odtwarzanie → kodowanie → przechowywanie",
+        "Przechowywanie → odtwarzanie → kodowanie",
+        "Kodowanie → przechowywanie → odtwarzanie",
+        "Kodowanie → odtwarzanie → przechowywanie"
+      ],
+      "answer": 2,
+      "explanation": "Kodowanie tworzy zapis informacji, przechowywanie go utrzymuje, a odtwarzanie pozwala później wydobyć informację.",
+      "pages": [
+        101
+      ]
+    },
+    {
+      "id": "eq12",
+      "level": 1,
+      "module": "e3",
+      "question": "Pamięć jawna ujawnia się w:",
+      "options": [
+        "Wpływie doświadczenia na działanie bez świadomego przypominania",
+        "Utrzymywaniu informacji bez jej aktualnego odtwarzania",
+        "Tworzeniu śladu nowo odebranej informacji",
+        "Świadomym przypominaniu wcześniej zapamiętanej informacji"
+      ],
+      "answer": 3,
+      "explanation": "Pamięć jawna wiąże się ze świadomym przypominaniem. Wpływ doświadczenia bez świadomego przypominania charakteryzuje pamięć ukrytą. Pozostałe opisy dotyczą przechowywania i kodowania.",
+      "pages": [
+        101,
+        102
+      ],
+      "sources": [
+        "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/3/137/files/2022/06/schacter1987.pdf"
+      ]
+    },
+    {
+      "id": "eq13",
+      "level": 1,
+      "module": "e3",
+      "question": "Porcjowanie jako technika zapamiętywania polega na:",
+      "options": [
+        "Grupowaniu informacji według pewnej zasady",
+        "Powtarzaniu materiału po jego pierwszym opanowaniu",
+        "Okresowym przeglądaniu wcześniej poznanego materiału",
+        "Odtwarzaniu informacji bez patrzenia w notatki"
+      ],
+      "answer": 0,
+      "explanation": "Grupowanie według podobieństwa lub znaczenia zmienia wiele osobnych elementów w uporządkowane porcje.",
+      "pages": [
+        103
+      ]
+    },
+    {
+      "id": "eq14",
+      "level": 1,
+      "module": "e3",
+      "question": "Czas odpowiedzi człowieka na bodziec jest sumą:",
+      "options": [
+        "Czasu odbioru bodźca i czasu wyboru odpowiedzi",
+        "Czasu reakcji i czasu wykonania ruchu",
+        "Czasu reakcji i czasu samego podejmowania decyzji",
+        "Czasu ruchu i czasu zatrzymywania się maszyny"
+      ],
+      "answer": 1,
+      "explanation": "Czas odpowiedzi obejmuje okres od pojawienia się bodźca do zakończenia czynności: najpierw reakcję, następnie ruch. Odbiór bodźca i wybór odpowiedzi są częściami reakcji. Czas zatrzymywania się maszyny nie jest częścią odpowiedzi człowieka.",
+      "pages": [
+        107
+      ]
+    },
+    {
+      "id": "eq15",
+      "level": 1,
+      "module": "e3",
+      "question": "Atrybucja polega na:",
+      "options": [
+        "Ocenianiu prawdopodobieństwa zdarzenia na podstawie jego częstości",
+        "Wybieraniu działania spośród rozważanych sposobów rozwiązania problemu",
+        "Wnioskowaniu o cechach lub intencjach osoby na podstawie jej zachowania",
+        "Przypominaniu zdarzeń pasujących do wcześniej przyjętej oceny"
+      ],
+      "answer": 2,
+      "explanation": "Atrybucja wiąże obserwowane zachowanie z jego możliwymi przyczynami, np. intencjami lub cechami osoby. Samo przypisanie przyczyny nie oznacza jeszcze, że wniosek jest poprawny.",
+      "pages": [
+        105
+      ]
+    },
+    {
+      "id": "eq16",
+      "level": 1,
+      "module": "e4",
+      "question": "Który pomiar należy do antropometrii statycznej?",
+      "options": [
+        "Zasięg ręki podczas sięgania do przodu",
+        "Zakres skrętu głowy w obie strony",
+        "Zakres zgięcia kończyny w stawie łokciowym",
+        "Szerokość barków w ustalonej pozycji"
+      ],
+      "answer": 3,
+      "explanation": "Szerokość barków jest wymiarem mierzonym w ustalonej pozycji. Pozostałe pomiary opisują możliwości ruchu: zasięg albo zakres zmian kąta.",
+      "pages": [
+        109,
+        110
+      ]
+    },
+    {
+      "id": "eq17",
+      "level": 1,
+      "module": "e4",
+      "question": "Goniometria służy do pomiaru:",
+      "options": [
+        "Kątów ustawienia i zakresów ruchu części ciała",
+        "Obwodów i przekrojów poprzecznych części ciała",
+        "Długości i proporcji poszczególnych części ciała",
+        "Szerokości i głębokości poszczególnych części ciała"
+      ],
+      "answer": 0,
+      "explanation": "Goniometria mierzy kąty. W pomiarze statycznym opisuje ustalone ustawienie części ciała, a w dynamicznym zakres zmian kąta podczas ruchu.",
+      "pages": [
+        110
+      ]
+    },
+    {
+      "id": "eq18",
+      "level": 1,
+      "module": "e4",
+      "question": "Co odróżnia zasięg wymuszony od maksymalnego?",
+      "options": [
+        "Obrót przedramienia względem stawu łokciowego",
+        "Dodatkowy ruch tułowia po wyczerpaniu zasięgu kończyny",
+        "Ruch wyprostowanej kończyny względem stawu barkowego",
+        "Współpraca obu rąk w ich wspólnym polu"
+      ],
+      "answer": 1,
+      "explanation": "Zasięg maksymalny obejmuje ruch wyprostowanej kończyny względem barku bez pochylenia tułowia. Sięgnięcie dalej, wymagające dodatkowego ruchu tułowia, oznacza zasięg wymuszony.",
+      "pages": [
+        113,
+        114
+      ]
+    },
+    {
+      "id": "eq19",
+      "level": 1,
+      "module": "e4",
+      "question": "50. centyl cechy antropometrycznej jest z definicji:",
+      "options": [
+        "Średnią arytmetyczną wszystkich wartości tej cechy",
+        "Najczęściej występującą wartością tej cechy",
+        "Medianą uporządkowanych wartości tej cechy",
+        "Połową największej zmierzonej wartości tej cechy"
+      ],
+      "answer": 2,
+      "explanation": "50. centyl to mediana, która dzieli uporządkowane wartości na dwie połowy. Średnia arytmetyczna powstaje przez podzielenie sumy wartości przez ich liczbę. Średnia i mediana mogą być równe, ale mają różne definicje.",
+      "pages": [
+        116
+      ]
+    },
+    {
+      "id": "eq20",
+      "level": 1,
+      "module": "e4",
+      "question": "Zakres od 5. do 95. centyla obejmuje około:",
+      "options": [
+        "95% wartości danej cechy",
+        "50% wartości danej cechy",
+        "100% wartości danej cechy",
+        "90% wartości danej cechy"
+      ],
+      "answer": 3,
+      "explanation": "95 minus 5 daje 90 punktów procentowych rozkładu. Po 5% pozostaje przy obu krańcach.",
+      "pages": [
+        116
+      ]
+    },
+    {
+      "id": "eq21",
+      "level": 2,
+      "module": "e1",
+      "question": "Na stanowisku używanym od kilku lat obniżono blat i przeniesiono przyciski bliżej operatora. Jak sklasyfikować te działania?",
+      "options": [
+        "Jako ergonomię korekcyjną",
+        "Jako ergonomię koncepcyjną",
+        "Jako atestację prototypu",
+        "Jako pomiary antropometryczne"
+      ],
+      "answer": 0,
+      "explanation": "Zmodyfikowano istniejące stanowisko, więc jest to ergonomia korekcyjna. Pomiary wymiarów ciała mogą pomóc zaplanować taką zmianę, ale samo przebudowanie stanowiska nie jest pomiarem.",
+      "pages": [
+        80
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq22",
+      "level": 2,
+      "module": "e1",
+      "question": "Operator reaguje na nowy sygnał ostrzegawczy maszyny. Która kolejność opisuje tę reakcję?",
+      "options": [
+        "Sygnał maszyny → wybór odpowiedzi → odbiór zmysłowy → ruch sterujący",
+        "Sygnał maszyny → odbiór zmysłowy → wybór odpowiedzi → ruch sterujący",
+        "Odbiór zmysłowy → sygnał maszyny → wybór odpowiedzi → ruch sterujący",
+        "Sygnał maszyny → odbiór zmysłowy → ruch sterujący → wybór odpowiedzi"
+      ],
+      "answer": 1,
+      "explanation": "Sygnał musi zostać odebrany przez receptory i przetworzony przed wykonaniem wybranej odpowiedzi. Ruch efektorów oddziałuje następnie na element sterowniczy maszyny.",
+      "pages": [
+        81
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq23",
+      "level": 2,
+      "module": "e1",
+      "question": "Badanie gotowego prototypu wykazało zbyt duży opór dźwigni. Zmieniono jej konstrukcję przed produkcją seryjną. Dlaczego taki proces łączy podejście koncepcyjne i korekcyjne?",
+      "options": [
+        "Obejmuje naprawę zużytej dźwigni oraz odtworzenie jej pierwotnych parametrów",
+        "Łączy pomiar siły operatora z przydzieleniem mu odpowiedniej maszyny",
+        "Poprawia istniejący prototyp i zapobiega powieleniu jego wady w nowych maszynach",
+        "Łączy badanie czasu obsługi z obliczeniem kosztu produkcji dźwigni"
+      ],
+      "answer": 2,
+      "explanation": "Prototyp już istnieje, więc można skorygować jego konstrukcję. Ponieważ seria jeszcze nie powstała, poprawka jednocześnie kształtuje nowe maszyny przed ich wytworzeniem.",
+      "pages": [
+        80
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq24",
+      "level": 2,
+      "module": "e1",
+      "question": "Który wynik zmiany stanowiska świadczy bezpośrednio o ograniczeniu biologicznego kosztu pracy?",
+      "options": [
+        "Mniejsze zużycie energii elektrycznej na jeden cykl",
+        "Krótszy czas przestoju maszyny między seriami",
+        "Niższy koszt materiałów potrzebnych do wykonania zadania",
+        "Mniejsze zmęczenie człowieka podczas wykonywania zadania"
+      ],
+      "answer": 3,
+      "explanation": "Koszt biologiczny oznacza obciążenie organizmu. Mniejsze zmęczenie odnosi się do człowieka, natomiast energia, przestoje i materiały opisują inne koszty działania stanowiska.",
+      "pages": [
+        77,
+        82
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq25",
+      "level": 2,
+      "module": "e1",
+      "question": "Po przebudowie stanowiska miesięczny koszt braków spadł z 8000 zł do 5000 zł. Nie oszacowano pozostałych skutków zmiany. Który wniosek jest uzasadniony?",
+      "options": [
+        "Koszt braków zmalał o 3000 zł miesięcznie, a pełny bilans korzyści wymaga dalszej oceny",
+        "Całkowite korzyści ergonomiczne wynoszą 3000 zł miesięcznie i obejmują wszystkie skutki",
+        "Koszt braków zmalał o 5000 zł miesięcznie, a pełny bilans korzyści wymaga dalszej oceny",
+        "Całkowite korzyści ergonomiczne wynoszą 8000 zł miesięcznie i obejmują wszystkie skutki"
+      ],
+      "answer": 0,
+      "explanation": "Spadek kosztu braków wynosi 8000 − 5000 = 3000 zł miesięcznie. To jedna zmierzona korzyść. Obciążenie pracowników, absencja, satysfakcja i koszt samej przebudowy wymagają odrębnej oceny.",
+      "pages": [
+        82,
+        83
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq26",
+      "level": 2,
+      "module": "e2",
+      "question": "Podczas przenoszenia wzroku z dalekiego obiektu na bliski soczewka:",
+      "options": [
+        "Staje się bardziej płaska, a jej zdolność skupiająca rośnie",
+        "Staje się bardziej wypukła, a jej zdolność skupiająca rośnie",
+        "Staje się bardziej płaska, a jej zdolność skupiająca maleje",
+        "Staje się bardziej wypukła, a jej zdolność skupiająca maleje"
+      ],
+      "answer": 1,
+      "explanation": "Przy akomodacji do bliży soczewka zwiększa wypukłość i silniej skupia światło. Mięsień rzęskowy kurczy się, a napięcie więzadełek soczewki maleje.",
+      "pages": [
+        87,
+        88
+      ]
+    },
+    {
+      "id": "eq27",
+      "level": 2,
+      "module": "e2",
+      "question": "Poziom natężenia wzrósł z 55 do 75 dB. Natężenie wzrosło:",
+      "options": [
+        "2 razy",
+        "20 razy",
+        "100 razy",
+        "1000 razy"
+      ],
+      "answer": 2,
+      "explanation": "Różnica wynosi 20 dB. Każde +10 dB mnoży natężenie przez 10, więc dwie takie zmiany dają 10×10=100.",
+      "pages": [
+        95
+      ]
+    },
+    {
+      "id": "eq28",
+      "level": 2,
+      "module": "e2",
+      "question": "Podczas zmiany wysokości powstaje różnica ciśnień po obu stronach błony bębenkowej. Która struktura umożliwia jej wyrównanie?",
+      "options": [
+        "Kowadełko",
+        "Ślimak",
+        "Kanały półkoliste",
+        "Trąbka Eustachiusza"
+      ],
+      "answer": 3,
+      "explanation": "Trąbka Eustachiusza łączy jamę bębenkową z gardłem i umożliwia wyrównanie ciśnienia. Kowadełko przekazuje drgania, ślimak uczestniczy w odbiorze dźwięku, a kanały półkoliste w odbiorze ruchów głowy.",
+      "pages": [
+        92
+      ]
+    },
+    {
+      "id": "eq29",
+      "level": 2,
+      "module": "e2",
+      "question": "Dlaczego fala dźwiękowa w powietrzu jest falą podłużną?",
+      "options": [
+        "Cząstki drgają równolegle do kierunku rozchodzenia fali",
+        "Cząstki przemieszczają się razem z falą od źródła aż do ucha",
+        "Drgania są prostopadłe do kierunku rozchodzenia fali",
+        "Zmiana ciśnienia rozchodzi się bez drgań ośrodka"
+      ],
+      "answer": 0,
+      "explanation": "Podłużność określa wzajemny kierunek drgań i propagacji. Dźwięk w powietrzu jest falą mechaniczną wymagającą ośrodka.",
+      "pages": [
+        93
+      ]
+    },
+    {
+      "id": "eq30",
+      "level": 2,
+      "module": "e2",
+      "question": "Który zestaw prawidłowo przypisuje funkcje części oka?",
+      "options": [
+        "Siatkówka: skupianie światła. Soczewka: odbiór bodźców świetlnych.",
+        "Siatkówka: odbiór bodźców świetlnych. Soczewka: skupianie światła.",
+        "Siatkówka: regulacja ilości światła. Soczewka: odbiór bodźców świetlnych.",
+        "Siatkówka: odbiór bodźców świetlnych. Soczewka: regulacja ilości światła."
+      ],
+      "answer": 1,
+      "explanation": "Fotoreceptory siatkówki odbierają światło, a soczewka pomaga skupić je na siatkówce. Ilość wpuszczanego światła reguluje tęczówka, zmieniając wielkość źrenicy.",
+      "pages": [
+        85
+      ],
+      "sources": [
+        "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"
+      ]
+    },
+    {
+      "id": "eq31",
+      "level": 2,
+      "module": "e3",
+      "question": "Pracownik bezbłędnie opanował sekwencję czynności, ale wykonuje jeszcze kilka powtórzeń, aby ją utrwalić. Jak nazywa się ta technika?",
+      "options": [
+        "Porcjowanie",
+        "Okresowe przeglądanie",
+        "Przeuczenie",
+        "Kodowanie nowego materiału"
+      ],
+      "answer": 2,
+      "explanation": "Przeuczenie polega na kontynuowaniu powtórzeń po opanowaniu materiału. Porcjowanie zmienia jego organizację, a okresowe przeglądanie oznacza wracanie do niego po przerwach.",
+      "pages": [
+        103
+      ]
+    },
+    {
+      "id": "eq32",
+      "level": 2,
+      "module": "e3",
+      "question": "Reakcja operatora trwa 0,24 s, a ruch do przycisku 0,36 s. Czas odpowiedzi wynosi:",
+      "options": [
+        "0,12 s",
+        "0,36 s",
+        "0,0864 s",
+        "0,60 s"
+      ],
+      "answer": 3,
+      "explanation": "Czas odpowiedzi = czas reakcji + czas ruchu = 0,24 s + 0,36 s = 0,60 s. Wynik 0,12 s pochodzi z odejmowania, 0,36 s pomija reakcję, a 0,0864 z nieprawidłowego mnożenia wartości czasów.",
+      "pages": [
+        107
+      ]
+    },
+    {
+      "id": "eq33",
+      "level": 2,
+      "module": "e3",
+      "question": "Krzywa zapominania po jednorazowej nauce ma początkowo stromy spadek, a później się spłaszcza. Jak należy interpretować ten przebieg?",
+      "options": [
+        "Tempo utraty zapamiętanego materiału jest początkowo większe, a później maleje",
+        "Tempo utraty zapamiętanego materiału jest początkowo mniejsze, a później rośnie",
+        "W kolejnych równych odstępach czasu ubywa taka sama ilość zapamiętanego materiału",
+        "Po początkowym spadku ilość zapamiętanego materiału wraca do poziomu wyjściowego"
+      ],
+      "answer": 0,
+      "explanation": "Stromszy spadek oznacza szybsze zapominanie, a spłaszczenie krzywej oznacza wolniejsze tempo dalszego spadku. Nie oznacza powrotu utraconej treści. Taki ogólny kształt nie wyznacza jednakowych procentów zapominania dla każdej osoby i każdego materiału.",
+      "pages": [
+        104
+      ],
+      "sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644"
+      ]
+    },
+    {
+      "id": "eq34",
+      "level": 2,
+      "module": "e3",
+      "question": "Który element należy do czasu reakcji, a nie do czasu ruchu?",
+      "options": [
+        "Przemieszczenie ręki do przycisku",
+        "Wybór odpowiedzi na odebrany sygnał",
+        "Obrót pokrętła o określony kąt",
+        "Fizyczne naciśnięcie pedału"
+      ],
+      "answer": 1,
+      "explanation": "Przetwarzanie i wybór odpowiedzi poprzedzają ruch. Czas ruchu dotyczy wykonania czynności.",
+      "pages": [
+        107
+      ]
+    },
+    {
+      "id": "eq35",
+      "level": 2,
+      "module": "e3",
+      "question": "Kierownik ocenia pracę zespołu, przywołując z pamięci jego pomyłki, a pomijając zapamiętane przypadki poprawnego działania. Który mechanizm zniekształca jego ocenę?",
+      "options": [
+        "Grupowanie informacji według podobieństwa",
+        "Przypisywanie zachowania cechom ocenianych osób",
+        "Selektywność pamięci przy formułowaniu oceny",
+        "Sprawdzanie kompletności przywoływanych z pamięci zdarzeń"
+      ],
+      "answer": 2,
+      "explanation": "Ocena opiera się na jednostronnie dobranych wspomnieniach, choć kierownik pamięta również zdarzenia przemawiające za inną oceną. To przykład selektywności pamięci jako źródła błędu poznawczego.",
+      "pages": [
+        105
+      ]
+    },
+    {
+      "id": "eq36",
+      "level": 2,
+      "module": "e4",
+      "question": "Operator dosięga elementu wyprostowaną kończyną, obracając ją w barku, bez pochylania tułowia. Jak sklasyfikować ten zasięg?",
+      "options": [
+        "Normalny, ponieważ tułów pozostaje nieruchomy",
+        "Wymuszony, ponieważ kończyna jest wyprostowana",
+        "Normalny oburęczny, ponieważ element leży z przodu",
+        "Maksymalny, ponieważ ruch odbywa się względem barku"
+      ],
+      "answer": 3,
+      "explanation": "Ruch całej wyprostowanej kończyny względem barku bez pochylenia tułowia wyznacza zasięg maksymalny. Zasięg normalny wyznacza ruch przedramienia względem łokcia. Samo położenie elementu z przodu nie oznacza wspólnego pola pracy oburęcznej.",
+      "pages": [
+        113
+      ]
+    },
+    {
+      "id": "eq37",
+      "level": 2,
+      "module": "e4",
+      "question": "Trzeba sprawdzić, czy operator może skierować głowę ku bocznemu wskaźnikowi bez obracania tułowia. Który pomiar jest najbardziej przydatny?",
+      "options": [
+        "Dynamiczny pomiar zakresu skrętu głowy",
+        "Statyczny pomiar obwodu głowy",
+        "Statyczny pomiar długości szyi",
+        "Statyczny pomiar szerokości barków"
+      ],
+      "answer": 0,
+      "explanation": "O możliwości obrócenia głowy informuje dynamiczny zakres jej skrętu. Statyczne wymiary głowy, szyi lub barków nie określają dostępnego kąta ruchu.",
+      "pages": [
+        110
+      ]
+    },
+    {
+      "id": "eq38",
+      "level": 2,
+      "module": "e4",
+      "question": "W opisie przestrzeni stanowiska wyróżniono przekrój dzielący ciało na przód i tył oraz przekrój dzielący je na górę i dół. Jak nazywają się te płaszczyzny w podanej kolejności?",
+      "options": [
+        "Strzałkowa środkowa i czołowa",
+        "Czołowa i pozioma",
+        "Pozioma i strzałkowa środkowa",
+        "Czołowa i strzałkowa środkowa"
+      ],
+      "answer": 1,
+      "explanation": "Podział przód–tył odpowiada płaszczyźnie czołowej, a góra–dół poziomej. Płaszczyzna strzałkowa środkowa dzieli ciało na lewą i prawą stronę.",
+      "pages": [
+        112
+      ]
+    },
+    {
+      "id": "eq39",
+      "level": 2,
+      "module": "e4",
+      "question": "Pracownik podtrzymuje detal jedną ręką i obrabia go drugą. Czynność powtarza się przez całą zmianę. Gdzie najlepiej umieścić pole robocze?",
+      "options": [
+        "Na granicy maksymalnych zasięgów obu rąk",
+        "W zasięgu normalnym jednej ręki i maksymalnym drugiej",
+        "We wspólnym obszarze normalnych zasięgów obu rąk",
+        "W zasięgu wymuszonym obu rąk z podparciem tułowia"
+      ],
+      "answer": 2,
+      "explanation": "Częsty montaż oburęczny wymaga dogodnego dostępu obu rąk. Zapewnia go nakładanie się ich normalnych zasięgów. Dostęp w zasięgu maksymalnym lub po pochyleniu tułowia nie zapewnia takiej samej wygody.",
+      "pages": [
+        113
+      ]
+    },
+    {
+      "id": "eq40",
+      "level": 2,
+      "module": "e4",
+      "question": "Która informacja wymaga badania użytkowników, a nie tylko analizy płaskiego manekina w skali 1:1?",
+      "options": [
+        "Długość przedramienia reprezentowana przez model",
+        "Proporcja długości tułowia do długości kończyn",
+        "Odstęp między sylwetką a krawędzią stołu",
+        "Odczuwane zmęczenie podczas powtarzania czynności"
+      ],
+      "answer": 3,
+      "explanation": "Płaski manekin odwzorowuje wymiary i proporcje oraz pomaga ocenić geometrię. Nie odczuwa zmęczenia i nie pokazuje rzeczywistego przebiegu powtarzanej pracy. Te informacje wymagają prób z użytkownikami.",
+      "pages": [
+        117
+      ]
+    },
+    {
+      "id": "eq41",
+      "level": 3,
+      "module": "e1",
+      "question": "Operator poprawnie zauważa sygnał i wybiera właściwy pedał, lecz opór pedału utrudnia wykonanie ruchu. Stanowisko jest już użytkowane. Która ocena wskazuje etap trudności i kierunek ergonomii właściwy dla poprawy tego stanowiska?",
+      "options": [
+        "Wykonanie działania; ergonomia korekcyjna",
+        "Odbiór informacji; ergonomia korekcyjna",
+        "Wykonanie działania; ergonomia koncepcyjna",
+        "Przetwarzanie informacji; ergonomia koncepcyjna"
+      ],
+      "answer": 0,
+      "explanation": "Sygnał został odebrany, a właściwa odpowiedź wybrana. Trudność dotyczy wykonania ruchu przez efektory. Poprawienie oporu pedału na istniejącym stanowisku należy do ergonomii korekcyjnej.",
+      "pages": [
+        80,
+        81
+      ]
+    },
+    {
+      "id": "eq42",
+      "level": 3,
+      "module": "e1",
+      "question": "Po naciśnięciu STOP zapala się lampka potwierdzająca odebranie polecenia przez sterownik. Wał zatrzymuje się z opóźnieniem, którego operator nie widzi. Jaki dodatkowy sygnał pozwoli mu sprawdzić, czy skutek polecenia już nastąpił?",
+      "options": [
+        "Potwierdzenie wybrania przycisku STOP przez operatora",
+        "Wskazanie, czy wał nadal rzeczywiście się obraca",
+        "Zapis prędkości zadanej przed naciśnięciem STOP",
+        "Potwierdzenie przekazania polecenia STOP do napędu"
+      ],
+      "answer": 1,
+      "explanation": "Operator potrzebuje informacji o rzeczywistym stanie maszyny po wykonaniu działania. Potwierdzenie odebrania lub przekazania polecenia opisuje sterowanie, lecz przy podanym opóźnieniu nie potwierdza jeszcze zatrzymania wału.",
+      "pages": [
+        81
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq43",
+      "level": 3,
+      "module": "e1",
+      "question": "Po zmianie stanowiska w tym samym czasie powstaje więcej wyrobów, ale pracownicy szybciej się męczą i częściej popełniają błędy. Który wniosek o skutkach zmiany jest uzasadniony?",
+      "options": [
+        "Zmniejszył się koszt biologiczny, ponieważ tę samą liczbę wyrobów można wykonać szybciej.",
+        "Poprawiła się ergonomia, ponieważ wzrost produkcji równoważy większe zmęczenie podczas pracy.",
+        "Wzrosła wydajność, lecz nie wykazano poprawy ergonomii, ponieważ wzrosły obciążenie i liczba błędów.",
+        "Ocena ergonomiczna jest możliwa dopiero po obliczeniu zysku ze zwiększonej liczby wyrobów."
+      ],
+      "answer": 2,
+      "explanation": "Ergonomia ma dostosować pracę do człowieka przy możliwie małym koszcie biologicznym. Większa liczba wyrobów nie zastępuje oceny obciążenia, błędów i bezpieczeństwa. W opisanej sytuacji te wskaźniki nie potwierdzają poprawy ergonomicznej.",
+      "pages": [
+        77,
+        78,
+        82
+      ]
+    },
+    {
+      "id": "eq44",
+      "level": 3,
+      "module": "e1",
+      "question": "Operator poprawnie rozpoznaje i obsługuje alarm dźwiękowy w cichym pomieszczeniu. Na stanowisku w hali często go nie zauważa. Gdy zwróci się jego uwagę na alarm, wybiera właściwe działanie i szybko je wykonuje. Która hipoteza i sposób jej sprawdzenia najlepiej odpowiadają tym obserwacjom?",
+      "options": [
+        "Problem dotyczy wyboru odpowiedzi, więc należy porównać znajomość procedury w obu miejscach",
+        "Problem dotyczy ruchu do przycisku, więc należy porównać odległość ręki od przycisku",
+        "Problem dotyczy działania sterowania, więc należy sprawdzić wykonanie polecenia przez maszynę",
+        "Problem dotyczy odbioru sygnału, więc należy sprawdzić jego słyszalność w warunkach hali"
+      ],
+      "answer": 3,
+      "explanation": "Opis wskazuje na trudność z zauważeniem alarmu w określonym otoczeniu. Prawidłowa decyzja i szybki ruch po zauważeniu sygnału przemawiają za sprawdzeniem warunków jego odbioru. Słyszalność w hali wymaga pomiaru lub próby, więc sam opis nie dowodzi jeszcze konkretnej przyczyny.",
+      "pages": [
+        81,
+        84,
+        91
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq45",
+      "level": 3,
+      "module": "e1",
+      "question": "W próbie nowego panelu osoby o mniejszym zasięgu rąk muszą pochylać tułów, aby dosięgnąć przycisków. Niezależnie od zasięgu operatorzy mylą dwie skrótowe nazwy funkcji, choć prawidłowo je odczytują. Która para zmian odpowiada obu stwierdzonym przyczynom trudności?",
+      "options": [
+        "Umieszczenie przycisków w dogodnym zasięgu i zastąpienie skrótów jednoznacznymi nazwami",
+        "Umieszczenie przycisków w dogodnym zasięgu i zwiększenie jasności ich podświetlenia",
+        "Zwiększenie rozmiaru napisów i zastąpienie skrótów jednoznacznymi nazwami",
+        "Zwiększenie rozmiaru napisów i zwiększenie jasności ich podświetlenia"
+      ],
+      "answer": 0,
+      "explanation": "Pierwszy problem dotyczy fizycznego dostępu do sterowania, a drugi rozumienia informacji. Trzeba poprawić rozmieszczenie przycisków i znaczenie opisów. Skoro napisy są prawidłowo odczytywane, samo powiększenie lub rozjaśnienie ich nie usuwa wskazanej przyczyny pomyłek.",
+      "pages": [
+        77,
+        78,
+        79,
+        81
+      ],
+      "sources": []
+    },
+    {
+      "id": "eq46",
+      "level": 3,
+      "module": "e2",
+      "question": "Natężenie dźwięku zwiększono czterokrotnie. Poziom początkowy wynosił 70 dB. Jaki jest nowy poziom w przybliżeniu?",
+      "options": [
+        "73 dB",
+        "76 dB",
+        "80 dB",
+        "82 dB"
+      ],
+      "answer": 1,
+      "explanation": "Czterokrotny wzrost to dwa podwojenia. Każde dodaje około 3 dB, więc 70+3+3≈76 dB.",
+      "pages": [
+        95
+      ]
+    },
+    {
+      "id": "eq47",
+      "level": 3,
+      "module": "e2",
+      "question": "W badaniu tej samej osoby po kilku latach próg słyszalności przy 500 Hz wzrósł o 5 dB, a przy 4000 Hz o 25 dB. Który wniosek poprawnie łączy wynik z typowym wpływem wieku na słuch?",
+      "options": [
+        "Większa poprawa słuchu przy 4000 Hz odpowiada typowej zmianie z wiekiem.",
+        "Większe pogorszenie słuchu przy 500 Hz odpowiada typowej zmianie z wiekiem.",
+        "Większe pogorszenie słuchu przy 4000 Hz odpowiada typowej zmianie z wiekiem.",
+        "Większa poprawa słuchu przy 500 Hz odpowiada typowej zmianie z wiekiem."
+      ],
+      "answer": 2,
+      "explanation": "Wzrost progu oznacza mniejszą czułość słuchu. Próg przy 4000 Hz wzrósł bardziej niż przy 500 Hz, więc pogorszenie jest większe dla wyższego tonu. Taki kierunek zmian odpowiada typowemu wpływowi wieku na słuch.",
+      "pages": [
+        96,
+        97,
+        98
+      ],
+      "sources": [
+        "https://medlineplus.gov/genetics/condition/age-related-hearing-loss/"
+      ]
+    },
+    {
+      "id": "eq48",
+      "level": 3,
+      "module": "e2",
+      "question": "Panel rozróżnia dwa stany za pomocą czerwonego i zielonego sygnału. Które uzasadnienie dodania czytelnych napisów jest poprawne dla osób z protanopią lub deuteranopią?",
+      "options": [
+        "Napisy pomagają głównie przy protanopii, ponieważ deuteranopia utrudnia rozróżnianie niebieskiego i żółtego.",
+        "Napisy pomagają głównie przy deuteranopii, ponieważ protanopia utrudnia rozróżnianie niebieskiego i żółtego.",
+        "Napisy są potrzebne w obu przypadkach, ponieważ oba zaburzenia oznaczają całkowity brak widzenia barw.",
+        "Napisy pomagają w obu przypadkach, ponieważ oba zaburzenia utrudniają rozróżnianie czerwieni i zieleni."
+      ],
+      "answer": 3,
+      "explanation": "Protanopia i deuteranopia są zaburzeniami widzenia czerwieni i zieleni. Nie oznaczają całkowitej utraty widzenia barw. Dodanie czytelnego napisu daje drugą wskazówkę rozpoznania stanu, która nie zależy od rozróżnienia tych dwóch barw.",
+      "pages": [
+        89,
+        90
+      ],
+      "sources": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency",
+        "https://www.medlineplus.gov/genetics/condition/color-vision-deficiency/"
+      ]
+    },
+    {
+      "id": "eq49",
+      "level": 3,
+      "module": "e2",
+      "question": "Osoba przenosi wzrok z dalekiego, jasno oświetlonego znaku na bliski tekst w słabym świetle. Który opis poprawnie łączy oba dostosowania oka?",
+      "options": [
+        "Akomodacja zwiększa wypukłość soczewki, a adaptacja dostosowuje widzenie do słabego światła.",
+        "Akomodacja zmniejsza wypukłość soczewki, a adaptacja dostosowuje widzenie do słabego światła.",
+        "Adaptacja zwiększa wypukłość soczewki, a akomodacja dostosowuje widzenie do słabego światła.",
+        "Adaptacja zmniejsza wypukłość soczewki, a akomodacja dostosowuje widzenie do słabego światła."
+      ],
+      "answer": 0,
+      "explanation": "Bliski tekst wymaga akomodacji: soczewka staje się bardziej wypukła i silniej skupia światło. Zmiana jasności wymaga adaptacji układu wzrokowego. W tej sytuacji zachodzą dwa różne dostosowania.",
+      "pages": [
+        84,
+        87,
+        88
+      ],
+      "sources": [
+        "https://www.nei.nih.gov/research-and-training/research-news/scientists-shine-light-how-eyes-adapt-dark"
+      ]
+    },
+    {
+      "id": "eq50",
+      "level": 3,
+      "module": "e2",
+      "question": "Dla tonu 1000 Hz próg słyszalności wynosił 20 dB w pierwszym badaniu i 40 dB w drugim. Sygnał miał w obu badaniach poziom 30 dB. Wszystkie wartości podano w tej samej skali. Przyjmij, że sygnał powyżej progu jest wykrywany, a poniżej nie. Który wniosek jest poprawny?",
+      "options": [
+        "Sygnał jest wykrywany w obu badaniach.",
+        "Sygnał jest wykrywany w pierwszym, ale nie w drugim badaniu.",
+        "Sygnał jest wykrywany w drugim, ale nie w pierwszym badaniu.",
+        "Sygnał nie jest wykrywany w żadnym z badań."
+      ],
+      "answer": 1,
+      "explanation": "W pierwszym badaniu 30 dB > 20 dB, więc sygnał przekracza próg o 10 dB. W drugim 30 dB < 40 dB, więc sygnał znajduje się 10 dB poniżej progu. Wzrost progu oznacza gorszą czułość, mimo że poziom i częstotliwość sygnału się nie zmieniły.",
+      "pages": [
+        96,
+        97
+      ]
+    },
+    {
+      "id": "eq51",
+      "level": 3,
+      "module": "e3",
+      "question": "Przed zmianą stanowiska reakcja trwała 0,24 s, a ruch 0,46 s. Po zmianie cała odpowiedź trwa 0,58 s, z czego ruch zajmuje 0,39 s. O ile skróciły się czas reakcji i całkowity czas odpowiedzi?",
+      "options": [
+        "Reakcja o 0,07 s, odpowiedź o 0,12 s",
+        "Reakcja o 0,12 s, odpowiedź o 0,05 s",
+        "Reakcja o 0,05 s, odpowiedź o 0,12 s",
+        "Reakcja o 0,05 s, odpowiedź o 0,07 s"
+      ],
+      "answer": 2,
+      "explanation": "Przed zmianą odpowiedź trwała 0,24 + 0,46 = 0,70 s. Po zmianie reakcja trwa 0,58 − 0,39 = 0,19 s. Reakcja skróciła się o 0,24 − 0,19 = 0,05 s, a cała odpowiedź o 0,70 − 0,58 = 0,12 s. Spadek o 0,07 s dotyczy czasu ruchu.",
+      "pages": [
+        107
+      ]
+    },
+    {
+      "id": "eq52",
+      "level": 3,
+      "module": "e3",
+      "question": "Reakcja operatora trwa 0,30 s, a ruch 0,45 s. Wariant A skraca reakcję o 0,10 s, bez zmiany ruchu. Wariant B skraca ruch o 0,15 s, bez zmiany reakcji. Który wariant samodzielnie spełnia cel: czas odpowiedzi nie większy niż 0,62 s?",
+      "options": [
+        "Tylko wariant A",
+        "Oba warianty",
+        "Żaden wariant",
+        "Tylko wariant B"
+      ],
+      "answer": 3,
+      "explanation": "Początkowo odpowiedź trwa 0,30 + 0,45 = 0,75 s. Wariant A daje (0,30 − 0,10) + 0,45 = 0,65 s, więc przekracza cel 0,62 s. Wariant B daje 0,30 + (0,45 − 0,15) = 0,60 s i spełnia cel. Skrócenie ruchu poprawia czas całej odpowiedzi mimo niezmienionej reakcji.",
+      "pages": [
+        107
+      ]
+    },
+    {
+      "id": "eq53",
+      "level": 3,
+      "module": "e3",
+      "question": "Pracownik rozpoznaje poprawne opisy poszczególnych kroków procedury, ale bez instrukcji pomija kroki i myli ich kolejność. Który plan łączy uporządkowanie materiału z ćwiczeniem samodzielnego odtwarzania?",
+      "options": [
+        "Podzielić kroki na etapy według celu, odtworzyć całość z pamięci i sprawdzić",
+        "Czytać instrukcję kilkukrotnie w całości, podkreślić pomijane kroki i sprawdzić",
+        "Przepisać kroki w kolejności, pogrupować je według celu i czytać na głos",
+        "Rozpoznawać poprawne opisy kroków w testach, sprawdzać klucz i czytać błędne odpowiedzi"
+      ],
+      "answer": 0,
+      "explanation": "Grupowanie kroków według celu to porcjowanie, a odtworzenie bez instrukcji i sprawdzenie to egzaminowanie siebie. Ten plan łączy organizację materiału z ćwiczeniem jego wydobycia. Czytanie, przepisywanie i rozpoznawanie odpowiedzi mogą wspierać naukę, ale same nie wymagają odtworzenia całej sekwencji z pamięci.",
+      "pages": [
+        101,
+        103
+      ],
+      "sources": [
+        "https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.2006.01693.x/"
+      ]
+    },
+    {
+      "id": "eq54",
+      "level": 3,
+      "module": "e3",
+      "question": "Operator zatrzymał maszynę po nietypowym dźwięku. Kierownik uznał, że przyczyną była lękliwość operatora, zanim sprawdził stan maszyny. Jak oceniono przyczynę zachowania?",
+      "options": [
+        "Przypisano ją warunkom pracy, pomijając możliwe cechy operatora",
+        "Przypisano ją cesze operatora, pomijając możliwe przyczyny sytuacyjne",
+        "Opisano sam przebieg działania, bez wnioskowania o jego przyczynie",
+        "Ustalono ją przez porównanie stanu maszyny i relacji operatora"
+      ],
+      "answer": 1,
+      "explanation": "Kierownik dokonał atrybucji: wyjaśnił obserwowane zachowanie przypisaną operatorowi cechą. Ponieważ nie sprawdził możliwej przyczyny technicznej, ta ocena może być błędna. Samo zatrzymanie maszyny nie dowodzi lękliwości.",
+      "pages": [
+        105
+      ]
+    },
+    {
+      "id": "eq55",
+      "level": 3,
+      "module": "e3",
+      "question": "Operatorzy w różnym wieku równie poprawnie obsłużyli nowy panel. Kierownik nadal uważa starszych pracowników za niezdolnych do nauczenia się jego obsługi i pomija wyniki próby. Jak ocenić sposób wnioskowania kierownika?",
+      "options": [
+        "Wyjaśnia różnice w wynikach na podstawie sprawdzonych cech poszczególnych osób.",
+        "Porównuje możliwości pracowników na podstawie zaobserwowanych wyników zadania.",
+        "Podtrzymuje stereotyp o grupie pracowników mimo informacji, które mu przeczą.",
+        "Przypisuje trudność warunkom stanowiska po sprawdzeniu przyczyny konkretnych błędów."
+      ],
+      "answer": 2,
+      "explanation": "Przekonanie o całej grupie utrzymuje się mimo wyników, które go nie potwierdzają. To stereotyp zniekształcający ocenę możliwości pracowników. Wnioski o wykonaniu zadania powinny uwzględniać rzeczywiste wyniki i warunki pracy.",
+      "pages": [
+        105
+      ]
+    },
+    {
+      "id": "eq56",
+      "level": 3,
+      "module": "e4",
+      "question": "Regulacja wysokości fotela obejmuje 5.–95. centyl jednej cechy, a regulacja jego głębokości 5.–95. centyl drugiej. Nie wiadomo, jak te cechy współwystępują u użytkowników. Co można stwierdzić o jednoczesnym dopasowaniu obu wymiarów?",
+      "options": [
+        "Obejmuje 90% populacji, bo każdy zakres osobno obejmuje 90%",
+        "Obejmuje 81% populacji, bo należy pomnożyć 0,9 przez 0,9",
+        "Obejmuje 95% populacji, bo oba górne progi to 95. centyl",
+        "Nie da się podać dokładnego odsetka bez wspólnej analizy cech"
+      ],
+      "answer": 3,
+      "explanation": "Każdy zakres obejmuje około 90% wartości swojej cechy, lecz nie muszą to być te same osoby. Do ustalenia wspólnego dopasowania potrzebna jest informacja o obu cechach u tych samych użytkowników. Wynik 81% wymagałby dodatkowego założenia ich niezależności.",
+      "pages": [
+        116,
+        117
+      ]
+    },
+    {
+      "id": "eq57",
+      "level": 3,
+      "module": "e4",
+      "question": "Na małym blacie trzeba rozmieścić pole częstego montażu oburęcznego, często używany przycisk obsługiwany prawą ręką i rzadko używany selektor. Który układ najlepiej wykorzystuje strefy zasięgu?",
+      "options": [
+        "Montaż: wspólny zasięg normalny obu rąk. Przycisk: pozostała część zasięgu normalnego prawej ręki. Selektor: zasięg maksymalny.",
+        "Montaż: wspólny zasięg maksymalny obu rąk. Przycisk: zasięg normalny prawej ręki. Selektor: wspólny zasięg normalny obu rąk.",
+        "Montaż: zasięg normalny prawej ręki poza zasięgiem normalnym lewej. Przycisk: wspólny zasięg normalny. Selektor: zasięg maksymalny.",
+        "Montaż: wspólny zasięg normalny obu rąk. Przycisk: zasięg maksymalny prawej ręki. Selektor: pozostała część zasięgu normalnego."
+      ],
+      "answer": 0,
+      "explanation": "Częsty montaż wymaga wspólnego pola normalnych zasięgów. Często naciskany przycisk także powinien pozostać w zasięgu normalnym obsługującej go ręki. Rzadko używany selektor może zajmować bardziej odległą strefę maksymalnego zasięgu, dostępną bez pochylenia tułowia.",
+      "pages": [
+        113
+      ]
+    },
+    {
+      "id": "eq58",
+      "level": 3,
+      "module": "e4",
+      "question": "Dla docelowych użytkowników 5., 50. i 95. centyl zasięgu do przodu wynoszą odpowiednio 50, 60 i 70 cm. Odpowiednie centyle wymaganej wysokości przestrzeni na kolana to 55, 60 i 65 cm. Przyjmij progi 5. i 95. centyla i pomiń zapasy wymiarowe. Jakie granice przyjąć osobno dla odległości przycisku i wysokości wolnej przestrzeni?",
+      "options": [
+        "Przycisk nie dalej niż 70 cm, przestrzeń nie niższa niż 55 cm",
+        "Przycisk nie dalej niż 50 cm, przestrzeń nie niższa niż 65 cm",
+        "Przycisk nie dalej niż 60 cm, przestrzeń nie niższa niż 60 cm",
+        "Przycisk nie dalej niż 50 cm, przestrzeń nie niższa niż 55 cm"
+      ],
+      "answer": 1,
+      "explanation": "Dostęp do przycisku ogranicza krótszy zasięg, więc górna granica odległości wynosi 50 cm. Miejsce na kolana musi uwzględniać większe potrzeby, więc dolna granica wysokości wynosi 65 cm. To dwa osobne warunki. Nie dowodzą dopasowania całego stanowiska do 90% populacji.",
+      "pages": [
+        116,
+        117
+      ],
+      "sources": [
+        "https://hf.tc.faa.gov/publications/2016-12-human-factors-design-standard/full_text.pdf"
+      ]
+    },
+    {
+      "id": "eq59",
+      "level": 3,
+      "module": "e4",
+      "question": "Stanowisko ma zapewnić miejsce na barki oraz możliwość skierowania głowy ku bocznemu wskaźnikowi bez obracania tułowia. Jak połączyć dane o szerokości barków i zakresie skrętu głowy przy ocenie projektu?",
+      "options": [
+        "Przestrzeń dobrać do węższych barków, a położenie wskaźnika do największego zakresu skrętu",
+        "Przestrzeń dobrać do szerszych barków, a położenie wskaźnika do największego zakresu skrętu",
+        "Przestrzeń dobrać do szerszych barków, a wymagany skręt sprawdzić u osób o mniejszym zakresie ruchu",
+        "Przestrzeń dobrać do mediany szerokości barków, a wymagany skręt do mediany zakresu ruchu"
+      ],
+      "answer": 2,
+      "explanation": "Szerokość barków jest cechą statyczną: większe wartości wymagają większej przestrzeni. Zakres skrętu jest cechą dynamiczną: wymagany ruch musi pozostawać osiągalny także dla użytkowników o mniejszych możliwościach ruchu. Dobór obu wymagań do median nie zapewnia takiej dostępności.",
+      "pages": [
+        109,
+        110,
+        116,
+        117
+      ],
+      "sources": [
+        "https://hf.tc.faa.gov/publications/2016-12-human-factors-design-standard/full_text.pdf"
+      ]
+    },
+    {
+      "id": "eq60",
+      "level": 3,
+      "module": "e4",
+      "question": "W modelu komputerowym sprawdzono geometrię stanowiska dla progowych wymiarów ciała. Nadal nie wiadomo, czy użytkownicy wykonają całą czynność wygodnie i bez wymuszonych ruchów. Który kolejny etap najlepiej uzupełni te braki?",
+      "options": [
+        "Porównać więcej wariantów geometrii z tymi samymi nieruchomymi sylwetkami",
+        "Sprawdzić płaskie manekiny w skali 1:1 z dokładniejszymi proporcjami kończyn",
+        "Zbadać samą wygodę siedzenia u osób o medianowej wysokości ciała",
+        "Zbadać pełną czynność na modelu 1:1 z osobami o progowych i medianowych wymiarach istotnych dla zadania"
+      ],
+      "answer": 3,
+      "explanation": "Próba pełnej czynności na modelu w skali rzeczywistej pozwala sprawdzić ruch i zebrać odczucia użytkowników. Uczestnicy powinni reprezentować graniczne oraz medianowe wartości wymiarów istotnych dla zadania. Sama geometria ani wygoda siedzenia nie rozstrzygają, czy cała praca jest możliwa i dogodna.",
+      "pages": [
+        117
+      ]
+    }
+  ]
+}

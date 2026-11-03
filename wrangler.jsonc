@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "agh-bhp",
+  "compatibility_date": "2026-11-03",
+  "assets": { "directory": "./dist", "html_handling": "drop-trailing-slash" },
+  "routes": [
+    { "pattern": "agh.bstrama.com", "custom_domain": true }
+  ]
+}

@@ -1,0 +1,11 @@
+.openai/*.log
+.openai/*local*
+node_modules/
+dist/
+.astro/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*

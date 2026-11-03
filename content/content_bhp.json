@@ -1,0 +1,1655 @@
+{
+  "modules": [
+    {
+      "id": "b1",
+      "title": "BHP i rodzaje zagrożeń",
+      "subtitle": "Podstawowe pojęcia, klasyfikacja zagrożeń i ochrona przy maszynach.",
+      "minutes": 5,
+      "pages": [
+        7,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        46,
+        65
+      ],
+      "sections": [
+        {
+          "title": "Bezpieczeństwo, higiena, profilaktyka",
+          "body": "<p><strong>Bezpieczeństwo pracy</strong> oznacza warunki, w których ryzyko utraty zdrowia lub życia nie przekracza poziomu akceptowalnego. Służą temu działania techniczne, organizacyjne i ekonomiczne zapobiegające wypadkom. Akceptowalność nie oznacza ryzyka zerowego; sam brak dotychczasowych wypadków nie dowodzi bezpieczeństwa.</p><p><strong>Higiena pracy</strong> bada wpływ czynników fizycznych, chemicznych i biologicznych na organizm oraz zapobiega chorobom zawodowym. Osłona ruchomej części służy przede wszystkim bezpieczeństwu, a ograniczanie zapylenia — higienie. Ten sam czynnik może powodować różne szkody: substancja chemiczna może wywołać zatrucie ostre po dużej dawce albo przewlekłe po długotrwałym narażeniu.</p><p><strong>Profilaktyka</strong> zapobiega wypadkom i chorobom. Może wynikać także z analizy wcześniejszego zdarzenia. Osłona to środek techniczny, instrukcja bezpiecznej obsługi — organizacyjny. System bezpieczeństwa pracy porządkuje te działania, aby chronić zdrowie i życie oraz ograniczać uciążliwość pracy.</p>"
+        },
+        {
+          "title": "Od zagrożenia do szkody",
+          "body": "<p><strong>Zagrożenie</strong> to potencjalne źródło szkody, np. ruch nieosłoniętego wału. <strong>Sytuacja zagrożenia</strong> powstaje, gdy człowiek jest na nie narażony. <strong>Ryzyko</strong> łączy prawdopodobieństwo szkody z ciężkością jej skutków.</p><p>Pochwycenie rękawa przez wał jest <strong>niebezpiecznym zdarzeniem</strong>; może zakończyć się bez urazu. Uszkodzenie dłoni jest szkodą. Wypadek przy pracy wymaga łącznie nagłego zdarzenia, przyczyny zewnętrznej, związku z pracą oraz urazu lub śmierci.</p><p>Bezpośrednie zagrożenie występuje m.in. przy możliwości przekazania organizmowi energii przekraczającej jego tolerancję albo ograniczenia dopływu niezbędnego tlenu.</p>"
+        },
+        {
+          "title": "Dwa podziały zagrożeń",
+          "body": "<table><thead><tr><th>Źródło</th><th>Przykład</th></tr></thead><tbody><tr><td>Naturalne</td><td>Wstrząs sejsmiczny, upał</td></tr><tr><td>Techniczne</td><td>Ruchome części maszyny, energia procesu technologicznego</td></tr><tr><td>Osobowe</td><td>Niekontrolowany ruch ciała: utrata równowagi, uderzenie</td></tr></tbody></table><p>Według rodzaju niebezpiecznej energii wyróżnia się zagrożenia <strong>kinetyczne, elektryczne, chemiczne, promieniowe i termiczne</strong>. Podziały się uzupełniają: gorąca obudowa urządzenia stanowi zagrożenie techniczne ze względu na źródło i termiczne ze względu na energię.</p>"
+        },
+        {
+          "title": "Organizacja pracy i ochrona przy maszynach",
+          "body": "<p><strong>Prace powtarzalne</strong> zwykle łatwiej przygotować i wyposażyć. Przy <strong>pracach sporadycznych</strong> częściej brakuje przygotowania i zgranej ekipy. <strong>Prace niepowtarzalne</strong> wiążą się z niewiadomymi i ryzykiem improwizacji. Sama rutyna nie gwarantuje bezpieczeństwa.</p><p>Zasadą jest zabezpieczenie niebezpiecznych części maszyn osłoną lub innym skutecznym urządzeniem ochronnym do wysokości co najmniej <strong>2,5 m od podłogi albo podestu stanowiska pracy</strong>. Powyżej tej wysokości ochrona nie staje się automatycznie zbędna: napędy nad przejściami wymagają osłony co najmniej od dołu.</p><p>Ręczny pomiar wymagający wejścia dłoni w strefę pochwycenia wykonuje się po zatrzymaniu ruchu i zabezpieczeniu przed przypadkowym uruchomieniem. Rękawice, wolniejsze obroty i nadzór drugiej osoby nie usuwają tego zagrożenia. Nie czyść ani nie naprawiaj maszyny podczas jej ruchu.</p>"
+        }
+      ],
+      "takeaways": [
+        "Bezpieczeństwo pracy ogranicza zagrożenia wypadkowe, a higiena pracy zapobiega chorobom.",
+        "Zagrożenie jest źródłem możliwej szkody; ryzyko łączy prawdopodobieństwo i ciężkość skutków.",
+        "Źródła zagrożeń: naturalne, techniczne, osobowe.",
+        "Rodzaje energii: kinetyczna, elektryczna, chemiczna, promieniowa, termiczna."
+      ],
+      "trap": "Wysokość 2,5 m mierzy się od podłogi lub podestu stanowiska, na którym stoi pracownik.",
+      "abstract": "Bezpieczeństwo pracy ogranicza zagrożenia wypadkowe, a higiena pracy zapobiega szkodliwemu wpływowi środowiska na zdrowie. Rozpoznawaj źródło zagrożenia i rodzaj energii oraz odróżniaj sytuację zagrożenia od zdarzenia i szkody.",
+      "references": [
+        {
+          "title": "CIOP-PIB — zagrożenie, sytuacja zagrożenia i ryzyko",
+          "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P30001831335539182278&html_klucz=19558&html_klucz_spis=&html_tresc_id=300006203&html_tresc_root_id=300006210"
+        },
+        {
+          "title": "Ogólne przepisy BHP — § 55 i § 60",
+          "url": "https://eli.gov.pl/api/acts/DU/2003/1650/text.html"
+        },
+        {
+          "title": "PIP — przesłanki wypadku przy pracy",
+          "url": "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zglosic-wypadek"
+        },
+        {
+          "title": "CIOP-PIB — ostre i przewlekłe działanie substancji chemicznych",
+          "url": "https://elearning.ciop.pl/mod/book/view.php?chapterid=1308&id=289"
+        },
+        {
+          "title": "PIP — bezpieczeństwo podczas czynności serwisowych przy maszynach",
+          "url": "https://www.pip.gov.pl/files/99/Magazyn-Inspektor-Pracy/722/IP-4-2018.pdf"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "title": "Prawo i instytucje ochrony pracy",
+      "subtitle": "Podstawy prawa, obowiązki pracodawcy i podział kompetencji.",
+      "minutes": 5,
+      "pages": [
+        10,
+        11,
+        12,
+        13,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        38,
+        39
+      ],
+      "sections": [
+        {
+          "title": "Prawo i normy",
+          "body": "<p><strong>Konstytucja</strong> jest najwyższym prawem RP. Gwarantuje ochronę pracy i zdrowia oraz prawo do bezpiecznych i higienicznych warunków pracy. <strong>Kodeks pracy jest ustawą</strong>, a jego dział X dotyczy BHP. Rozporządzenie ma niższą rangę niż ustawa: wydaje się je na podstawie upoważnienia ustawowego w celu wykonania ustawy.</p><p><strong>Polska Norma (PN)</strong> powstaje w drodze konsensusu i jest zatwierdzana przez Polski Komitet Normalizacyjny (PKN). Jej stosowanie jest dobrowolne. Zgodność z PN nie zwalnia z obowiązków wynikających z przepisów. PN-N-18002 zawiera ogólne wytyczne oceny ryzyka zawodowego.</p>"
+        },
+        {
+          "title": "Obowiązki i nadzór",
+          "body": "<p><strong>Pracodawca odpowiada za stan BHP</strong> (art. 207 Kodeksu pracy). Organizuje bezpieczną pracę, zapewnia przestrzeganie zasad, poleca usunięcie uchybień i kontroluje wykonanie poleceń. Wykonuje też nakazy organów nadzoru. Obowiązki pracowników ani zewnętrzna obsługa BHP nie zdejmują z niego odpowiedzialności.</p><table><thead><tr><th>Instytucja</th><th>Główny zakres</th></tr></thead><tbody><tr><td>Państwowa Inspekcja Pracy (PIP)</td><td>Prawo pracy, BHP, legalność zatrudnienia</td></tr><tr><td>Państwowa Inspekcja Sanitarna (PIS)</td><td>Higiena i warunki środowiska pracy, zapobieganie chorobom zawodowym</td></tr><tr><td>Urząd Dozoru Technicznego (UDT)</td><td>Dozór nad urządzeniami technicznymi</td></tr><tr><td>Wyższy Urząd Górniczy (WUG)</td><td>Nadzór nad ruchem zakładów górniczych, w tym BHP</td></tr><tr><td>Państwowa Agencja Atomistyki (PAA)</td><td>Bezpieczeństwo jądrowe i ochrona radiologiczna</td></tr><tr><td>Inspekcja Ochrony Środowiska (IOŚ)</td><td>Przestrzeganie przepisów ochrony środowiska</td></tr><tr><td>Inspekcja Transportu Drogowego (ITD)</td><td>Przestrzeganie przepisów dotyczących przewozu drogowego</td></tr></tbody></table>"
+        },
+        {
+          "title": "System ochrony pracy",
+          "body": "<p>Chroni przede wszystkim życie i zdrowie człowieka. Obejmuje również uprawnienia pracownicze: wynagrodzenie, urlop, czas pracy, trwałość zatrudnienia i szczególną ochronę określonych grup pracowników.</p><ul><li><strong>Nadzór państwowy i społeczny:</strong> PIP, PIS, urzędy specjalistyczne oraz społeczna inspekcja pracy (SIP).</li><li><strong>Sektor naukowo-badawczy:</strong> uczelnie, instytuty i laboratoria badające zagrożenia oraz metody ochrony.</li><li><strong>Sektor wykonawczy:</strong> pracodawcy, osoby kierujące pracownikami i pracownicy, którzy organizują i wykonują pracę.</li></ul>"
+        },
+        {
+          "title": "Formy zatrudnienia",
+          "body": "<p><strong>Stosunek pracy</strong> może powstać na podstawie umowy o pracę, powołania, wyboru, mianowania lub spółdzielczej umowy o pracę. Umowę o pracę zawiera się na okres próbny, czas określony albo czas nieokreślony. Zastępstwo jest celem umowy na czas określony.</p><p><strong>Umowy cywilnoprawne</strong> obejmują zlecenie, dzieło i umowę agencyjną. Dzieło polega na wykonaniu oznaczonego rezultatu za wynagrodzeniem. Agent w ramach swojej działalności stale pośredniczy w zawieraniu umów lub zawiera je w imieniu zleceniodawcy. O charakterze zatrudnienia decydują rzeczywiste warunki wykonywania pracy, nie sama nazwa umowy.</p>"
+        }
+      ],
+      "takeaways": [
+        "Kodeks pracy jest ustawą. Rozporządzenie wykonuje ustawę. PN jest dokumentem normalizacyjnym.",
+        "Pracodawca odpowiada za BHP i kontroluje wykonanie poleceń usunięcia uchybień.",
+        "PIP kontroluje prawo pracy, PIS higienę pracy, UDT urządzenia techniczne.",
+        "System ochrony pracy obejmuje nadzór, badania i wykonanie."
+      ],
+      "trap": "Zlecenie zadań specjalistom BHP nie zwalnia pracodawcy z odpowiedzialności ani z zapewnienia kontroli wykonania poleceń.",
+      "abstract": "Pracodawca odpowiada za BHP, a organy nadzoru kontrolują przestrzeganie przepisów. Kodeks pracy jest ustawą, rozporządzenie ją wykonuje, a Polska Norma jest dokumentem normalizacyjnym. Ochrona pracy obejmuje zdrowie, bezpieczeństwo i uprawnienia pracowników.",
+      "references": [
+        {
+          "title": "Konstytucja RP: nadrzędność Konstytucji i źródła prawa",
+          "url": "https://www.sejm.gov.pl/prawo/konst/angielski/konse.htm"
+        },
+        {
+          "title": "Konstytucja RP: rozporządzenia",
+          "url": "https://sejm.gov.pl/prawo/konst/polski/3.htm"
+        },
+        {
+          "title": "Konstytucja RP: ochrona pracy i zdrowia",
+          "url": "https://www.sejm.gov.pl/prawo/konst/polski/2.htm"
+        },
+        {
+          "title": "PIP: odpowiedzialność i podstawowe obowiązki pracodawcy",
+          "url": "https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy"
+        },
+        {
+          "title": "PIP: cele i zadania",
+          "url": "https://www.pip.gov.pl/o-nas/cele-i-zadania"
+        },
+        {
+          "title": "Ustawa o Państwowej Inspekcji Sanitarnej",
+          "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/416/text.html"
+        },
+        {
+          "title": "Ustawa o dozorze technicznym",
+          "url": "https://eli.gov.pl/api/acts/DU/2024/1194/text.html"
+        },
+        {
+          "title": "PAA: status prawny i właściwość Prezesa",
+          "url": "https://www.gov.pl/web/paa/kierownictwo"
+        },
+        {
+          "title": "WUG: ustawowe zadania",
+          "url": "https://www.wug.gov.pl/o_nas/ustawowe_zadania"
+        },
+        {
+          "title": "GITD: zadania Inspekcji Transportu Drogowego",
+          "url": "https://www.gov.pl/web/gitd/zadania-inspekcji-transportu-drogowego"
+        },
+        {
+          "title": "GIOŚ: zadania Inspekcji Ochrony Środowiska",
+          "url": "https://powietrze.gios.gov.pl/pjp/content/about_us"
+        },
+        {
+          "title": "PKN: dobrowolność stosowania norm",
+          "url": "https://www.pkn.pl/na-skroty/faq/czy-stosowanie-norm-jest-obowiazkowe"
+        },
+        {
+          "title": "PKN: informacje podstawowe o Polskich Normach",
+          "url": "https://wiedza.pkn.pl/web/wiedza-normalizacyjna/informacje-podstawowe-o-pn"
+        },
+        {
+          "title": "MRPiPS: aktualne rodzaje umów o pracę",
+          "url": "https://www.gov.pl/web/rodzina/nawiazanie-stosunku-pracy"
+        },
+        {
+          "title": "MRPiPS: stosunek pracy",
+          "url": "https://www.gov.pl/web/rodzina/stosunek-pracy"
+        },
+        {
+          "title": "Kodeks cywilny: umowa o dzieło i umowa agencyjna",
+          "url": "https://eli.gov.pl/api/acts/DU/2024/1061/text.html"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "title": "Wypadki i wskaźniki",
+      "subtitle": "Cztery warunki, klasyfikacja i krótkie obliczenia.",
+      "minutes": 8,
+      "pages": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        65
+      ],
+      "sections": [
+        {
+          "title": "Cztery warunki wypadku przy pracy",
+          "body": "<p><strong>Nagłość + przyczyna zewnętrzna + uraz lub śmierć + związek z pracą</strong> muszą wystąpić łącznie. Uraz to uszkodzenie tkanek lub narządów wskutek czynnika zewnętrznego. Szkoda materialna, samo miejsce zdarzenia ani wina nie zastępują tych warunków.</p><p><strong>Nagłość</strong> dotyczy zdarzenia mieszczącego się co do zasady w jednej zmianie. Późniejsza diagnoza ani długie leczenie jej nie wykluczają. Choroba zawodowa wymaga choroby z wykazu i związku z narażeniem.</p><p><strong>Przyczyna zewnętrzna</strong>, np. ruch maszyny, pochodzi spoza organizmu; może współdziałać z wcześniejszym schorzeniem. <strong>Związek z pracą</strong> obejmuje zwykłe czynności, polecenia i działania na rzecz pracodawcy nawet bez polecenia.</p>"
+        },
+        {
+          "title": "Okoliczności zdarzenia",
+          "body": "<p>Wykonywanie pracy w delegacji podlega definicji wypadku przy pracy. Wypadek w innych okolicznościach delegacji traktuje się <strong>na równi</strong>, chyba że spowodowało go postępowanie niezwiązane z powierzonym zadaniem. Do tej grupy należą też zadania zlecone przez działające u pracodawcy związki zawodowe.</p><p><strong>Szczególne okoliczności</strong> obejmują m.in. ratowanie życia, zajęcia na uczelni i praktyki przewidziane organizacją studiów.</p><p><strong>Droga do pracy lub z pracy</strong> powinna być najkrótsza i nieprzerwana. Dopuszcza się trasę najdogodniejszą komunikacyjnie oraz życiowo uzasadnioną przerwę, której czas nie przekracza granic potrzeby. Oba wyjątki mogą wystąpić łącznie.</p>"
+        },
+        {
+          "title": "Liczba osób i skutki",
+          "body": "<table><thead><tr><th>Pojęcie</th><th>Kryterium</th></tr></thead><tbody><tr><td>Indywidualny / zbiorowy</td><td>Jedna osoba / co najmniej dwie w tym samym zdarzeniu</td></tr><tr><td>Śmiertelny</td><td>Śmierć wskutek wypadku do 6 miesięcy od jego dnia</td></tr><tr><td>Ciężki</td><td>M.in. utrata wzroku, słuchu lub mowy, naruszenie podstawowych funkcji organizmu, choroba zagrażająca życiu</td></tr><tr><td>Stały uszczerbek</td><td>Upośledzenie czynności organizmu nierokujące poprawy</td></tr><tr><td>Długotrwały uszczerbek</td><td>Upośledzenie przez ponad 6 miesięcy, mogące ulec poprawie</td></tr></tbody></table><p>Wypadek może być jednocześnie zbiorowy i ciężki. Samo długie zwolnienie nie przesądza o ciężkim skutku.</p>"
+        },
+        {
+          "title": "Częstość, ciężkość i absencja",
+          "body": "<p><strong>Częstość na 1000 pracujących = poszkodowani / przeciętna liczba pracujących × 1000.</strong> Dane dotyczą tego samego okresu. Liczy się osoby, także ofiary śmiertelne, a nie zdarzenia.</p><p><strong>Ciężkość = dni niezdolności do pracy / poszkodowani z wyłączeniem ofiar śmiertelnych.</strong> Wynik to dni na poszkodowanego. Większa częstość nie musi oznaczać większej ciężkości.</p><p><strong>Absencja na 1000 godzin = godziny absencji wypadkowej / przepracowane godziny × 1000.</strong> Wynik to godziny absencji na 1000 przepracowanych godzin.</p>"
+        }
+      ],
+      "takeaways": [
+        "Cztery łączne warunki: nagłość, przyczyna zewnętrzna, uraz lub śmierć, związek z pracą.",
+        "Zbiorowy: co najmniej dwie osoby w jednym zdarzeniu. Śmiertelny: zgon wskutek wypadku do 6 miesięcy.",
+        "Stały uszczerbek nie rokuje poprawy. Długotrwały trwa ponad 6 miesięcy i może ulec poprawie.",
+        "Częstość: poszkodowani / przeciętna liczba pracujących × 1000. Ciężkość: dni niezdolności / poszkodowani z wyłączeniem ofiar śmiertelnych."
+      ],
+      "trap": "Liczba zdarzeń różni się od liczby poszkodowanych. Częstość podaje osoby na 1000 pracujących, a ciężkość dni na poszkodowanego.",
+      "abstract": "Wypadek przy pracy wymaga nagłości, przyczyny zewnętrznej, urazu lub śmierci oraz związku z pracą. Klasyfikację wyznaczają okoliczności, liczba poszkodowanych i skutki. Częstość odnosi poszkodowanych do liczby pracujących, a ciężkość dni niezdolności do poszkodowanych bez ofiar śmiertelnych.",
+      "references": [
+        {
+          "title": "Ustawa wypadkowa: art. 2, 3 i 11",
+          "url": "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf"
+        },
+        {
+          "title": "Ustawa o emeryturach i rentach z FUS: art. 57b",
+          "url": "https://eli.gov.pl/api/acts/DU/2025/1749/text/U/D20251749Lj.pdf"
+        },
+        {
+          "title": "Wypadki w szczególnych okolicznościach: art. 2",
+          "url": "https://eli.gov.pl/api/acts/DU/2025/1565/text/T/D20251565L.pdf"
+        },
+        {
+          "title": "PIP: przesłanki wypadku przy pracy",
+          "url": "https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy?tmpl=pdf"
+        },
+        {
+          "title": "MRPiPS: definicje urazu, uszczerbku i choroby zawodowej",
+          "url": "https://www.gov.pl/web/rodzina/definicje-zawarte-w-ustawie-o-ubezpieczeniu-spolecznym-z-tytulu-wypadkow-przy-pracy-i-chorob-zawodowych"
+        },
+        {
+          "title": "Sąd Najwyższy, II UK 40/06: czas zdarzenia i skutku",
+          "url": "https://www.saos.org.pl/judgments/84615"
+        },
+        {
+          "title": "GUS: poszkodowani na 1000 pracujących",
+          "url": "https://sdg.gov.pl/statistics_glob/8-8-1/"
+        },
+        {
+          "title": "CIOP: wskaźnik ciężkości wypadków",
+          "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P67400232541716298245755&html_klucz=300015710&html_klucz_spis=&html_tresc_id=300015763&html_tresc_root_id=300015710"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "title": "Po wypadku i choroby zawodowe",
+      "subtitle": "Pomoc, dokumentacja, koszty i stwierdzanie chorób zawodowych.",
+      "minutes": 6,
+      "pages": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        73,
+        74,
+        75
+      ],
+      "sections": [
+        {
+          "title": "Działania po wypadku",
+          "body": "<p>Pracownik <strong>niezwłocznie zawiadamia przełożonego</strong> i ostrzega zagrożonych; poszkodowany zgłasza wypadek, jeśli pozwala mu zdrowie. Pracodawca ogranicza zagrożenie, zapewnia pomoc, ustala przyczyny i wdraża profilaktykę.</p><p><strong>Ratowanie osób ma pierwszeństwo</strong> przed zachowaniem miejsca bez zmian. Konieczne przemieszczenie elementu nie wymaga oczekiwania na zgodę. Potem zabezpiecza się dowody, dostęp osób postronnych i maszyny przed zbędnym uruchomieniem.</p><p>Wypadek <strong>śmiertelny, ciężki lub zbiorowy</strong> pracodawca niezwłocznie zgłasza okręgowemu inspektorowi pracy i prokuratorowi. Dotyczy to także lekkich urazów w wypadku zbiorowym oraz zdarzeń związanych z pracą o takich skutkach, które mogą być uznane za wypadek przy pracy.</p>"
+        },
+        {
+          "title": "Zespół, dokumenty i terminy",
+          "body": "<p>Zespół powypadkowy tworzą zasadniczo pracownik służby BHP i społeczny inspektor pracy. Zbiera dowody, ustala przyczyny, kwalifikuje zdarzenie i proponuje profilaktykę.</p><ul><li><strong>14 dni od zawiadomienia:</strong> sporządzenie protokołu przez zespół; uzasadnione opóźnienie opisuje się w protokole.</li><li><strong>5 dni od sporządzenia:</strong> zatwierdzenie przez pracodawcę, także po opóźnionym sporządzeniu.</li><li><strong>10 lat:</strong> przechowywanie protokołu i dokumentacji.</li></ul><p>Poszkodowany może zgłosić zastrzeżenia przed zatwierdzeniem. Protokół zawiera ustalenia, rejestr gromadzi wypadki, a karta Z-KW służy statystyce.</p>"
+        },
+        {
+          "title": "Koszt wypadku i prewencji",
+          "body": "<p><strong>Kw = Kb + Kp − O:</strong> koszt firmy to koszty bezpośrednie i pośrednie pomniejszone o otrzymane zwroty ujętych kosztów. Odszkodowanie wypłacane przez firmę jest kosztem. Uwzględnia się m.in. przestoje, utracony czas i straty materialne. Spadek jednej pozycji nie przesądza o spadku sumy.</p><p><strong>Korzyść netto z prewencji = uniknięte koszty wypadków − dodatkowe koszty prewencji.</strong> Porównanie dotyczy tego samego okresu i podmiotu.</p>"
+        },
+        {
+          "title": "Kiedy choroba jest zawodowa",
+          "body": "<p>Choroba musi być <strong>w wykazie</strong>, a związek z czynnikiem szkodliwym lub sposobem pracy potwierdzony bezspornie albo z wysokim prawdopodobieństwem. Każda pozycja ma własne kryteria. Ocenia się też <strong>wcześniejsze narażenie</strong>; zmiana stanowiska nie usuwa jego skutków.</p><p>Typowe powiązania: pyły — pylice; hałas — trwały odbiorczy ubytek słuchu; drgania — zespół wibracyjny; przeciążenia — określone choroby układu ruchu; nadmierny wysiłek głosowy — choroby narządu głosu.</p>"
+        },
+        {
+          "title": "Zgłoszenie, orzeczenie i decyzja",
+          "body": "<p><strong>Zgłoszenie podejrzenia → badanie → orzeczenie lekarskie → decyzja administracyjna.</strong> Lekarz rozpoznaje chorobę, a <strong>państwowy inspektor sanitarny</strong> stwierdza ją decyzją na podstawie orzeczenia i dowodów.</p><p>Od decyzji I instancji przysługuje <strong>odwołanie do inspektora sanitarnego II instancji: 14 dni od doręczenia</strong>, przez organ I instancji. Na decyzję II instancji przysługuje skarga do WSA: 30 dni od doręczenia, przez organ wydający decyzję. Ponowne badanie służy kwestionowaniu orzeczenia lekarskiego, nie decyzji.</p>"
+        }
+      ],
+      "takeaways": [],
+      "trap": "",
+      "abstract": "Po wypadku najpierw zapewnia się bezpieczeństwo i pomoc, następnie ustala przyczyny oraz zapobiega powtórzeniu zdarzenia. Choroba zawodowa wymaga spełnienia kryteriów wykazu i związku z narażeniem. Orzeczenie lekarskie oraz decyzja inspektora sanitarnego pełnią różne funkcje.",
+      "references": [
+        {
+          "title": "Kodeks pracy: art. 211, 234–236",
+          "url": "https://eli.gov.pl/api/acts/DU/2025/277/text/U/D20250277Lj.pdf"
+        },
+        {
+          "title": "Ustalanie okoliczności i przyczyn wypadków przy pracy",
+          "url": "https://eli.gov.pl/api/acts/DU/2009/870/text/O/D20090870.pdf"
+        },
+        {
+          "title": "Choroby zawodowe: postępowanie i aktualny wykaz, Dz.U. 2026 poz. 1297",
+          "url": "https://eli.gov.pl/api/acts/DU/2026/1297/text/O/D20261297.pdf"
+        },
+        {
+          "title": "GIS: postępowanie w sprawie choroby zawodowej",
+          "url": "https://www.gov.pl/web/gis/wszczecie-postepowania-w-sprawie-choroby-zawodowej"
+        },
+        {
+          "title": "Statystyczna karta wypadku przy pracy Z-KW",
+          "url": "https://eli.gov.pl/api/acts/DU/2022/2750/text.html"
+        },
+        {
+          "title": "CIOP-PIB: obliczanie kosztów wypadków",
+          "url": "https://m.ciop.pl/CIOPPortalWAR/appmanager/ciop/mobi?_nfpb=true&_pageLabel=P40200299501486654454849&html_klucz=300004907&html_tresc_id=300004906"
+        },
+        {
+          "title": "CIOP-PIB: analiza kosztów i korzyści BHP",
+          "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P37600182831475054616574"
+        },
+        {
+          "title": "KRUS: drgania mechaniczne i zespół wibracyjny",
+          "url": "https://www.gov.pl/web/krus/zagrozenie-drganiami-mechanicznymi-w-srodowisku-pracy-rolnika"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "bq01",
+      "level": 1,
+      "module": "b1",
+      "question": "Czym przede wszystkim zajmuje się higiena pracy?",
+      "options": [
+        "Wpływem szkodliwych czynników środowiska pracy na zdrowie",
+        "Badaniem przyczyn nagłych zdarzeń prowadzących do urazów",
+        "Dostosowaniem wymiarów stanowiska do budowy ciała pracownika",
+        "Ustalaniem sprawności technicznej urządzeń i ich zabezpieczeń"
+      ],
+      "answer": 0,
+      "explanation": "Higiena pracy bada wpływ czynników fizycznych, chemicznych i biologicznych na organizm oraz służy zapobieganiu chorobom zawodowym. Zapobieganie nagłym urazom to przede wszystkim bezpieczeństwo pracy, a dostosowanie stanowiska do człowieka — ergonomia.",
+      "pages": [
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "id": "bq02",
+      "level": 1,
+      "module": "b1",
+      "question": "Które zagrożenie ma źródło techniczne?",
+      "options": [
+        "Drgania podłoża podczas wstrząsu sejsmicznego",
+        "Wysoka temperatura powietrza podczas upału",
+        "Utrata równowagi wskutek niekontrolowanego ruchu ciała",
+        "Możliwość pochwycenia przez nieosłonięty napęd maszyny"
+      ],
+      "answer": 3,
+      "explanation": "Napęd maszyny jest środkiem technicznym, dlatego zagrożenie ma źródło techniczne. Wstrząs sejsmiczny i naturalny upał mają źródło naturalne, a niekontrolowany ruch ciała — osobowe.",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "id": "bq03",
+      "level": 1,
+      "module": "b1",
+      "question": "Co oznacza profilaktyka w BHP?",
+      "options": [
+        "Ustalanie okoliczności zaistniałego zdarzenia",
+        "Przywracanie zdrowia pracownikowi po urazie",
+        "Zapobieganie wypadkom i chorobom zawodowym",
+        "Rekompensowanie skutków wypadku przy pracy"
+      ],
+      "answer": 2,
+      "explanation": "Profilaktyka zapobiega niekorzystnym zjawiskom. Może także wynikać z analizy wcześniejszego wypadku, aby nie dopuścić do następnego.",
+      "pages": [
+        17,
+        19
+      ]
+    },
+    {
+      "id": "bq04",
+      "level": 1,
+      "module": "b1",
+      "question": "Który zestaw obejmuje zagrożenia sklasyfikowane według rodzaju niebezpiecznej energii?",
+      "options": [
+        "Naturalne, techniczne, osobowe",
+        "Kinetyczne, elektryczne, termiczne",
+        "Niebezpieczne, szkodliwe, uciążliwe",
+        "Fizyczne, chemiczne, biologiczne"
+      ],
+      "answer": 1,
+      "explanation": "Podział według niebezpiecznej energii obejmuje zagrożenia kinetyczne, elektryczne, chemiczne, promieniowe i termiczne. Naturalne, techniczne i osobowe to podział według źródła, a fizyczne, chemiczne i biologiczne to grupy czynników środowiska pracy.",
+      "pages": [
+        16,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "bq05",
+      "level": 1,
+      "module": "b2",
+      "question": "Jaki rodzaj aktu prawnego stanowi Kodeks pracy?",
+      "options": [
+        "Ustawę",
+        "Rozporządzenie",
+        "Polską Normę",
+        "Regulamin zakładowy"
+      ],
+      "answer": 0,
+      "explanation": "Kodeks pracy jest ustawą. Rozporządzenia są wydawane na podstawie upoważnień ustawowych w celu wykonania ustawy.",
+      "pages": [
+        10,
+        11,
+        12
+      ],
+      "sources": [
+        "https://www.gov.pl/web/rodzina/stosunek-pracy",
+        "https://sejm.gov.pl/prawo/konst/polski/3.htm"
+      ]
+    },
+    {
+      "id": "bq06",
+      "level": 1,
+      "module": "b2",
+      "question": "Która instytucja sprawuje ogólny nadzór nad prawem pracy, w tym przepisami BHP i prawem do wynagrodzenia?",
+      "options": [
+        "Państwowa Inspekcja Sanitarna",
+        "Urząd Dozoru Technicznego",
+        "Wyższy Urząd Górniczy",
+        "Państwowa Inspekcja Pracy"
+      ],
+      "answer": 3,
+      "explanation": "PIP kontroluje przestrzeganie prawa pracy, w tym BHP, wynagrodzenia, czasu pracy i urlopów. PIS skupia się na higienie pracy, UDT na dozorze technicznym, a WUG na nadzorze górniczym.",
+      "pages": [
+        28,
+        34
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/o-nas/cele-i-zadania",
+        "https://api.sejm.gov.pl/eli/acts/DU/2024/416/text.html",
+        "https://eli.gov.pl/api/acts/DU/2024/1194/text.html",
+        "https://www.wug.gov.pl/o_nas/ustawowe_zadania"
+      ]
+    },
+    {
+      "id": "bq07",
+      "level": 1,
+      "module": "b2",
+      "question": "Kto zgodnie z Kodeksem pracy ponosi odpowiedzialność za stan BHP w zakładzie pracy?",
+      "options": [
+        "Pracownik służby BHP",
+        "Inspektor Państwowej Inspekcji Pracy",
+        "Pracodawca",
+        "Społeczny inspektor pracy"
+      ],
+      "answer": 2,
+      "explanation": "Za stan BHP odpowiada pracodawca. Służba BHP pomaga wykonywać zadania z tego zakresu, a inspekcje sprawują nadzór. Korzystanie z tych form wsparcia nie przenosi odpowiedzialności pracodawcy na inne osoby.",
+      "pages": [
+        33
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy"
+      ]
+    },
+    {
+      "id": "bq08",
+      "level": 1,
+      "module": "b2",
+      "question": "Który dokument ma nadrzędną rangę wobec Kodeksu pracy?",
+      "options": [
+        "Rozporządzenie ministra",
+        "Konstytucja RP",
+        "Regulamin pracy",
+        "Polska Norma"
+      ],
+      "answer": 1,
+      "explanation": "Konstytucja jest najwyższym prawem RP. Kodeks pracy ma rangę ustawy, rozporządzenie służy wykonaniu ustawy, a regulamin pracy i Polska Norma nie mają rangi konstytucyjnej.",
+      "pages": [
+        11,
+        30,
+        32
+      ],
+      "sources": [
+        "https://www.sejm.gov.pl/prawo/konst/angielski/konse.htm",
+        "https://sejm.gov.pl/prawo/konst/polski/3.htm",
+        "https://www.pkn.pl/na-skroty/faq/czy-stosowanie-norm-jest-obowiazkowe"
+      ]
+    },
+    {
+      "id": "bq09",
+      "level": 1,
+      "module": "b3",
+      "question": "Które cztery warunki muszą wystąpić łącznie przy wypadku przy pracy?",
+      "options": [
+        "Nagłość, przyczyna zewnętrzna, uraz lub śmierć, związek z pracą",
+        "Nagłość, przyczyna zewnętrzna, szkoda materialna, związek z pracą",
+        "Nagłość, przyczyna zewnętrzna, uraz lub śmierć, wina pracodawcy",
+        "Nagłość, przyczyna wewnętrzna, uraz lub śmierć, związek z pracą"
+      ],
+      "answer": 0,
+      "explanation": "Wypadek przy pracy wymaga łącznie nagłości, przyczyny zewnętrznej, urazu lub śmierci oraz związku z pracą. Szkoda materialna nie zastępuje urazu, a ustalenie winy nie jest przesłanką tej definicji.",
+      "pages": [
+        35,
+        36
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf",
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zglosic-wypadek"
+      ]
+    },
+    {
+      "id": "bq10",
+      "level": 1,
+      "module": "b3",
+      "question": "Kiedy wypadek jest zbiorowy?",
+      "options": [
+        "Gdy w jednym roku w firmie były co najmniej 2 wypadki",
+        "Gdy jeden poszkodowany doznał co najmniej 2 urazów",
+        "Gdy wypadek widziały co najmniej 2 osoby",
+        "Gdy temu samemu zdarzeniu uległy co najmniej 2 osoby"
+      ],
+      "answer": 3,
+      "explanation": "Liczą się poszkodowani w tym samym zdarzeniu. Nie należy sumować niezależnych zdarzeń ani świadków.",
+      "pages": [
+        48
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf"
+      ]
+    },
+    {
+      "id": "bq11",
+      "level": 1,
+      "module": "b3",
+      "question": "Jaki maksymalny czas od dnia wypadku do śmierci wskutek tego wypadku przewiduje definicja wypadku śmiertelnego?",
+      "options": [
+        "14 dni",
+        "12 miesięcy",
+        "6 miesięcy",
+        "24 godziny"
+      ],
+      "answer": 2,
+      "explanation": "Kryterium to śmierć wskutek wypadku w okresie do 6 miesięcy od jego dnia. Nie musi nastąpić na miejscu zdarzenia.",
+      "pages": [
+        48
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf"
+      ]
+    },
+    {
+      "id": "bq12",
+      "level": 1,
+      "module": "b3",
+      "question": "Wskaźnik ciężkości oblicza się z pominięciem ofiar śmiertelnych. Co oznacza jego wartość?",
+      "options": [
+        "Liczbę osób poszkodowanych w wypadkach przypadającą na każde 1000 osób pracujących",
+        "Średnią liczbę dni niezdolności do pracy przypadającą na jednego poszkodowanego",
+        "Liczbę godzin absencji wypadkowej przypadającą na każde 1000 przepracowanych godzin",
+        "Udział osób poszkodowanych w wypadkach ciężkich w ogólnej liczbie poszkodowanych"
+      ],
+      "answer": 1,
+      "explanation": "Ciężkość określa średnią długość niezdolności do pracy: liczbę dni dzieli się przez liczbę poszkodowanych, z pominięciem ofiar śmiertelnych. Jednostką jest dzień na poszkodowanego.",
+      "pages": [
+        49
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P67400232541716298245755&html_klucz=300015710&html_klucz_spis=&html_tresc_id=300015763&html_tresc_root_id=300015710"
+      ]
+    },
+    {
+      "id": "bq13",
+      "level": 1,
+      "module": "b3",
+      "question": "Który przykład jest przyczyną zewnętrzną wypadku?",
+      "options": [
+        "Uderzenie pracownika przez ruchomy element maszyny",
+        "Samoistne zaostrzenie przewlekłej choroby układu krążenia",
+        "Spontaniczne ujawnienie wrodzonej wady serca",
+        "Samoistne zaburzenie rytmu pracy serca"
+      ],
+      "answer": 0,
+      "explanation": "Przyczyna zewnętrzna pochodzi spoza organizmu. Może działać razem z chorobą wewnętrzną, ale musi rzeczywiście uczestniczyć w zdarzeniu.",
+      "pages": [
+        46
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy?tmpl=pdf"
+      ]
+    },
+    {
+      "id": "bq14",
+      "level": 1,
+      "module": "b3",
+      "question": "Jaki uszczerbek na zdrowiu określa się jako stały?",
+      "options": [
+        "Upośledzenie czynności organizmu trwające ponad 6 miesięcy, z możliwością poprawy",
+        "Upośledzenie czynności organizmu utrzymujące się do zakończenia leczenia",
+        "Upośledzenie czynności organizmu wymagające podjęcia leczenia szpitalnego",
+        "Upośledzenie czynności organizmu, które nie rokuje poprawy"
+      ],
+      "answer": 3,
+      "explanation": "Stały uszczerbek nie rokuje poprawy. Długotrwały trwa ponad 6 miesięcy, lecz może ulec poprawie.",
+      "pages": [
+        47
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf",
+        "https://www.gov.pl/web/rodzina/definicje-zawarte-w-ustawie-o-ubezpieczeniu-spolecznym-z-tytulu-wypadkow-przy-pracy-i-chorob-zawodowych"
+      ]
+    },
+    {
+      "id": "bq15",
+      "level": 1,
+      "module": "b4",
+      "question": "Do kogo pracownik powinien niezwłocznie zgłosić zauważony wypadek przy pracy?",
+      "options": [
+        "Do lekarza medycyny pracy",
+        "Do okręgowego inspektora pracy",
+        "Do swojego przełożonego",
+        "Do społecznego inspektora pracy"
+      ],
+      "answer": 2,
+      "explanation": "Pracownik ma obowiązek niezwłocznie zawiadomić przełożonego o zauważonym w zakładzie wypadku oraz ostrzec osoby zagrożone. Poszkodowany zawiadamia przełożonego, jeżeli pozwala na to jego stan zdrowia.",
+      "pages": [
+        56
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/277/text/U/D20250277Lj.pdf",
+        "https://eli.gov.pl/api/acts/DU/2009/870/text/O/D20090870.pdf"
+      ]
+    },
+    {
+      "id": "bq16",
+      "level": 1,
+      "module": "b4",
+      "question": "W jakim terminie od uzyskania zawiadomienia o wypadku zespół powypadkowy powinien zasadniczo sporządzić protokół?",
+      "options": [
+        "Do 5 dni",
+        "Do 14 dni",
+        "Do 7 dni",
+        "Do 30 dni"
+      ],
+      "answer": 1,
+      "explanation": "Zespół ma zasadniczo 14 dni od zawiadomienia. Jeżeli uzasadnione przeszkody powodują opóźnienie, jego przyczynę opisuje się w protokole.",
+      "pages": [
+        57
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2009/870/text/O/D20090870.pdf"
+      ]
+    },
+    {
+      "id": "bq17",
+      "level": 1,
+      "module": "b4",
+      "question": "Jak długo pracodawca przechowuje protokół i dokumentację powypadkową?",
+      "options": [
+        "10 lat",
+        "1 rok",
+        "3 lata",
+        "5 lat"
+      ],
+      "answer": 0,
+      "explanation": "Pracodawca przechowuje protokół wraz z pozostałą dokumentacją powypadkową przez 10 lat. Obowiązek obejmuje całą dokumentację, a nie tylko zatwierdzony formularz protokołu.",
+      "pages": [
+        57
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/277/text/U/D20250277Lj.pdf"
+      ]
+    },
+    {
+      "id": "bq18",
+      "level": 1,
+      "module": "b4",
+      "question": "Które dwa elementy są konieczne dla uznania choroby za zawodową?",
+      "options": [
+        "Związek z narażeniem i wystąpienie objawów podczas zmiany",
+        "Ujęcie w wykazie i wieloletnia praca w jednym zakładzie",
+        "Rozpoznanie lekarskie i orzeczenie niezdolności do pracy",
+        "Ujęcie w wykazie i związek z narażeniem zawodowym"
+      ],
+      "answer": 3,
+      "explanation": "Choroba musi być wymieniona w wykazie, a związek z czynnikiem szkodliwym lub sposobem pracy wykazany bezspornie albo z wysokim prawdopodobieństwem. Samo zatrudnienie nie wystarcza.",
+      "pages": [
+        65
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/277/text/U/D20250277Lj.pdf"
+      ]
+    },
+    {
+      "id": "bq19",
+      "level": 1,
+      "module": "b4",
+      "question": "Kto wydaje decyzję administracyjną o stwierdzeniu choroby zawodowej?",
+      "options": [
+        "Lekarz właściwej jednostki orzeczniczej",
+        "Właściwy okręgowy inspektor pracy",
+        "Właściwy państwowy inspektor sanitarny",
+        "Lekarz orzecznik ubezpieczeń społecznych"
+      ],
+      "answer": 2,
+      "explanation": "Lekarz wydaje orzeczenie medyczne, natomiast państwowy inspektor sanitarny decyzję administracyjną. To odrębne etapy.",
+      "pages": [
+        73,
+        75
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2026/1297/text/O/D20261297.pdf"
+      ]
+    },
+    {
+      "id": "bq20",
+      "level": 1,
+      "module": "b4",
+      "question": "Narażenie na który czynnik może prowadzić do zespołu wibracyjnego?",
+      "options": [
+        "Hałas przemysłowy",
+        "Drgania mechaniczne",
+        "Promieniowanie jonizujące",
+        "Podwyższone ciśnienie"
+      ],
+      "answer": 1,
+      "explanation": "Zespół wibracyjny jest skutkiem narażenia na drgania mechaniczne. Może obejmować zmiany naczyniowo-nerwowe, kostno-stawowe lub obie te grupy zmian.",
+      "pages": [
+        65,
+        67
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2026/1297/text/O/D20261297.pdf",
+        "https://www.gov.pl/web/krus/zagrozenie-drganiami-mechanicznymi-w-srodowisku-pracy-rolnika"
+      ]
+    },
+    {
+      "id": "bq21",
+      "level": 2,
+      "module": "b1",
+      "question": "Gorąca obudowa urządzenia może powodować oparzenia. Jak sklasyfikować zagrożenie według źródła i energii?",
+      "options": [
+        "Techniczne i kinetyczne",
+        "Techniczne i termiczne",
+        "Naturalne i termiczne",
+        "Osobowe i termiczne"
+      ],
+      "answer": 1,
+      "explanation": "Źródłem jest urządzenie, więc zagrożenie jest techniczne. Mechanizmem szkody jest wysoka temperatura, więc termiczne.",
+      "pages": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "bq22",
+      "level": 2,
+      "module": "b1",
+      "question": "Zamontowano osłonę ruchomej części, a następnie opracowano instrukcję bezpiecznej obsługi. Jakie rodzaje profilaktyki zastosowano, w tej kolejności?",
+      "options": [
+        "Techniczną i organizacyjną",
+        "Organizacyjną i techniczną",
+        "Techniczną i techniczną",
+        "Organizacyjną i organizacyjną"
+      ],
+      "answer": 0,
+      "explanation": "Osłona fizycznie ogranicza dostęp do niebezpiecznej części, więc jest środkiem technicznym. Instrukcja określa sposób postępowania, więc jest środkiem organizacyjnym. Obie służą zapobieganiu przyszłej szkodzie.",
+      "pages": [
+        15,
+        17,
+        24
+      ]
+    },
+    {
+      "id": "bq23",
+      "level": 2,
+      "module": "b1",
+      "question": "Która trudność w przygotowaniu prac wynika bezpośrednio z ich niepowtarzalności?",
+      "options": [
+        "Spadek czujności wskutek długiego powtarzania tego samego cyklu",
+        "Zmęczenie wskutek długotrwałego utrzymywania tej samej pozycji ciała",
+        "Sumowanie narażenia wskutek codziennego kontaktu z tym samym czynnikiem",
+        "Wiele nierozpoznanych warunków i ryzyko improwizacji podczas zadania"
+      ],
+      "answer": 3,
+      "explanation": "Niepowtarzalnego zadania nie można przygotować wyłącznie na podstawie utrwalonego, sprawdzonego przebiegu identycznych prac. Niewiadome sprzyjają improwizacji. Monotonia, obciążenie statyczne i kumulacja narażenia to inne mechanizmy, niewynikające z samej niepowtarzalności.",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "id": "bq24",
+      "level": 2,
+      "module": "b1",
+      "question": "Ręczny pomiar obracającego się wału wymaga włożenia dłoni do strefy pochwycenia. Jak należy postąpić?",
+      "options": [
+        "Zmniejszyć prędkość obrotową i wykonać pomiar w czasie ruchu",
+        "Założyć rękawice ochronne i wykonać pomiar w czasie ruchu",
+        "Zatrzymać wał i zabezpieczyć maszynę przed przypadkowym uruchomieniem",
+        "Poprosić drugą osobę o nadzór i wykonać pomiar w czasie ruchu"
+      ],
+      "answer": 2,
+      "explanation": "Przed takim pomiarem trzeba usunąć zagrożenie pochwyceniem: zatrzymać ruch i zapobiec przypadkowemu uruchomieniu maszyny. Same rękawice, obniżenie prędkości lub nadzór nie zapewniają bezpiecznego dostępu do obracającego się wału.",
+      "pages": [
+        24
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2003/1650/text.html",
+        "https://www.pip.gov.pl/files/99/Magazyn-Inspektor-Pracy/722/IP-4-2018.pdf"
+      ]
+    },
+    {
+      "id": "bq25",
+      "level": 2,
+      "module": "b2",
+      "question": "Laboratorium uczelniane opracowuje metodę wykrywania zagrożeń zawodowych. Do którego sektora systemu ochrony pracy należy ta działalność?",
+      "options": [
+        "Nadzoru państwowego",
+        "Naukowo-badawczego",
+        "Nadzoru społecznego",
+        "Wykonawczego"
+      ],
+      "answer": 1,
+      "explanation": "Opracowywanie metod badania zagrożeń jest działalnością naukowo-badawczą. Nadzór sprawdza przestrzeganie wymagań, a sektor wykonawczy organizuje i wykonuje pracę.",
+      "pages": [
+        27
+      ],
+      "sources": []
+    },
+    {
+      "id": "bq26",
+      "level": 2,
+      "module": "b2",
+      "question": "Która para jest poprawnie dopasowana?",
+      "options": [
+        "UDT — dozór techniczny; PAA — ochrona radiologiczna",
+        "UDT — nadzór nad prawem pracy; PIP — dozór techniczny",
+        "PIS — bezpieczeństwo jądrowe; PAA — higiena pracy",
+        "WUG — przewóz drogowy; ITD — nadzór górniczy"
+      ],
+      "answer": 0,
+      "explanation": "UDT odpowiada za dozór techniczny, a PAA za bezpieczeństwo jądrowe i ochronę radiologiczną. Pozostałe pary zamieniają kompetencje.",
+      "pages": [
+        28
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2024/1194/text.html",
+        "https://www.gov.pl/web/paa/kierownictwo",
+        "https://www.pip.gov.pl/o-nas/cele-i-zadania",
+        "https://api.sejm.gov.pl/eli/acts/DU/2024/416/text.html",
+        "https://www.wug.gov.pl/o_nas/ustawowe_zadania",
+        "https://www.gov.pl/web/gitd/zadania-inspekcji-transportu-drogowego"
+      ]
+    },
+    {
+      "id": "bq27",
+      "level": 2,
+      "module": "b2",
+      "question": "Czym różni się rozporządzenie od ustawy?",
+      "options": [
+        "Jest aktem tej samej rangi, ale dotyczącym wyłącznie spraw technicznych",
+        "Jest dokumentem normalizacyjnym przyjmowanym przez PKN w drodze konsensusu",
+        "Jest zakładowym źródłem prawa ustalanym w porozumieniu z pracownikami",
+        "Jest aktem niższego rzędu wydanym na podstawie upoważnienia ustawowego"
+      ],
+      "answer": 3,
+      "explanation": "Rozporządzenie służy wykonaniu ustawy i wymaga upoważnienia. Nie jest regulaminem zakładowym ani aktem dowolnie zmieniającym ustawę.",
+      "pages": [
+        11,
+        12
+      ],
+      "sources": [
+        "https://sejm.gov.pl/prawo/konst/polski/3.htm"
+      ]
+    },
+    {
+      "id": "bq28",
+      "level": 2,
+      "module": "b2",
+      "question": "Która para zagadnień dotyczy ochrony uprawnień pracowniczych, a nie technicznych środków bezpieczeństwa?",
+      "options": [
+        "Stosowanie osłon maszyn i blokad bezpieczeństwa",
+        "Zapewnienie wyłączników awaryjnych i barier ochronnych",
+        "Ochrona prawa pracownika do urlopu i wynagrodzenia",
+        "Zabezpieczenie części ruchomych i izolowanie źródeł energii"
+      ],
+      "answer": 2,
+      "explanation": "Ochrona pracy obejmuje także prawa pracownicze, m.in. urlop i wynagrodzenie. Pozostałe odpowiedzi dotyczą technicznych środków ograniczających zagrożenia wypadkowe.",
+      "pages": [
+        29,
+        31
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/o-nas/cele-i-zadania",
+        "https://www.sejm.gov.pl/prawo/konst/polski/2.htm"
+      ]
+    },
+    {
+      "id": "bq29",
+      "level": 2,
+      "module": "b3",
+      "question": "Pracownik bez polecenia usuwa przeszkodę na rzecz pracodawcy i zostaje nagle zraniony spadającym przedmiotem. Czy brak polecenia wyklucza związek z pracą?",
+      "options": [
+        "Tak, bo działanie bez polecenia nie spełnia warunku podporządkowania pracownika",
+        "Nie, czynności na rzecz pracodawcy mogą mieć związek z pracą bez polecenia",
+        "Tak, o ile czynność nie była wcześniej wpisana do zakresu obowiązków",
+        "Nie, ponieważ samo przebywanie na terenie zakładu wystarcza do takiej kwalifikacji"
+      ],
+      "answer": 1,
+      "explanation": "Definicja obejmuje działania na rzecz pracodawcy nawet bez polecenia. W opisanym przypadku podano też nagłość, przyczynę zewnętrzną i uraz.",
+      "pages": [
+        36
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf",
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zglosic-wypadek"
+      ]
+    },
+    {
+      "id": "bq30",
+      "level": 2,
+      "module": "b3",
+      "question": "Pracownik wraca z pracy trasą dłuższą, lecz najdogodniejszą dla niego komunikacyjnie. Czy sama długość tej trasy wyklucza uznanie zdarzenia za wypadek w drodze z pracy?",
+      "options": [
+        "Nie, przepisy dopuszczają trasę najdogodniejszą dla pracownika komunikacyjnie",
+        "Tak, przepisy wymagają trasy o najmniejszej liczbie kilometrów",
+        "Tak, dłuższa trasa jest dopuszczalna tylko przy transporcie pracodawcy",
+        "Nie, przepisy dopuszczają każdą trasę zwyczajowo wybieraną przez pracownika"
+      ],
+      "answer": 0,
+      "explanation": "Droga nie musi być najkrótsza, jeżeli jest dla ubezpieczonego najdogodniejsza ze względów komunikacyjnych. Sam zwyczaj wybierania trasy ani zapewnienie transportu przez pracodawcę nie zastępują tego kryterium.",
+      "pages": [
+        44
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1749/text/U/D20251749Lj.pdf"
+      ]
+    },
+    {
+      "id": "bq31",
+      "level": 2,
+      "module": "b3",
+      "question": "W ciągu roku w firmie zostały poszkodowane w wypadkach przy pracy 4 osoby. Przeciętna liczba pracujących wynosiła 200. Jaki jest wskaźnik częstości na 1000 pracujących?",
+      "options": [
+        "0,02",
+        "2",
+        "50",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "4 / 200 × 1000 = 20 poszkodowanych na 1000 pracujących. Dzielenie przez liczbę pracujących pozwala uwzględnić wielkość załogi.",
+      "pages": [
+        49
+      ],
+      "sources": [
+        "https://sdg.gov.pl/statistics_glob/8-8-1/"
+      ]
+    },
+    {
+      "id": "bq32",
+      "level": 2,
+      "module": "b3",
+      "question": "Czterech poszkodowanych w wypadkach nieśmiertelnych miało łącznie 120 dni niezdolności do pracy. Ile wynosi wskaźnik ciężkości tych wypadków?",
+      "options": [
+        "0,033 dnia na poszkodowanego",
+        "120 dni na poszkodowanego",
+        "30 dni na poszkodowanego",
+        "480 dni na poszkodowanego"
+      ],
+      "answer": 2,
+      "explanation": "120 dni / 4 poszkodowanych = 30 dni na poszkodowanego. Wskaźnik jest średnią długością niezdolności, a nie łączną liczbą dni absencji.",
+      "pages": [
+        49
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P67400232541716298245755&html_klucz=300015710&html_klucz_spis=&html_tresc_id=300015763&html_tresc_root_id=300015710"
+      ]
+    },
+    {
+      "id": "bq33",
+      "level": 2,
+      "module": "b3",
+      "question": "W jednym zdarzeniu podczas wykonywania pracy dwóch pracowników trwale utraciło wzrok. Żaden z nich nie zmarł. Jak należy sklasyfikować ten wypadek?",
+      "options": [
+        "Wypadek indywidualny i ciężki",
+        "Wypadek zbiorowy i ciężki",
+        "Wypadek zbiorowy i śmiertelny",
+        "Wypadek zbiorowy i pozostały"
+      ],
+      "answer": 1,
+      "explanation": "Liczba poszkodowanych i ciężar skutków to różne osie klasyfikacji. Dwie osoby oznaczają zbiorowy, a utrata wzroku jest przykładem ciężkiego skutku.",
+      "pages": [
+        48
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf"
+      ]
+    },
+    {
+      "id": "bq34",
+      "level": 2,
+      "module": "b3",
+      "question": "Student, który nie jest pracownikiem uczelni, zostaje skaleczony przez nagle pękające szkło podczas zajęć laboratoryjnych. Do której kategorii należy takie zdarzenie?",
+      "options": [
+        "Wypadek w szczególnych okolicznościach",
+        "Pracowniczy wypadek przy pracy",
+        "Wypadek traktowany na równi z wypadkiem przy pracy",
+        "Wypadek w drodze do pracy"
+      ],
+      "answer": 0,
+      "explanation": "Nagłe zdarzenie z przyczyną zewnętrzną i urazem podczas zajęć w szkole wyższej należy do wypadków w szczególnych okolicznościach. Sam udział w zajęciach nie tworzy stosunku pracy.",
+      "pages": [
+        43
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1565/text/T/D20251565L.pdf"
+      ]
+    },
+    {
+      "id": "bq35",
+      "level": 2,
+      "module": "b4",
+      "question": "W zbiorowym wypadku przy pracy dwaj pracownicy doznali lekkich urazów. Które działanie pracodawcy jest prawidłowe?",
+      "options": [
+        "Zawiadomienie inspektora pracy i prokuratora po ustaleniu trwałych skutków urazów",
+        "Zawiadomienie inspektora pracy i prokuratora po zatwierdzeniu protokołu",
+        "Zawiadomienie inspektora pracy bez prokuratora ze względu na lekkie urazy",
+        "Niezwłoczne zawiadomienie właściwego okręgowego inspektora pracy i prokuratora"
+      ],
+      "answer": 3,
+      "explanation": "Pracodawca niezwłocznie zgłasza właściwemu okręgowemu inspektorowi pracy i prokuratorowi wypadek śmiertelny, ciężki lub zbiorowy. Zbiorowy charakter zdarzenia wystarcza do powstania tego obowiązku także przy lekkich urazach.",
+      "pages": [
+        57
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/277/text/U/D20250277Lj.pdf"
+      ]
+    },
+    {
+      "id": "bq36",
+      "level": 2,
+      "module": "b4",
+      "question": "Kto zatwierdza protokół powypadkowy i w jakim zasadniczym terminie?",
+      "options": [
+        "Pracodawca w ciągu 14 dni od zawiadomienia o wypadku",
+        "Zespół powypadkowy w ciągu 5 dni od sporządzenia",
+        "Pracodawca w ciągu 5 dni od sporządzenia",
+        "Inspektor pracy w ciągu 5 dni od sporządzenia"
+      ],
+      "answer": 2,
+      "explanation": "Protokół sporządza zespół, a zatwierdza pracodawca. Pięć dni na zatwierdzenie nie jest terminem na samo zbadanie zdarzenia.",
+      "pages": [
+        57
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2009/870/text/O/D20090870.pdf"
+      ]
+    },
+    {
+      "id": "bq37",
+      "level": 2,
+      "module": "b4",
+      "question": "Firma poniosła wskutek wypadku 12 000 zł kosztów bezpośrednich i 8 000 zł kosztów pośrednich. Otrzymała od ubezpieczyciela 3 000 zł zwrotu ujętych kosztów. Ile wynosi koszt wypadku obciążający firmę po uwzględnieniu tego zwrotu?",
+      "options": [
+        "23 000 zł",
+        "17 000 zł",
+        "20 000 zł",
+        "7 000 zł"
+      ],
+      "answer": 1,
+      "explanation": "Kw = Kb + Kp − O = 12 000 zł + 8 000 zł − 3 000 zł = 17 000 zł. Odlicza się zwrot otrzymany przez firmę. Odszkodowanie wypłacone przez firmę byłoby jej kosztem.",
+      "pages": [
+        62
+      ],
+      "sources": [
+        "https://m.ciop.pl/CIOPPortalWAR/appmanager/ciop/mobi?_nfpb=true&_pageLabel=P40200299501486654454849&html_klucz=300004907&html_tresc_id=300004906"
+      ]
+    },
+    {
+      "id": "bq38",
+      "level": 2,
+      "module": "b4",
+      "question": "Jaka jest poprawna kolejność podstawowych etapów stwierdzania choroby zawodowej?",
+      "options": [
+        "Zgłoszenie podejrzenia → badanie → orzeczenie lekarskie → decyzja administracyjna",
+        "Zgłoszenie podejrzenia → badanie → decyzja administracyjna → orzeczenie lekarskie",
+        "Zgłoszenie podejrzenia → decyzja administracyjna → badanie → orzeczenie lekarskie",
+        "Zgłoszenie podejrzenia → orzeczenie lekarskie → badanie → decyzja administracyjna"
+      ],
+      "answer": 0,
+      "explanation": "Najpierw zgłasza się podejrzenie, następnie prowadzi diagnostykę i wydaje orzeczenie. Decyzję administracyjną podejmuje właściwy inspektor sanitarny.",
+      "pages": [
+        73,
+        75
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2026/1297/text/O/D20261297.pdf"
+      ]
+    },
+    {
+      "id": "bq39",
+      "level": 2,
+      "module": "b4",
+      "question": "Pracownik otrzymał decyzję administracyjną I instancji w sprawie choroby zawodowej i chce się odwołać. Jaki termin go obowiązuje?",
+      "options": [
+        "5 dni od doręczenia decyzji",
+        "14 dni od wydania decyzji",
+        "30 dni od doręczenia decyzji",
+        "14 dni od doręczenia decyzji"
+      ],
+      "answer": 3,
+      "explanation": "Termin odwołania wynosi 14 dni od otrzymania decyzji. Odwołanie kieruje się do organu wyższej instancji za pośrednictwem organu, który wydał decyzję.",
+      "pages": [
+        75
+      ],
+      "sources": [
+        "https://www.gov.pl/web/gis/wszczecie-postepowania-w-sprawie-choroby-zawodowej"
+      ]
+    },
+    {
+      "id": "bq40",
+      "level": 2,
+      "module": "b4",
+      "question": "Która para prawidłowo łączy narażenie zawodowe z jego typowym skutkiem zdrowotnym?",
+      "options": [
+        "Hałas: przewlekłe zapalenie ścięgien",
+        "Drgania: trwały odbiorczy ubytek słuchu",
+        "Hałas: trwały odbiorczy ubytek słuchu",
+        "Powtarzalne ruchy: zespół wibracyjny"
+      ],
+      "answer": 2,
+      "explanation": "Hałas może powodować trwały odbiorczy ubytek słuchu. Drgania wiążą się z zespołem wibracyjnym, a przeciążenie podczas powtarzalnych czynności z określonymi chorobami układu ruchu. Stwierdzenie choroby zawodowej wymaga spełnienia kryteriów wykazu i oceny narażenia.",
+      "pages": [
+        65,
+        67
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2026/1297/text/O/D20261297.pdf",
+        "https://www.gov.pl/web/krus/zagrozenie-drganiami-mechanicznymi-w-srodowisku-pracy-rolnika"
+      ]
+    },
+    {
+      "id": "bq41",
+      "level": 3,
+      "module": "b1",
+      "question": "W sytuacji A pracownik stoi w zasięgu nieosłoniętego wału, lecz nie dochodzi do kontaktu. W sytuacji B wał pochwycił rękaw, ale pracownik uwolnił się bez urazu. Która ocena jest poprawna?",
+      "options": [
+        "W obu sytuacjach występuje narażenie, ale nie doszło do niebezpiecznego zdarzenia",
+        "W A występuje sytuacja zagrożenia, a w B doszło do wypadku przy pracy",
+        "W A występuje sytuacja zagrożenia, a w B niebezpieczne zdarzenie bez urazu",
+        "W A doszło do niebezpiecznego zdarzenia, a w B do wypadku przy pracy"
+      ],
+      "answer": 2,
+      "explanation": "W A pracownik jest narażony na możliwość pochwycenia. W B pochwycenie już nastąpiło, więc doszło do niebezpiecznego zdarzenia. Ponieważ B zakończyło się bez urazu lub śmierci, nie spełnia wszystkich przesłanek wypadku przy pracy.",
+      "pages": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P30001831335539182278&html_klucz=19558&html_klucz_spis=&html_tresc_id=300006203&html_tresc_root_id=300006210",
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zglosic-wypadek"
+      ]
+    },
+    {
+      "id": "bq42",
+      "level": 3,
+      "module": "b1",
+      "question": "Niebezpieczny wał znajduje się 3,0 m nad podłogą hali. Operator stoi na podeście o wysokości 0,8 m. Funkcja maszyny pozwala zastosować osłonę. Która ocena wraz z uzasadnieniem jest poprawna?",
+      "options": [
+        "Osłona jest zbędna, ponieważ wał znajduje się 3,0 m nad podłogą hali",
+        "Wał wymaga zabezpieczenia, ponieważ znajduje się 2,2 m nad podestem stanowiska",
+        "Wał wymaga zabezpieczenia, ponieważ znajduje się 3,8 m nad podestem stanowiska",
+        "Osłona jest zbędna, ponieważ odległość wału od podestu jest mniejsza niż 2,5 m"
+      ],
+      "answer": 1,
+      "explanation": "Wysokość względem podestu wynosi 3,0 m − 0,8 m = 2,2 m. To od podestu stanowiska, a nie od niższej podłogi hali, ocenia się wysokość dostępnej części. Wał jest poniżej 2,5 m i wymaga osłony albo innego skutecznego urządzenia ochronnego.",
+      "pages": [
+        24
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2003/1650/text.html"
+      ]
+    },
+    {
+      "id": "bq43",
+      "level": 3,
+      "module": "b1",
+      "question": "Od roku nie było wypadku, ale operator nadal może dosięgnąć nieosłoniętego napędu. Kierownik uznaje stanowisko za bezpieczne na podstawie statystyki. Która ocena jest poprawna?",
+      "options": [
+        "Brak wypadków nie dowodzi akceptowalnego ryzyka; trzeba uwzględnić istniejące zagrożenie i zabezpieczenia",
+        "Rok bez wypadku potwierdza akceptowalne ryzyko, mimo że pracownik nadal ma dostęp do napędu",
+        "Stanowisko można ocenić jako zagrożone dopiero po pierwszym urazie spowodowanym działaniem napędu",
+        "Stanowisko można uznać za bezpieczne dopiero wtedy, gdy żadna szkoda nie będzie już możliwa"
+      ],
+      "answer": 0,
+      "explanation": "Statystyka opisuje zdarzenia przeszłe, a dostęp do nieosłoniętego napędu wskazuje na istniejącą możliwość szkody. Ocena bezpieczeństwa wymaga uwzględnienia zagrożeń, możliwych skutków i ochrony. Akceptowalne ryzyko nie jest tym samym co ryzyko zerowe.",
+      "pages": [
+        15,
+        17,
+        19,
+        24
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P30001831335539182278&html_klucz=19558&html_klucz_spis=&html_tresc_id=300006203&html_tresc_root_id=300006210"
+      ]
+    },
+    {
+      "id": "bq44",
+      "level": 3,
+      "module": "b1",
+      "question": "Po rozszczelnieniu instalacji pracownik doznał ostrego zatrucia. Inni pracownicy byli przez miesiące narażeni na małe dawki tej samej substancji, grożące zatruciem przewlekłym. Który wniosek jest poprawny?",
+      "options": [
+        "Chemiczny rodzaj czynnika przesądza, że oba przypadki dotyczą zagrożeń prowadzących do chorób przewlekłych",
+        "Techniczne źródło emisji przesądza, że oba przypadki dotyczą zagrożeń prowadzących do nagłych urazów",
+        "O rodzaju następstw decyduje źródło: techniczne powoduje urazy, a osobowe wywołuje choroby przewlekłe",
+        "Ten sam czynnik wymaga zapobiegania zarówno nagłym urazom, jak i skutkom przewlekłego narażenia"
+      ],
+      "answer": 3,
+      "explanation": "Ostra i przewlekła ekspozycja na substancję chemiczną mogą prowadzić do różnych szkód. Rozszczelnienie może spowodować nagły uraz, a długotrwałe narażenie — proces chorobowy. Dlatego bezpieczeństwo i higiena pracy uzupełniają się; sama nazwa czynnika nie rozstrzyga rodzaju następstw.",
+      "pages": [
+        15,
+        16,
+        18,
+        22,
+        46,
+        65
+      ],
+      "sources": [
+        "https://elearning.ciop.pl/mod/book/view.php?chapterid=1308&id=289",
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zglosic-wypadek"
+      ]
+    },
+    {
+      "id": "bq45",
+      "level": 3,
+      "module": "b2",
+      "question": "Zewnętrzny specjalista BHP wykrył uchybienia. Pracodawca polecił kierownikowi ich usunięcie. Które działanie realizuje dalszy obowiązek pracodawcy w tej sprawie?",
+      "options": [
+        "Przekazanie zaleceń do PIP i pozostawienie inspekcji sprawdzenia ich wykonania",
+        "Zarchiwizowanie zaleceń jako potwierdzenia zakończenia działań naprawczych",
+        "Zapewnienie kontroli, czy polecenie usunięcia uchybień zostało wykonane",
+        "Uzyskanie podpisów pracowników jako zastępstwa sprawdzenia usunięcia uchybień"
+      ],
+      "answer": 2,
+      "explanation": "Pracodawca ma zapewnić kontrolę wykonania poleceń usunięcia uchybień. Samo przekazanie zadania, zarchiwizowanie zaleceń lub zebranie podpisów nie potwierdza poprawy warunków pracy. Podział zadań między specjalistę i kierownika nie kończy obowiązków pracodawcy.",
+      "pages": [
+        33
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy"
+      ]
+    },
+    {
+      "id": "bq46",
+      "level": 3,
+      "module": "b2",
+      "question": "Pracodawca stosuje Polską Normę techniczną. Uważa, że dzięki temu może odstąpić od obowiązujących wymagań rozporządzenia BHP. Jak należy ocenić to stanowisko?",
+      "options": [
+        "Jest słuszne, jeżeli Polska Norma została wydana później niż rozporządzenie",
+        "Jest błędne, ponieważ stosowanie PN nie zwalnia z obowiązków określonych w rozporządzeniu",
+        "Jest słuszne, jeżeli PKN zatwierdził normę dotyczącą danej branży",
+        "Jest błędne tylko wtedy, gdy pracodawca nie wpisał stosowania PN do regulaminu"
+      ],
+      "answer": 1,
+      "explanation": "Polska Norma jest dokumentem normalizacyjnym, którego stosowanie jest dobrowolne. Rozporządzenie jest aktem prawnym. Wybór normy, jej nowsza data lub wpis do regulaminu nie pozwalają pominąć obowiązujących przepisów.",
+      "pages": [
+        11,
+        12,
+        13
+      ],
+      "sources": [
+        "https://www.pkn.pl/na-skroty/faq/czy-stosowanie-norm-jest-obowiazkowe",
+        "https://wiedza.pkn.pl/web/wiedza-normalizacyjna/informacje-podstawowe-o-pn",
+        "https://sejm.gov.pl/prawo/konst/polski/3.htm"
+      ]
+    },
+    {
+      "id": "bq47",
+      "level": 3,
+      "module": "b2",
+      "question": "Uczelnia opracowuje metodę ograniczania zagrożeń, PIP kontroluje zakład, a pracodawca z kierownikiem wdrażają zabezpieczenia. Które przyporządkowanie do sektorów systemu ochrony pracy jest poprawne?",
+      "options": [
+        "Uczelnia: naukowo-badawczy, PIP: nadzór, pracodawca i kierownik: wykonawczy",
+        "Uczelnia: nadzór, PIP: naukowo-badawczy, pracodawca i kierownik: wykonawczy",
+        "Uczelnia: naukowo-badawczy, PIP: wykonawczy, pracodawca i kierownik: nadzór",
+        "Uczelnia: wykonawczy, PIP: nadzór, pracodawca i kierownik: naukowo-badawczy"
+      ],
+      "answer": 0,
+      "explanation": "Sektor naukowo-badawczy tworzy wiedzę i metody ochrony, sektor nadzoru kontroluje przestrzeganie wymagań, a wykonawczy wdraża rozwiązania i organizuje pracę. W opisanych działaniach odpowiadają im kolejno uczelnia, PIP oraz pracodawca z kierownikiem.",
+      "pages": [
+        27,
+        28
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/o-nas/cele-i-zadania"
+      ]
+    },
+    {
+      "id": "bq48",
+      "level": 3,
+      "module": "b2",
+      "question": "Dwie umowy przewidują: I – samodzielne wykonanie oznaczonego rezultatu za wynagrodzeniem, II – odpłatne, stałe pośredniczenie przez przedsiębiorcę w zawieraniu umów na rzecz innej firmy. Która klasyfikacja jest poprawna?",
+      "options": [
+        "I: umowa agencyjna, II: umowa o dzieło, obie są cywilnoprawne",
+        "I: umowa o dzieło, II: umowa agencyjna, druga tworzy stosunek pracy",
+        "I: umowa zlecenia, II: umowa o pracę, druga tworzy stosunek pracy",
+        "I: umowa o dzieło, II: umowa agencyjna, obie są cywilnoprawne"
+      ],
+      "answer": 3,
+      "explanation": "Dzieło wiąże się z wykonaniem oznaczonego rezultatu, a umowa agencyjna ze stałym pośredniczeniem w zawieraniu umów lub zawieraniem ich w imieniu zleceniodawcy. Obie należą do umów cywilnoprawnych. Podstawami stosunku pracy mogą być m.in. umowa o pracę, powołanie, wybór i mianowanie.",
+      "pages": [
+        38,
+        39
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2024/1061/text.html",
+        "https://www.gov.pl/web/rodzina/stosunek-pracy"
+      ]
+    },
+    {
+      "id": "bq49",
+      "level": 3,
+      "module": "b3",
+      "question": "Podczas pracy pracownika uderzył spadający przedmiot. Ustalono, że uderzenie i wcześniejsze schorzenie wspólnie spowodowały uraz. Upośledzenie czynności organizmu trwa już 8 miesięcy, ale rokuje poprawę. Która ocena jest prawidłowa?",
+      "options": [
+        "Brak wypadku przy pracy. Uszczerbek jest długotrwały.",
+        "Wypadek przy pracy. Uszczerbek jest stały.",
+        "Wypadek przy pracy. Uszczerbek jest długotrwały.",
+        "Brak wypadku przy pracy. Uszczerbek jest stały."
+      ],
+      "answer": 2,
+      "explanation": "Wcześniejsza choroba nie wyklucza wypadku, skoro rzeczywista przyczyna zewnętrzna współspowodowała uraz i spełniono pozostałe przesłanki. Upośledzenie trwające ponad 6 miesięcy, które może ulec poprawie, jest uszczerbkiem długotrwałym.",
+      "pages": [
+        36,
+        46,
+        47
+      ],
+      "sources": [
+        "https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy?tmpl=pdf",
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf"
+      ]
+    },
+    {
+      "id": "bq50",
+      "level": 3,
+      "module": "b3",
+      "question": "W firmie liczącej przeciętnie 500 pracujących w roku odnotowano dwa zdarzenia podczas pracy. Awaria maszyny zniszczyła stół, ale nikt nie doznał urazu. Później spadający ładunek zranił dwie osoby. Innych zdarzeń nie było. Ile było wypadków przy pracy i jaka była częstość na 1000 pracujących?",
+      "options": [
+        "2 wypadki i 4 poszkodowanych na 1000 pracujących",
+        "1 wypadek i 4 poszkodowanych na 1000 pracujących",
+        "1 wypadek i 2 poszkodowanych na 1000 pracujących",
+        "2 wypadki i 2 poszkodowanych na 1000 pracujących"
+      ],
+      "answer": 1,
+      "explanation": "Awaria bez urazu nie spełnia definicji wypadku przy pracy. Upadek ładunku to jeden wypadek zbiorowy z dwiema osobami poszkodowanymi. Częstość wynosi 2 / 500 × 1000 = 4 poszkodowanych na 1000 pracujących.",
+      "pages": [
+        35,
+        36,
+        48,
+        49
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf",
+        "https://sdg.gov.pl/statistics_glob/8-8-1/"
+      ]
+    },
+    {
+      "id": "bq51",
+      "level": 3,
+      "module": "b3",
+      "question": "Nagła awaria podczas pracy spowodowała urazy u czterech osób. U jednej uraz rozpoznano po dwóch dniach. Osoba ta zmarła wskutek niego po czterech miesiącach. Pozostałe trzy osoby miały łącznie 90 dni niezdolności do pracy. Jak zakwalifikować zgon i jaki jest wskaźnik ciężkości?",
+      "options": [
+        "Śmiertelny skutek wypadku przy pracy i 30 dni na poszkodowanego",
+        "Śmiertelny skutek wypadku przy pracy i 22,5 dnia na poszkodowanego",
+        "Skutek choroby zawodowej i 30 dni na poszkodowanego",
+        "Skutek choroby zawodowej i 22,5 dnia na poszkodowanego"
+      ],
+      "answer": 0,
+      "explanation": "Późniejsza diagnoza nie zmienia nagłego zdarzenia w chorobę zawodową. Zgon wskutek wypadku po czterech miesiącach mieści się w granicy sześciu miesięcy. Ofiarę śmiertelną pomija się w mianowniku ciężkości: 90 / 3 = 30 dni na poszkodowanego.",
+      "pages": [
+        45,
+        48,
+        49,
+        65
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf",
+        "https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy?tmpl=pdf",
+        "https://www.saos.org.pl/judgments/84615",
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P67400232541716298245755&html_klucz=300015710&html_klucz_spis=&html_tresc_id=300015763&html_tresc_root_id=300015710"
+      ]
+    },
+    {
+      "id": "bq52",
+      "level": 3,
+      "module": "b3",
+      "question": "W tym samym roku firma A miała przeciętnie 500 pracujących, 10 poszkodowanych i 100 dni niezdolności po wypadkach. Firma B miała przeciętnie 1500 pracujących, 15 poszkodowanych i 300 takich dni. Nie było ofiar śmiertelnych. Które porównanie częstości na 1000 pracujących i ciężkości jest prawidłowe?",
+      "options": [
+        "Częstość i ciężkość były wyższe w firmie A",
+        "Częstość i ciężkość były wyższe w firmie B",
+        "Częstość była wyższa w B, a ciężkość w A",
+        "Częstość była wyższa w A, a ciężkość w B"
+      ],
+      "answer": 3,
+      "explanation": "Częstość: A = 10 / 500 × 1000 = 20, B = 15 / 1500 × 1000 = 10 poszkodowanych na 1000 pracujących. Ciężkość: A = 100 / 10 = 10, B = 300 / 15 = 20 dni na poszkodowanego. Wyższa częstość nie musi oznaczać wyższej ciężkości.",
+      "pages": [
+        49
+      ],
+      "sources": [
+        "https://sdg.gov.pl/statistics_glob/8-8-1/",
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P67400232541716298245755&html_klucz=300015710&html_klucz_spis=&html_tresc_id=300015763&html_tresc_root_id=300015710"
+      ]
+    },
+    {
+      "id": "bq53",
+      "level": 3,
+      "module": "b3",
+      "question": "Oceń warunki drogi z pracy. A wybiera trasę dłuższą, lecz najdogodniejszą komunikacyjnie, i robi życiowo uzasadnioną przerwę nieprzekraczającą granic potrzeby. B wybiera trasę najkrótszą, ale jego życiowo uzasadniona przerwa przekracza granice potrzeby. Który opis spełnia ustawowe warunki dotyczące trasy i przerwy?",
+      "options": [
+        "A i B spełniają te warunki",
+        "B spełnia te warunki, A ich nie spełnia",
+        "A spełnia te warunki, B ich nie spełnia",
+        "Ani A, ani B nie spełnia tych warunków"
+      ],
+      "answer": 2,
+      "explanation": "W przypadku A dłuższa trasa jest dopuszczalna dzięki dogodności komunikacyjnej, a przerwa spełnia oba wymagania. W przypadku B najkrótsza trasa nie zastępuje warunku, aby czas życiowo uzasadnionej przerwy nie przekraczał granic potrzeby.",
+      "pages": [
+        44
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1749/text/U/D20251749Lj.pdf"
+      ]
+    },
+    {
+      "id": "bq54",
+      "level": 3,
+      "module": "b3",
+      "question": "Pracownik A został zraniony przez maszynę podczas wykonywania polecenia w delegacji. Pracownik B doznał urazu wskutek upadku w delegacji, poza wykonywaniem pracy. Ustalono, że postępowanie B pozostawało w związku z powierzonym zadaniem. Jakie kategorie odpowiadają tym zdarzeniom?",
+      "options": [
+        "A: wypadek traktowany na równi. B: wypadek traktowany na równi.",
+        "A: wypadek przy pracy. B: wypadek traktowany na równi.",
+        "A: wypadek traktowany na równi. B: wypadek przy pracy.",
+        "A: wypadek przy pracy. B: wypadek w drodze z pracy."
+      ],
+      "answer": 1,
+      "explanation": "A wykonywał polecenie służbowe, więc zdarzenie spełnia definicję wypadku przy pracy także w delegacji. B uległ wypadkowi w innych okolicznościach podróży służbowej związanych z powierzonym zadaniem, dlatego jego wypadek jest traktowany na równi z wypadkiem przy pracy.",
+      "pages": [
+        36,
+        40
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/1644/text/T/D20251644L.pdf",
+        "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zglosic-wypadek"
+      ]
+    },
+    {
+      "id": "bq55",
+      "level": 3,
+      "module": "b4",
+      "question": "Zespół sporządził protokół 17 dni od zawiadomienia o wypadku z powodu uzasadnionego oczekiwania na niezbędną opinię specjalisty. Poszkodowany nie zgłasza zastrzeżeń. Jak należy zakończyć te czynności?",
+      "options": [
+        "Uzasadnić opóźnienie w protokole. Pracodawca zatwierdza go w ciągu 5 dni od sporządzenia",
+        "Uzasadnić opóźnienie w protokole. Inspektor pracy zatwierdza go w ciągu 5 dni od sporządzenia",
+        "Liczyć nowe 14 dni od otrzymania opinii. Pracodawca zatwierdza protokół bez uzasadnienia opóźnienia",
+        "Wyjaśnić opóźnienie w późniejszej notatce. Pracodawca zatwierdza protokół w ciągu 14 dni od sporządzenia"
+      ],
+      "answer": 0,
+      "explanation": "Uzasadnione przekroczenie 14 dni trzeba wyjaśnić w samym protokole. Nie zmienia to organu ani zasadniczego terminu zatwierdzenia: dokonuje go pracodawca w ciągu 5 dni od sporządzenia protokołu.",
+      "pages": [
+        57
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2009/870/text/O/D20090870.pdf"
+      ]
+    },
+    {
+      "id": "bq56",
+      "level": 3,
+      "module": "b4",
+      "question": "Po awarii maszyny poszkodowany jest uwięziony pod jej elementem. Bezpieczne uwolnienie wymaga przemieszczenia tego elementu, którego położenie pomaga ustalić przyczynę wypadku. Jak należy postąpić?",
+      "options": [
+        "Zabezpieczyć niezmienione miejsce i uzyskać zgodę pracodawcy, a potem przystąpić do uwalniania",
+        "Sporządzić pełną dokumentację oględzin, a potem przemieścić element i uwolnić poszkodowanego",
+        "Uwolnić poszkodowanego, a następnie uporządkować miejsce i przygotować maszynę do wznowienia pracy",
+        "Uwolnić poszkodowanego, zmieniając miejsce w niezbędnym zakresie, a następnie zabezpieczyć dowody"
+      ],
+      "answer": 3,
+      "explanation": "Ratowanie osób uzasadnia konieczne zmiany w miejscu wypadku bez oczekiwania na formalną zgodę. Po udzieleniu pomocy nadal trzeba zabezpieczyć miejsce i zachowane dowody. Akcja ratunkowa nie oznacza zgody na uporządkowanie miejsca ani wznowienie pracy.",
+      "pages": [
+        56,
+        57
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2009/870/text/O/D20090870.pdf",
+        "https://eli.gov.pl/api/acts/DU/2025/277/text/U/D20250277Lj.pdf"
+      ]
+    },
+    {
+      "id": "bq57",
+      "level": 3,
+      "module": "b4",
+      "question": "U pracownika podejrzewa się pylicę płuc. Obecnie pracuje bez zapylenia, ale wcześniej przez 12 lat obrabiał materiały zawierające krzemionkę. Który wniosek jest prawidłowy?",
+      "options": [
+        "Brak pyłu na obecnym stanowisku pozwala wykluczyć zawodowe pochodzenie choroby",
+        "Długi staż pracy z krzemionką wystarcza do stwierdzenia choroby bez diagnostyki",
+        "Należy ocenić chorobę oraz wcześniejsze narażenie w odniesieniu do kryteriów wykazu",
+        "O zawodowym pochodzeniu rozstrzyga zapylenie zmierzone w dniu pojawienia się objawów"
+      ],
+      "answer": 2,
+      "explanation": "Pylica jest objęta wykazem, ale trzeba także rozpoznać chorobę i ustalić związek z narażeniem. Ocena obejmuje przebieg zatrudnienia, w tym wcześniejszą pracę w zapyleniu. Brak pyłu na obecnym stanowisku nie wyklucza skutków poprzedniego narażenia.",
+      "pages": [
+        65,
+        66,
+        73,
+        74
+      ],
+      "sources": [
+        "https://eli.gov.pl/api/acts/DU/2025/277/text/U/D20250277Lj.pdf",
+        "https://eli.gov.pl/api/acts/DU/2026/1297/text/O/D20261297.pdf"
+      ]
+    },
+    {
+      "id": "bq58",
+      "level": 3,
+      "module": "b4",
+      "question": "Pracownik otrzymał decyzję inspektora sanitarnego I instancji o braku podstaw do stwierdzenia choroby zawodowej. Uważa, że pominięto część dowodów narażenia, i chce zakwestionować tę decyzję. Jaka jest właściwa droga?",
+      "options": [
+        "Wniosek o ponowne badanie do jednostki orzeczniczej II stopnia w ciągu 14 dni, przez jednostkę I stopnia",
+        "Odwołanie do inspektora sanitarnego II instancji w ciągu 14 dni od doręczenia, przez organ I instancji",
+        "Skarga do wojewódzkiego sądu administracyjnego w ciągu 30 dni od doręczenia, przez organ I instancji",
+        "Odwołanie do okręgowego inspektora pracy w ciągu 14 dni od doręczenia, przez organ I instancji"
+      ],
+      "answer": 1,
+      "explanation": "Kwestionowany jest akt administracyjny I instancji, więc właściwe jest odwołanie do inspektora sanitarnego II instancji przez organ, który wydał decyzję. Termin wynosi 14 dni od doręczenia. Ponowne badanie dotyczy orzeczenia lekarskiego, a skarga do WSA przysługuje na decyzję II instancji.",
+      "pages": [
+        73,
+        75
+      ],
+      "sources": [
+        "https://www.gov.pl/web/gis/wszczecie-postepowania-w-sprawie-choroby-zawodowej",
+        "https://eli.gov.pl/api/acts/DU/2026/1297/text/O/D20261297.pdf"
+      ]
+    },
+    {
+      "id": "bq59",
+      "level": 3,
+      "module": "b4",
+      "question": "W pierwszym roku firma poniosła 12 000 zł bezpośrednich i 6 000 zł pośrednich kosztów wypadków. W drugim było to odpowiednio 8 000 zł i 13 000 zł. Zwroty kosztów otrzymane od ubezpieczyciela były w obu latach jednakowe. Jak zmienił się łączny koszt obciążający firmę?",
+      "options": [
+        "Wzrósł o 3 000 zł",
+        "Spadł o 4 000 zł",
+        "Wzrósł o 7 000 zł",
+        "Spadł o 3 000 zł"
+      ],
+      "answer": 0,
+      "explanation": "Suma kosztów przed odliczeniem zwrotów wynosiła 12 000 + 6 000 = 18 000 zł, a następnie 8 000 + 13 000 = 21 000 zł. Jednakowe zwroty nie zmieniają różnicy: 21 000 − 18 000 = 3 000 zł wzrostu. Spadek kosztów bezpośrednich został przewyższony wzrostem pośrednich.",
+      "pages": [
+        61,
+        62,
+        63
+      ],
+      "sources": [
+        "https://m.ciop.pl/CIOPPortalWAR/appmanager/ciop/mobi?_nfpb=true&_pageLabel=P40200299501486654454849&html_klucz=300004907&html_tresc_id=300004906"
+      ]
+    },
+    {
+      "id": "bq60",
+      "level": 3,
+      "module": "b4",
+      "question": "Program zapobiegania wypadkom ma kosztować dodatkowo 9 000 zł rocznie. Przewiduje się, że obniży roczne koszty wypadków obciążające firmę z 28 000 zł do 12 000 zł. Inne koszty pozostaną bez zmian. Jaki jest przewidywany roczny bilans ekonomiczny programu?",
+      "options": [
+        "Oszczędność 16 000 zł",
+        "Wzrost kosztów o 9 000 zł",
+        "Oszczędność 25 000 zł",
+        "Oszczędność 7 000 zł"
+      ],
+      "answer": 3,
+      "explanation": "Uniknięte koszty wypadków wyniosą 28 000 − 12 000 = 16 000 zł rocznie. Po odjęciu dodatkowego kosztu prewencji: 16 000 − 9 000 = 7 000 zł przewidywanej oszczędności rocznie.",
+      "pages": [
+        61,
+        62,
+        63
+      ],
+      "sources": [
+        "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P37600182831475054616574"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PIP — wypadek przy pracy i postępowanie",
+      "url": "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zglosic-wypadek"
+    },
+    {
+      "title": "CIOP — poprawny wskaźnik ciężkości",
+      "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P67400232541716298245755&html_klucz=300015710&html_klucz_spis=&html_tresc_id=300015763&html_tresc_root_id=300015710"
+    },
+    {
+      "title": "GIS — postępowanie w sprawie choroby zawodowej",
+      "url": "https://www.gov.pl/web/gis/wszczecie-postepowania-w-sprawie-choroby-zawodowej"
+    },
+    {
+      "title": "PKN — dobrowolność Polskich Norm",
+      "url": "https://www.pkn.pl/na-skroty/faq/czy-stosowanie-norm-jest-obowiazkowe"
+    },
+    {
+      "title": "PIP — aktualne rodzaje umów o pracę",
+      "url": "https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zatrudnic-pracownika-w-ramach-umowy-o-prace"
+    },
+    {
+      "title": "GUS — częstość wypadków",
+      "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/4192,pojecie.html"
+    }
+  ],
+  "reviewNotes": [
+    "Slajd45: późne ujawnienie objawów nie oznacza automatycznie choroby zawodowej.",
+    "Slajd49: odwrócono wzór ciężkości; poprawnie dni absencji/poszkodowani bez ofiar śmiertelnych. Wskaźnik częstości GUS liczy poszkodowanych, nie zdarzenia.",
+    "Slajd39: stara klasyfikacja umów o pracę — obecnie próbny/określony/nieokreślony.",
+    "Slajd57: stary podział składu zespołu według ciężkości wypadku pominięto, podano aktualną zasadę.",
+    "Slajd13: kategoryczne wyjątki od dobrowolności PN uproszczono do zasady PKN.",
+    "Wykresy opisane wyłącznie jako historyczne, nie aktualna statystyka."
+  ]
+}
