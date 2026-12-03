@@ -1,6 +1,7 @@
 blok: A
 karty:
 
+# ---------- działania ----------
 - id: A.dzialanie.def
   typ: definicja
   pytanie: |
@@ -13,6 +14,73 @@ karty:
     Wykład 2, slajd 2
   kotwica: A-dzialanie
   tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.przemiennosc-lacznosc.def
+  typ: definicja
+  tekst: |
+    Działanie \(\ast\) w \(A\) jest **przemienne**, gdy {{c1::\(a\ast b=b\ast a\)}}, a **łączne**, gdy {{c2::\((a\ast b)\ast c=a\ast(b\ast c)\)}} (dla wszystkich elementów \(A\)).
+  zrodlo: |
+    Wykład 2, slajd 2
+  kotwica: A-wlasnosci
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.neutralny.def
+  typ: definicja
+  pytanie: |
+    Kiedy \(e\in A\) jest **elementem neutralnym** działania \(\ast\)?
+  odpowiedz: |
+    Gdy \(a\ast e=e\ast a=a\) dla każdego \(a\in A\).
+  dodatkowo: |
+    Dla \(+\) to \(0\), dla \(\cdot\) to \(1\), dla składania funkcji to \(\mathrm{id}\).
+  zrodlo: |
+    Wykład 2, slajd 3
+  kotwica: A-neutralny
+  tagi: [wyklad::02, kol::1]
+
+- id: A.odwrotny.def
+  typ: definicja
+  pytanie: |
+    Kiedy \(a'\) jest **elementem odwrotnym** do \(a\) (względem \(\ast\) z elementem neutralnym \(e\))?
+  odpowiedz: |
+    Gdy \(a\ast a'=a'\ast a=e\). Oznaczenie: \(a^{-1}\).
+  zrodlo: |
+    Wykład 2, slajd 3
+  kotwica: A-neutralny
+  tagi: [wyklad::02, kol::1]
+
+- id: A.odejmowanie-n.pulapka
+  typ: pulapka
+  pytanie: |
+    Czy \((\mathbb{N},-)\) jest grupoidem?
+  odpowiedz: |
+    **Nie**, bo odejmowanie nie jest działaniem w \(\mathbb{N}\): \(1-2=-1\notin\mathbb{N}\).
+  dodatkowo: |
+    \((\mathbb{Z},-)\), \((\mathbb{Q},-)\) i \((\mathbb{R},-)\) są grupoidami.
+  zrodlo: |
+    Wykład 2, Przykład 1
+  kotwica: A-p0
+  tagi: [wyklad::02, kol::1]
+
+- id: A.odejmowanie-neutralny.pulapka
+  typ: pulapka
+  pytanie: |
+    Czy \(0\) jest elementem neutralnym odejmowania w \(\mathbb{Z}\)?
+  odpowiedz: |
+    **Nie.** \(a-0=a\), ale \(0-a\neq a\) dla \(a\neq0\). Neutralny musi działać z **obu** stron.
+  zrodlo: |
+    Lekcja A, uwaga
+  kotwica: A-neutralny
+  tagi: [zrodlo::uzupelnienie, kol::1]
+
+# ---------- grupy ----------
+- id: A.grupoid-polgrupa.def
+  typ: definicja
+  tekst: |
+    **Grupoid** to para \((A,\ast)\), gdzie {{c1::\(A\neq\emptyset\) i \(\ast\) jest działaniem w \(A\)}}. **Półgrupa** to grupoid, w którym działanie jest {{c2::łączne}}.
+  zrodlo: |
+    Wykład 2, slajd 4
+  kotwica: A-grupa
+  tagi: [wyklad::02, kol::1]
 
 - id: A.grupa.def
   typ: definicja
@@ -30,12 +98,60 @@ karty:
   kotwica: A-grupa
   tagi: [wyklad::02, lista::01, kol::1]
 
+- id: A.abelowa.def
+  typ: definicja
+  pytanie: |
+    Co to jest **grupa abelowa**?
+  odpowiedz: |
+    Grupa, w której działanie jest przemienne.
+  dodatkowo: |
+    Nazwa od N. H. Abela. Przykłady: \((\mathbb{Z},+)\), \((\mathbb{R}\setminus\{0\},\cdot)\).
+  zrodlo: |
+    Wykład 2, slajd 4
+  kotwica: A-grupa
+  tagi: [wyklad::02, kol::1]
+
+- id: A.n-dodawanie.pulapka
+  typ: pulapka
+  pytanie: |
+    Czy \((\mathbb{N},+)\) jest grupą?
+  odpowiedz: |
+    **Nie**, to tylko półgrupa: \(0\notin\mathbb{N}\) (brak elementu neutralnego), więc nie ma też odwrotnych.
+  zrodlo: |
+    Wykład 2, Przykład 1
+  kotwica: A-p0
+  tagi: [wyklad::02, kol::1]
+
+- id: A.z-mnozenie.pulapka
+  typ: pulapka
+  pytanie: |
+    Dlaczego \((\mathbb{Z},\cdot)\) i \((\mathbb{R},\cdot)\) **nie są** grupami?
+  odpowiedz: |
+    \((\mathbb{Z},\cdot)\): np. \(2\) nie ma odwrotności (\(\tfrac12\notin\mathbb{Z}\)).
+    \((\mathbb{R},\cdot)\): \(0\) nie ma odwrotności. Grupą jest dopiero \((\mathbb{R}\setminus\{0\},\cdot)\).
+  zrodlo: |
+    Wykład 2, Przykład 1
+  kotwica: A-p0
+  tagi: [wyklad::02, kol::1]
+
+- id: A.xx-skladanie.twierdzenie
+  typ: twierdzenie
+  tekst: |
+    Dla \(X\neq\emptyset\) para \((X^X,\circ)\) (funkcje \(X\to X\) ze składaniem) jest {{c1::półgrupą z elementem neutralnym}}; elementem neutralnym jest {{c2::\(\mathrm{id}_X\)}}.
+  zrodlo: |
+    Wykład 2, Przykład 1
+  kotwica: A-p0
+  tagi: [wyklad::02, kol::1]
+
 - id: A.jedynosc.tw
   typ: twierdzenie
   tekst: |
     W dowolnej grupie istnieje {{c1::dokładnie jeden}} element neutralny, a każdy element ma {{c2::dokładnie jeden}} element odwrotny.
+  dodatkowo: |
+    W dowolnym grupoidzie: **co najwyżej jeden** element neutralny (Uwaga 1).
   zrodlo: |
     Wykład 2, Stwierdzenie 1
+  kotwica: A-jedynosc
   tagi: [wyklad::02, kol::1]
 
 - id: A.metoda-grupa.metoda
@@ -54,18 +170,6 @@ karty:
   kotwica: A-metoda-grupa
   tagi: [lista::01, kol::1]
 
-- id: A.odejmowanie-n.pulapka
-  typ: pulapka
-  pytanie: |
-    Czy \((\mathbb{N},-)\) jest grupoidem?
-  odpowiedz: |
-    **Nie**, bo odejmowanie nie jest działaniem w \(\mathbb{N}\): \(1-2=-1\notin\mathbb{N}\).
-  dodatkowo: |
-    \((\mathbb{Z},-)\), \((\mathbb{Q},-)\) i \((\mathbb{R},-)\) są grupoidami.
-  zrodlo: |
-    Wykład 2, Przykład 1
-  tagi: [wyklad::02, kol::1]
-
 - id: A.q-przesuniete.rachunek
   typ: rachunek
   pytanie: |
@@ -81,3 +185,444 @@ karty:
     op = lambda u, v: u + v - 3
     assert solve(Eq(op(a, x), a), x) == [3]
     assert solve(Eq(op(a, x), 3), x) == [6 - a]
+
+- id: A.mnozenie-2ab.rachunek
+  typ: rachunek
+  pytanie: |
+    W grupie \((\mathbb{R}\setminus\{0\},\ast)\), \(a\ast b=2ab\): element neutralny i odwrotny do \(a\)?
+  odpowiedz: |
+    \(e=\tfrac12\) (bo \(2a\cdot\tfrac12=a\)), \(a^{-1}=\tfrac{1}{4a}\) (bo \(2a\cdot\tfrac1{4a}=\tfrac12\)).
+  zrodlo: |
+    Lekcja A, zadanie 3
+  kotwica: A-z3
+  tagi: [lista::01, kol::1]
+  weryfikacja: |
+    a, x = symbols('a x', nonzero=True)
+    assert solve(Eq(2 * a * x, a), x) == [Rational(1, 2)]
+    assert solve(Eq(2 * a * x, Rational(1, 2)), x) == [1 / (4 * a)]
+
+# ---------- Z_n ----------
+- id: A.zn.def
+  typ: definicja
+  pytanie: |
+    Jak określone są \(\mathbb{Z}_n\), \(+_n\) i \(\cdot_n\)?
+  odpowiedz: |
+    \(\mathbb{Z}_n=\{0,1,\dots,n-1\}\); \(a+_n b\) i \(a\cdot_n b\) to **reszty z dzielenia** przez \(n\) liczb \(a+b\) i \(a\cdot b\).
+  zrodlo: |
+    Wykład 2, Przykład 2
+  kotwica: A-zn
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.zn-struktury.tw
+  typ: twierdzenie
+  tekst: |
+    \((\mathbb{Z}_n,+_n)\) jest {{c1::grupą abelową}}, a \((\mathbb{Z}_n,\cdot_n)\) jest {{c2::półgrupą z elementem neutralnym}}.
+  zrodlo: |
+    Wykład 2, Przykład 2
+  kotwica: A-zn
+  tagi: [wyklad::02, kol::1]
+
+- id: A.zn-rachunki.rachunek
+  typ: rachunek
+  pytanie: |
+    Oblicz w \(\mathbb{Z}_4\): \(3+_4 2\), \(3\cdot_4 2\) oraz element przeciwny do \(3\) w \((\mathbb{Z}_4,+_4)\).
+  odpowiedz: |
+    \(3+_4 2=1\), \(3\cdot_4 2=2\), przeciwny do \(3\) to \(1\) (bo \(3+_4 1=0\)).
+  zrodlo: |
+    Lista 1, zad. 1 (wariant)
+  kotwica: A-zn
+  tagi: [lista::01, kol::1]
+  weryfikacja: |
+    assert (3 + 2) % 4 == 1 and (3 * 2) % 4 == 2 and (3 + 1) % 4 == 0
+
+- id: A.tabelka.metoda
+  typ: metoda
+  pytanie: |
+    Jak z tabelki działania odczytać element neutralny i element odwrotny do \(a\)?
+  odpowiedz: |
+    - Neutralny: element, którego wiersz (i kolumna) **powtarza nagłówek**.
+    - Odwrotny do \(a\): w wierszu \(a\) znajdź element neutralny; nagłówek jego kolumny to \(a^{-1}\).
+  zrodlo: |
+    Wykład 2, Przykład 3
+  kotwica: A-p2
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.odwrotne-z5.rachunek
+  typ: rachunek
+  pytanie: |
+    Odwrotność \(2\) i \(4\) w \((\mathbb{Z}_5\setminus\{0\},\cdot_5)\)?
+  odpowiedz: |
+    \(2^{-1}=3\) (bo \(2\cdot3=6\equiv1\)), \(4^{-1}=4\) (bo \(16\equiv1\)).
+  zrodlo: |
+    Lekcja A, zadanie 4
+  kotwica: A-z4
+  tagi: [lista::01, kol::1]
+  weryfikacja: |
+    assert (2 * 3) % 5 == 1 and (4 * 4) % 5 == 1
+
+# ---------- permutacje ----------
+- id: A.grupa-symetryczna.def
+  typ: definicja
+  pytanie: |
+    Co to jest **grupa symetryczna** \(S(X)\) i czym jest \(S_n\)?
+  odpowiedz: |
+    \(S(X)\): zbiór **bijekcji** \(X\to X\) ze składaniem \(\circ\).
+    \(S_n=S(\{1,\dots,n\})\): grupa **permutacji** \(n\)-elementowych.
+  zrodlo: |
+    Wykład 2, slajdy 9–10
+  kotwica: A-permutacje
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.skladanie-kolejnosc.pulapka
+  typ: pulapka
+  pytanie: |
+    W iloczynie permutacji \(\tau\sigma\): która działa pierwsza?
+  odpowiedz: |
+    **Najpierw \(\sigma\), potem \(\tau\)**: \((\tau\sigma)(i)=\tau(\sigma(i))\), czytamy od prawej.
+  dodatkowo: |
+    Dla \(n\ge3\) zwykle \(\tau\sigma\neq\sigma\tau\), więc \(S_n\) nie jest abelowa.
+  zrodlo: |
+    Wykład 2, slajd 9
+  kotwica: A-permutacje
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.odwrotna-permutacja.metoda
+  typ: metoda
+  pytanie: |
+    Jak wyznaczyć permutację odwrotną \(\sigma^{-1}\) z zapisu dwuwierszowego?
+  odpowiedz: |
+    Zamień wiersze miejscami i posortuj kolumny według (nowego) górnego wiersza.
+  zrodlo: |
+    Lekcja A, metoda
+  kotwica: A-metoda-permutacje
+  tagi: [lista::01, kol::1]
+
+- id: A.zlozenie-s3.rachunek
+  typ: rachunek
+  pytanie: |
+    \(\sigma=\begin{pmatrix}1&2&3\\2&3&1\end{pmatrix}\), \(\tau=\begin{pmatrix}1&2&3\\2&1&3\end{pmatrix}\). Oblicz \(\sigma\tau\).
+  odpowiedz: |
+    \(\sigma\tau=\begin{pmatrix}1&2&3\\3&2&1\end{pmatrix}\) (np. \(1\xrightarrow{\tau}2\xrightarrow{\sigma}3\)).
+  dodatkowo: |
+    \(\tau\sigma=\begin{pmatrix}1&2&3\\1&3&2\end{pmatrix}\neq\sigma\tau\).
+  zrodlo: |
+    Lekcja A, przykład
+  kotwica: A-p3
+  tagi: [lista::01, kol::1]
+  weryfikacja: |
+    s, t = [2, 3, 1], [2, 1, 3]
+    assert [s[t[i] - 1] for i in range(3)] == [3, 2, 1]
+    assert [t[s[i] - 1] for i in range(3)] == [1, 3, 2]
+
+- id: A.inwersja.def
+  typ: definicja
+  pytanie: |
+    Kiedy para \((\sigma(i),\sigma(j))\) tworzy **inwersję** permutacji \(\sigma\)?
+  odpowiedz: |
+    Gdy \(i<j\) oraz \(\sigma(i)>\sigma(j)\) (w dolnym wierszu większa liczba stoi przed mniejszą).
+  zrodlo: |
+    Wykład 2, slajd 9
+  kotwica: A-sgn
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.sgn.def
+  typ: definicja
+  tekst: |
+    Permutacja jest **parzysta**, gdy {{c1::liczba jej inwersji jest parzysta}}. \(\operatorname{sgn}\sigma=\) {{c2::\(1\) dla parzystej, \(-1\) dla nieparzystej}}.
+  zrodlo: |
+    Wykład 2, slajdy 10–11
+  kotwica: A-sgn
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.inwersje.metoda
+  typ: metoda
+  pytanie: |
+    Jak szybko policzyć inwersje permutacji?
+  odpowiedz: |
+    Idź po dolnym wierszu od lewej; dla każdej liczby policz, ile **mniejszych** stoi **na prawo**; zsumuj.
+  zrodlo: |
+    Lekcja A, metoda
+  kotwica: A-metoda-sgn
+  tagi: [lista::01, kol::1]
+
+- id: A.sgn-4312.rachunek
+  typ: rachunek
+  pytanie: |
+    Oblicz \(\operatorname{sgn}\begin{pmatrix}1&2&3&4\\4&3&1&2\end{pmatrix}\).
+  odpowiedz: |
+    \(-1\): inwersji jest \(3+2+0=5\) (nieparzyście).
+  zrodlo: |
+    Wykład 2, Przykład 6
+  kotwica: A-p4
+  tagi: [wyklad::02, lista::01, kol::1]
+  weryfikacja: |
+    from sympy.combinatorics import Permutation
+    assert Permutation([3, 2, 0, 1]).signature() == -1
+
+- id: A.sgn-25413.rachunek
+  typ: rachunek
+  pytanie: |
+    Oblicz \(\operatorname{sgn}\begin{pmatrix}1&2&3&4&5\\2&5&4&1&3\end{pmatrix}\).
+  odpowiedz: |
+    \(1\): inwersji jest \(1+3+2+0=6\) (parzyście).
+  zrodlo: |
+    Lekcja A, zadanie 5
+  kotwica: A-z5
+  tagi: [lista::01, kol::1]
+  weryfikacja: |
+    from sympy.combinatorics import Permutation
+    assert Permutation([1, 4, 3, 0, 2]).signature() == 1
+
+- id: A.sgn-iloczynu.tw
+  typ: twierdzenie
+  tekst: |
+    \(\operatorname{sgn}(\tau\sigma)=\) {{c1::\(\operatorname{sgn}\tau\cdot\operatorname{sgn}\sigma\)}}, a \(\operatorname{sgn}\sigma^{-1}=\) {{c2::\(\operatorname{sgn}\sigma\)}}.
+  dodatkowo: |
+    Nie było na slajdach. Przydaje się do sprawdzania rachunków.
+  zrodlo: |
+    Uzupełnienie
+  kotwica: A-sgn-iloczynu
+  tagi: [zrodlo::uzupelnienie, lista::01, kol::1]
+
+# ---------- homomorfizmy ----------
+- id: A.homomorfizm.def
+  typ: definicja
+  pytanie: |
+    Kiedy \(f\colon X\to Y\) jest **homomorfizmem** grupoidów \((X,\ast)\) i \((Y,\circ)\)?
+  odpowiedz: |
+    Gdy \(f(x\ast y)=f(x)\circ f(y)\) dla wszystkich \(x,y\in X\).
+  zrodlo: |
+    Wykład 2, slajd 13
+  kotwica: A-homomorfizm
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.mono-epi-izo.def
+  typ: definicja
+  tekst: |
+    Homomorfizm, który jest injekcją, to {{c1::monomorfizm}}; surjekcją — {{c2::epimorfizm}}; bijekcją — {{c3::izomorfizm}}.
+  zrodlo: |
+    Wykład 2, slajd 14
+  kotwica: A-rodzaje
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.endo-auto.def
+  typ: definicja
+  pytanie: |
+    Co to jest **endomorfizm**, a co **automorfizm**?
+  odpowiedz: |
+    Endomorfizm: homomorfizm struktury w **tę samą** strukturę.
+    Automorfizm: endomorfizm, który jest **bijekcją**.
+  zrodlo: |
+    Wykład 2, slajd 14
+  kotwica: A-rodzaje
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.homomorfizm.metoda
+  typ: metoda
+  pytanie: |
+    Jak zbadać, czy \(f\) jest homomorfizmem i czy jest mono/epi?
+  odpowiedz: |
+    1. Porównaj \(f(x\ast y)\) z \(f(x)\circ f(y)\).
+    2. Mono: dwa różne \(x\) z tą samą wartością = kontrprzykład.
+    3. Epi: wartość, której nikt nie trafia = kontrprzykład.
+  dodatkowo: |
+    Szybki test: homomorfizm grup musi spełniać \(f(e_X)=e_Y\).
+  zrodlo: |
+    Lekcja A, metoda
+  kotwica: A-metoda-homomorfizm
+  tagi: [lista::01, kol::1]
+
+- id: A.homomorfizm-neutralny.tw
+  typ: twierdzenie
+  tekst: |
+    Homomorfizm grup \(f\colon(X,\ast)\to(Y,\circ)\) przenosi element neutralny na element neutralny: {{c1::\(f(e_X)=e_Y\)}}.
+  dodatkowo: |
+    Dlatego \(f(x)=x+1\) **nie jest** endomorfizmem \((\mathbb{Z},+)\): \(f(0)=1\neq0\).
+  zrodlo: |
+    Uzupełnienie (wynika z definicji)
+  kotwica: A-metoda-homomorfizm
+  tagi: [zrodlo::uzupelnienie, lista::01, kol::1]
+
+- id: A.2x-1.pulapka
+  typ: pulapka
+  pytanie: |
+    Czy \(f(x)=2x-1\) jest endomorfizmem grupy \((\mathbb{Z},+)\)?
+  odpowiedz: |
+    **Nie**: \(f(0)=-1\neq0\). Wprost: \(f(0+0)=-1\neq-2=f(0)+f(0)\).
+  zrodlo: |
+    Lista 1, zad. 5a
+  kotwica: A-metoda-homomorfizm
+  tagi: [lista::01, kol::1]
+  weryfikacja: |
+    f = lambda t: 2 * t - 1
+    assert f(0) == -1 and f(0 + 0) != f(0) + f(0)
+
+- id: A.3x.rachunek
+  typ: rachunek
+  pytanie: |
+    \(f(x)=3x\) na \((\mathbb{Z},+)\): endomorfizm? mono? epi?
+  odpowiedz: |
+    Endomorfizm i monomorfizm, **nie** epimorfizm (np. \(1\neq3x\) dla \(x\in\mathbb{Z}\)), więc nie automorfizm.
+  zrodlo: |
+    Lekcja A, zadanie 6
+  kotwica: A-z6
+  tagi: [lista::01, kol::1]
+  weryfikacja: |
+    x, y = symbols('x y')
+    assert expand(3 * (x + y) - 3 * x - 3 * y) == 0
+    assert not any(3 * k == 1 for k in range(-100, 100))
+
+- id: A.2dox.rachunek
+  typ: rachunek
+  pytanie: |
+    Jakim homomorfizmem jest \(f(x)=2^x\) z \((\mathbb{R},+)\) do \((\mathbb{R}\setminus\{0\},\cdot)\)?
+  odpowiedz: |
+    **Monomorfizmem** (\(2^{x+y}=2^x2^y\), injekcja), ale **nie epimorfizmem**: \(2^x>0\), np. \(-1\) nie jest wartością.
+  zrodlo: |
+    Wykład 2, Przykład 7
+  kotwica: A-p5
+  tagi: [wyklad::02, kol::1]
+  weryfikacja: |
+    x, y = symbols('x y', real=True)
+    assert simplify(2 ** (x + y) - 2 ** x * 2 ** y) == 0
+
+- id: A.epi-przenosi.tw
+  typ: twierdzenie
+  tekst: |
+    Jeśli \(f\colon(X,\ast)\to(Y,\circ)\) jest {{c1::epimorfizmem}} i \(X\) jest grupą (abelową, półgrupą), to {{c2::\(Y\) też jest grupą (abelową, półgrupą)}}.
+  zrodlo: |
+    Wykład 2, Stwierdzenie 2
+  kotwica: A-epi-przenosi
+  tagi: [wyklad::02, kol::1]
+
+# ---------- pierścienie i ciała ----------
+- id: A.rozdzielnosc.def
+  typ: definicja
+  pytanie: |
+    Kiedy działanie \(\cdot\) jest **rozdzielne** względem \(+\)?
+  odpowiedz: |
+    Gdy \(a(b+c)=ab+ac\) oraz \((b+c)a=ba+ca\) dla wszystkich \(a,b,c\).
+  zrodlo: |
+    Wykład 2, slajd 15
+  kotwica: A-pierscien
+  tagi: [wyklad::02, lista::02, kol::1]
+
+- id: A.pierscien.def
+  typ: definicja
+  pytanie: |
+    Kiedy \((P,+,\cdot)\) jest **pierścieniem**?
+  odpowiedz: |
+    - \((P,+)\) jest grupą abelową,
+    - \((P,\cdot)\) jest półgrupą,
+    - \(\cdot\) jest rozdzielne względem \(+\).
+  dodatkowo: |
+    **Przemienny**: \(\cdot\) przemienne. **Z jedynką**: \(\cdot\) ma element neutralny \(1\).
+  zrodlo: |
+    Wykład 2, slajdy 15–16
+  kotwica: A-pierscien
+  tagi: [wyklad::02, lista::02, kol::1]
+
+- id: A.cialo.def
+  typ: definicja
+  pytanie: |
+    Kiedy \((K,+,\cdot)\) jest **ciałem**?
+  odpowiedz: |
+    - jest pierścieniem przemiennym z jedynką,
+    - \(K\) ma co najmniej dwa elementy,
+    - każdy element \(K\setminus\{0\}\) ma odwrotny względem \(\cdot\).
+  zrodlo: |
+    Wykład 2, slajd 16
+  kotwica: A-cialo
+  tagi: [wyklad::02, lista::02, kol::1]
+
+- id: A.z-nie-cialo.pulapka
+  typ: pulapka
+  pytanie: |
+    Czym jest \((\mathbb{Z},+,\cdot)\) — pierścieniem czy ciałem?
+  odpowiedz: |
+    Pierścieniem przemiennym z jedynką, ale **nie ciałem**: \(2\) nie ma odwrotności w \(\mathbb{Z}\).
+  dodatkowo: |
+    \((\mathbb{N},+,\cdot)\) nie jest nawet pierścieniem; \(\mathbb{Q}\) i \(\mathbb{R}\) są ciałami.
+  zrodlo: |
+    Wykład 2, Przykład 8
+  kotwica: A-p6
+  tagi: [wyklad::02, lista::02, kol::1]
+
+- id: A.zn-cialo.tw
+  typ: twierdzenie
+  tekst: |
+    Dla \(n\ge2\): \((\mathbb{Z}_n,+_n,\cdot_n)\) jest zawsze {{c1::pierścieniem przemiennym z jedynką}}, a ciałem jest {{c2::wtedy i tylko wtedy, gdy \(n\) jest liczbą pierwszą}}.
+  zrodlo: |
+    Wykład 2, Stwierdzenie 3
+  kotwica: A-zn-cialo
+  tagi: [wyklad::02, kol::1]
+
+- id: A.z4.pulapka
+  typ: pulapka
+  pytanie: |
+    Wskaż powód, dla którego \(\mathbb{Z}_4\) (albo \(\mathbb{Z}_6\)) nie jest ciałem.
+  odpowiedz: |
+    Dzielniki zera: \(2\cdot_4 2=0\) (w \(\mathbb{Z}_6\): \(2\cdot_6 3=0\)), a w ciele z \(ab=0\) wynika \(a=0\) lub \(b=0\).
+  zrodlo: |
+    Lekcja A, przykład i zadanie 10
+  kotwica: A-p7
+  tagi: [wyklad::02, kol::1]
+  weryfikacja: |
+    assert (2 * 2) % 4 == 0 and (2 * 3) % 6 == 0
+
+- id: A.cialo-wlasnosci.tw
+  typ: twierdzenie
+  tekst: |
+    W ciele: \(a\cdot0=\) {{c1::\(0\)}}; z \(a\cdot b=0\) wynika {{c2::\(a=0\) lub \(b=0\)}}; \((ab)^{-1}=\) {{c3::\(b^{-1}a^{-1}\)}}.
+  dodatkowo: |
+    Ponadto \(1\neq0\), a \((K\setminus\{0\},\cdot)\) jest grupą abelową (Stw. 5).
+  zrodlo: |
+    Wykład 2, Stwierdzenie 4
+  kotwica: A-cialo-wlasnosci
+  tagi: [wyklad::02, kol::1]
+
+- id: A.cialo-mult-grupa.tw
+  typ: twierdzenie
+  tekst: |
+    Jeśli \((K,+,\cdot)\) jest ciałem, to {{c1::\((K\setminus\{0\},\cdot)\)}} jest grupą abelową.
+  zrodlo: |
+    Wykład 2, Stwierdzenie 5
+  kotwica: A-cialo-wlasnosci
+  tagi: [wyklad::02, kol::1]
+
+- id: A.homomorfizm-struktur.def
+  typ: definicja
+  pytanie: |
+    Kiedy \(f\colon X\to Y\) jest homomorfizmem struktur \((X,+,\cdot)\) i \((Y,\ast,\circ)\)?
+  odpowiedz: |
+    Gdy zachowuje **oba** działania: \(f(x+y)=f(x)\ast f(y)\) i \(f(x\cdot y)=f(x)\circ f(y)\).
+  zrodlo: |
+    Wykład 2, slajd 20
+  kotwica: A-homomorfizm-struktur
+  tagi: [wyklad::02, lista::02, kol::1]
+
+- id: A.cialo.metoda
+  typ: metoda
+  pytanie: |
+    Jak sprawdzić, czy podzbiór \(\mathbb{R}\) z \(+,\cdot\) jest ciałem (np. \(\{a+b\sqrt2\}\))?
+  odpowiedz: |
+    1. Suma i iloczyn zostają w zbiorze (łączność, rozdzielność dziedziczysz z \(\mathbb{R}\)).
+    2. \(0\), \(1\) i liczba przeciwna należą do zbioru.
+    3. Odwrotność każdego \(a\neq0\) **należy do zbioru**.
+  dodatkowo: |
+    Dla \(a+b\sqrt2\): \(\frac{1}{a+b\sqrt2}=\frac{a-b\sqrt2}{a^2-2b^2}\).
+  zrodlo: |
+    Lekcja A, metoda i zadanie 9
+  kotwica: A-metoda-cialo
+  tagi: [lista::02, kol::1]
+
+- id: A.sqrt2-z.pulapka
+  typ: pulapka
+  pytanie: |
+    Czy \(\{a+b\sqrt2: a,b\in\mathbb{Z}\}\) z \(+,\cdot\) jest ciałem?
+  odpowiedz: |
+    **Nie**, tylko pierścieniem: odwrotność \(2\) to \(\tfrac12\), a to nie jest \(a+b\sqrt2\) z \(a,b\in\mathbb{Z}\). (Dla \(a,b\in\mathbb{Q}\) — ciało.)
+  zrodlo: |
+    Lekcja A, zadanie 9
+  kotwica: A-z9
+  tagi: [lista::02, kol::1]

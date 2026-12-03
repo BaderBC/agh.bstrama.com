@@ -42,3 +42,4 @@ mjx-container[display="true"] { margin: .5em 0 !important; padding: 2px 0; }
 .nightMode .cloze, .night_mode .cloze { color: #93c5fd; }
 .src a { color: inherit; }
 .nw { white-space: nowrap; }
+.src .p { display: inline; }
