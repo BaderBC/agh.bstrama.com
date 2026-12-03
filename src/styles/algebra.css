@@ -1,0 +1,109 @@
+/* Algebra: lekcje, bloki teorii, zadania, fiszki. Bazuje na zmiennych z global.css. */
+.alg { --def: #2457c5; --tw: #6d3fc0; --intu: #0f766e; --uwaga: #6b6b6b; --pul: #b42318; --met: #15803d; --prz: #a15c07; --zad: #242424; }
+.alg .header nav a[href="/algebra"] { color: var(--ink); }
+.alg a { text-underline-offset: 3px; }
+
+/* strona główna algebry */
+.alg-lead { margin-top: 12px; color: var(--muted); font-size: 15px; }
+.alg-steps { margin: 26px 0 0; padding-left: 22px; font-size: 15px; }
+.alg-steps li { margin: 6px 0; }
+.alg-h2 { margin: 44px 0 14px; font-size: 17px; }
+.alg-row { align-items: center; }
+.alg-row-title { flex: 1; }
+.alg-row-meta { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.alg-soon { color: var(--muted); }
+.alg-soon:hover { background: none; }
+.alg-done { visibility: hidden; min-width: 12px; }
+.is-done .alg-done { visibility: visible; }
+.alg-draft { font-size: 11px; font-weight: 600; color: var(--prz); text-transform: uppercase; letter-spacing: .05em; vertical-align: middle; }
+.alg-deck { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.alg-notes { margin: 16px 0 0; padding-left: 20px; font-size: 14px; color: #444; }
+.alg-notes li { margin: 6px 0; }
+
+/* lekcja */
+.alg-lesson h1 { font-size: 26px; margin: 6px 0 22px; }
+.alg-lesson .meta a { color: inherit; }
+.alg-tldr { border: 1px solid var(--line); border-radius: 6px; padding: 14px 18px; font-size: 15px; }
+.alg-tldr h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 6px; }
+.alg-tldr ul { margin: 0; padding-left: 20px; }
+.alg-tldr li { margin: 5px 0; }
+.alg-toc { margin: 18px 0 0; font-size: 14px; }
+.alg-toc summary { cursor: pointer; color: var(--muted); }
+.alg-toc ol { margin: 8px 0 0; padding-left: 22px; }
+.alg-toc li { margin: 4px 0; }
+
+.alg-body { font-size: 16px; line-height: 1.75; overflow-wrap: break-word; }
+.alg-body h2 { font-size: 21px; margin: 46px 0 14px; padding-top: 6px; }
+.alg-body h3 { font-size: 17px; margin: 30px 0 10px; font-weight: 600; }
+.alg-body p { margin: 0 0 14px; }
+.alg-body ul, .alg-body ol { margin: 8px 0 14px; padding-left: 24px; }
+.alg-body li { margin: 5px 0; }
+.alg-body li > p { margin: 0; }
+.alg-body strong { font-weight: 600; }
+.alg-body table { border-collapse: collapse; display: block; overflow-x: auto; margin: 16px 0; font-size: 14px; }
+.alg-body th, .alg-body td { border: 1px solid var(--line); padding: 7px 10px; text-align: left; }
+.alg-body th { background: #fafafa; font-weight: 600; }
+.alg-body hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+
+/* wzory */
+.alg .katex { font-size: 1.07em; }
+.alg .katex-display { overflow-x: auto; overflow-y: hidden; margin: .7em 0; padding: 3px 0; }
+
+/* bloki teorii */
+.blk { --c: var(--uwaga); margin: 22px 0; padding: 13px 16px 2px; border-left: 3px solid var(--c); background: color-mix(in srgb, var(--c) 5%, #fff); border-radius: 0 6px 6px 0; }
+.blk-def { --c: var(--def); }
+.blk-tw { --c: var(--tw); }
+.blk-intuicja { --c: var(--intu); }
+.blk-pulapka { --c: var(--pul); }
+.blk-metoda { --c: var(--met); }
+.blk-przyklad { --c: var(--prz); }
+.blk-zadanie { --c: var(--zad); background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--c); }
+.blk-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 0 0 8px; line-height: 1.5; }
+.blk-tag { color: var(--c); font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+.blk-title { font-weight: 600; font-size: 15.5px; }
+.blk-src { margin-left: auto; color: var(--muted); font-size: 12px; }
+.blk > :last-child { margin-bottom: 12px; }
+.blk[id] { scroll-margin-top: 16px; }
+
+/* odsłanianie: wskazówka / wynik / rozwiązanie */
+.reveal { margin: 10px 0 12px; border-top: 1px dashed #d4d4d4; padding-top: 8px; }
+.reveal > summary { cursor: pointer; width: fit-content; font-size: 14px; font-weight: 600; color: var(--muted); list-style: none; }
+.reveal > summary::-webkit-details-marker { display: none; }
+.reveal > summary::before { content: '▸ '; }
+.reveal[open] > summary::before { content: '▾ '; }
+.reveal[open] > summary { margin-bottom: 8px; color: var(--ink); }
+.reveal-wynik[open] { background: #f6faf7; margin-left: -16px; margin-right: -16px; padding: 8px 16px 2px; }
+
+/* fiszki na stronie lekcji */
+.alg-cards { margin-top: 56px; padding-top: 26px; border-top: 1px solid var(--line); }
+.alg-cards-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 20px; }
+.alg-cards-h h2 { font-size: 19px; }
+.alg-cards > p { margin: 8px 0 16px; font-size: 13px; }
+.fc { border: 1px solid var(--line); border-radius: 6px; margin: 10px 0; font-size: 15px; }
+.fc > summary { cursor: pointer; list-style: none; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+.fc > summary::-webkit-details-marker { display: none; }
+.fc[open] > summary { border-bottom: 1px dashed var(--line); }
+.fc-back { padding: 12px 14px; }
+.fc .p + .p { margin-top: .5em; }
+.fc ul, .fc ol { margin: 4px 0; padding-left: 22px; }
+.fc-chip { align-self: flex-start; font-size: 10.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 1px 8px; border-radius: 999px; background: #eee; color: #555; }
+.fc-chip.definicja { background: #e0ecff; color: #1d4ed8; }
+.fc-chip.twierdzenie { background: #ede9fe; color: #6d28d9; }
+.fc-chip.metoda { background: #dcfce7; color: #15803d; }
+.fc-chip.rachunek { background: #fef3c7; color: #a16207; }
+.fc-chip.pulapka { background: #fee2e2; color: #b91c1c; }
+.fc .cloze { font-weight: 700; color: #1d4ed8; }
+.fc-extra { margin-top: 10px; padding: 8px 10px; background: #f5f5f5; border-radius: 6px; font-size: 14px; }
+.fc-src { margin-top: 8px; font-size: 12px; color: var(--muted); }
+
+.alg-footer { margin-top: 44px; display: flex; flex-direction: column; gap: 22px; }
+.alg-footer .button[aria-pressed="true"] { background: #fff; color: var(--good); border-color: #9cc3a8; }
+.alg-pn { display: flex; justify-content: space-between; gap: 16px; font-size: 14px; }
+
+@media (max-width: 600px) {
+  .alg-lesson h1 { font-size: 23px; }
+  .alg-body { font-size: 15.5px; }
+  .blk { padding: 12px 13px 2px; }
+  .blk-src { margin-left: 0; flex-basis: 100%; }
+  .reveal-wynik[open] { margin-left: -13px; margin-right: -13px; padding-left: 13px; padding-right: 13px; }
+}

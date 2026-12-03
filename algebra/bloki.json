@@ -1,0 +1,12 @@
+[
+  { "blok": "0", "slug": "0-przygotowanie", "tytul": "Przygotowanie: szkolne minimum", "kolokwium": [1, 2], "wyklady": [], "listy": [] },
+  { "blok": "A", "slug": "a-struktury-algebraiczne", "tytul": "Struktury algebraiczne", "kolokwium": [1], "wyklady": [2], "listy": [1, 2] },
+  { "blok": "B", "slug": "b-liczby-zespolone", "tytul": "Liczby zespolone", "kolokwium": [1], "wyklady": [3], "listy": [2, 3] },
+  { "blok": "C", "slug": "c-przestrzenie-liniowe", "tytul": "Przestrzenie liniowe, baza i wymiar", "kolokwium": [1], "wyklady": [4, 5], "listy": [4, 5] },
+  { "blok": "D", "slug": "d-macierze-i-wyznaczniki", "tytul": "Macierze, wyznaczniki, macierz odwrotna", "kolokwium": [1, 2], "wyklady": [6, 7], "listy": [5, 6] },
+  { "blok": "E", "slug": "e-uklady-rownan-i-rzad", "tytul": "Układy równań i rząd macierzy", "kolokwium": [2], "wyklady": [8, 9], "listy": [7] },
+  { "blok": "F", "slug": "f-przeksztalcenia-liniowe", "tytul": "Przekształcenia liniowe i macierz przejścia", "kolokwium": [2], "wyklady": [9, 10, 11], "listy": [8] },
+  { "blok": "G", "slug": "g-wartosci-wlasne", "tytul": "Wartości i wektory własne, diagonalizacja", "kolokwium": [2], "wyklady": [11], "listy": [9] },
+  { "blok": "H", "slug": "h-formy-i-iloczyn-skalarny", "tytul": "Formy, iloczyn skalarny, Gram-Schmidt", "kolokwium": [2], "wyklady": [], "listy": [9, 10] },
+  { "blok": "X", "slug": "x-powtorka", "tytul": "Powtórka przekrojowa", "kolokwium": [1, 2], "wyklady": [], "listy": [] }
+]

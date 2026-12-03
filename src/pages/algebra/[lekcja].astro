@@ -1,0 +1,81 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../layouts/AlgebraLayout.astro';
+import { blokInfo, cardsFor, deckInfo, kolLabel, lessons } from '../../lib/algebra/data.js';
+import { renderCard } from '../../lib/algebra/cards.js';
+import katex from 'katex';
+
+export async function getStaticPaths() {
+  const all = await lessons();
+  return all.map((l, i) => ({ params: { lekcja: l.id }, props: { l, prev: all[i - 1], next: all[i + 1] } }));
+}
+
+const { l, prev, next } = Astro.props;
+const info = blokInfo(l.data.blok);
+const { Content, headings } = await render(l);
+const cards = (await cardsFor(l.data.blok)).map(renderCard);
+const deck = deckInfo();
+// TL;DR w frontmatterze używa $…$ (jak lekcja) — renderujemy KaTeX-em
+const tldr = l.data.tldr.map((t) =>
+  t.replace(/\$([^$]+)\$/g, (_, tex) => katex.renderToString(tex, { throwOnError: false, strict: 'ignore' })),
+);
+const toc = headings.filter((h) => h.depth === 2);
+const src = [
+  info.wyklady.length ? `wykłady ${info.wyklady.join(', ')}` : null,
+  info.listy.length ? `listy ${info.listy.join(', ')}` : null,
+].filter(Boolean).join(' · ');
+const title = `${info.blok}. ${info.tytul}`;
+---
+
+<Layout title={`${title} – Algebra`} description={`Lekcja: ${info.tytul}. Teoria, przykłady, zadania z rozwiązaniami i fiszki.`}>
+  <article class="alg-lesson">
+    <p class="meta"><a href="/algebra">Algebra</a> · {kolLabel(info.kolokwium)} · {l.data.minuty} min{src && ` · ${src}`}</p>
+    <h1>{title}{l.data.szkic && <span class="alg-draft"> szkic</span>}</h1>
+
+    <section class="alg-tldr" aria-label="W skrócie">
+      <h2>W skrócie</h2>
+      <ul>{tldr.map((t) => <li set:html={t} />)}</ul>
+    </section>
+
+    {toc.length > 2 && (
+      <details class="alg-toc">
+        <summary>Spis treści</summary>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+      </details>
+    )}
+
+    <div class="alg-body">
+      <Content />
+    </div>
+
+    {cards.length > 0 && (
+      <section class="alg-cards" id="fiszki">
+        <div class="alg-cards-h">
+          <h2>Fiszki z tej lekcji ({cards.length})</h2>
+          <button class="text-button" type="button" data-toggle-cards>Pokaż wszystkie odpowiedzi</button>
+        </div>
+        <p class="muted">Kliknij kartę, żeby zobaczyć odpowiedź. {deck && <>Do codziennej powtórki: <a href="/algebra#fiszki">talia Anki</a>.</>}</p>
+        <div class="fc-list">
+          {cards.map((c) => (
+            <details class="fc" id={`k-${c.id}`}>
+              <summary><span class={`fc-chip ${c.typ}`}>{c.typLabel}</span><span class="fc-front" set:html={c.front} /></summary>
+              <div class="fc-back">
+                <div set:html={c.back} />
+                {c.extra && <div class="fc-extra" set:html={c.extra} />}
+                <div class="fc-src" set:html={c.src} />
+              </div>
+            </details>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <footer class="alg-footer">
+      <button class="button" type="button" data-done={l.id}>Oznacz jako przerobioną</button>
+      <nav class="alg-pn" aria-label="Kolejne lekcje">
+        {prev ? <a href={`/algebra/${prev.id}`}>← {blokInfo(prev.data.blok).blok}</a> : <span />}
+        {next && <a href={`/algebra/${next.id}`}>{blokInfo(next.data.blok).blok}. {blokInfo(next.data.blok).tytul} →</a>}
+      </nav>
+    </footer>
+  </article>
+</Layout>

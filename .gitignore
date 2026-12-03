@@ -9,3 +9,7 @@ dist/
 !.env.example
 .dev.vars
 .dev.vars.*
+
+# algebra: lokalne wyniki narzędzi
+algebra/out/
+__pycache__/

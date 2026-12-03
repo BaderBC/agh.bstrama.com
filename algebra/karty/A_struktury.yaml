@@ -1,0 +1,83 @@
+blok: A
+karty:
+
+- id: A.dzialanie.def
+  typ: definicja
+  pytanie: |
+    Co to jest **działanie wewnętrzne** w niepustym zbiorze \(A\)?
+  odpowiedz: |
+    Każda funkcja \(\ast\colon A\times A\to A\). Piszemy \(a\ast b\) zamiast \(\ast(a,b)\).
+  dodatkowo: |
+    Wynik musi należeć do \(A\): odejmowanie nie jest działaniem w \(\mathbb{N}\).
+  zrodlo: |
+    Wykład 2, slajd 2
+  kotwica: A-dzialanie
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.grupa.def
+  typ: definicja
+  pytanie: |
+    Kiedy grupoid \((G,\ast)\) jest **grupą**?
+  odpowiedz: |
+    Gdy:
+    - działanie \(\ast\) jest łączne,
+    - istnieje element neutralny,
+    - każdy element ma element odwrotny.
+  dodatkowo: |
+    **Grupa abelowa** = grupa z działaniem przemiennym.
+  zrodlo: |
+    Wykład 2, slajd 4
+  kotwica: A-grupa
+  tagi: [wyklad::02, lista::01, kol::1]
+
+- id: A.jedynosc.tw
+  typ: twierdzenie
+  tekst: |
+    W dowolnej grupie istnieje {{c1::dokładnie jeden}} element neutralny, a każdy element ma {{c2::dokładnie jeden}} element odwrotny.
+  zrodlo: |
+    Wykład 2, Stwierdzenie 1
+  tagi: [wyklad::02, kol::1]
+
+- id: A.metoda-grupa.metoda
+  typ: metoda
+  pytanie: |
+    Jak sprawdzić, czy \((G,\ast)\) jest grupą? (4 kroki)
+  odpowiedz: |
+    1. \(a\ast b\in G\) dla \(a,b\in G\) (czy to działanie),
+    2. łączność,
+    3. element neutralny \(e\in G\),
+    4. element odwrotny \(a'\in G\) dla każdego \(a\).
+  dodatkowo: |
+    Abelowa? Dodatkowo przemienność. Jeśli któryś krok zawodzi, wystarczy jeden konkretny kontrprzykład.
+  zrodlo: |
+    Lekcja A, metoda
+  kotwica: A-metoda-grupa
+  tagi: [lista::01, kol::1]
+
+- id: A.odejmowanie-n.pulapka
+  typ: pulapka
+  pytanie: |
+    Czy \((\mathbb{N},-)\) jest grupoidem?
+  odpowiedz: |
+    **Nie**, bo odejmowanie nie jest działaniem w \(\mathbb{N}\): \(1-2=-1\notin\mathbb{N}\).
+  dodatkowo: |
+    \((\mathbb{Z},-)\), \((\mathbb{Q},-)\) i \((\mathbb{R},-)\) są grupoidami.
+  zrodlo: |
+    Wykład 2, Przykład 1
+  tagi: [wyklad::02, kol::1]
+
+- id: A.q-przesuniete.rachunek
+  typ: rachunek
+  pytanie: |
+    W grupie \((\mathbb{Q},\star)\), gdzie \(a\star b=a+b-3\): jaki jest element neutralny i element odwrotny do \(a\)?
+  odpowiedz: |
+    \(e=3\), \(a^{-1}=6-a\).
+  zrodlo: |
+    Wykład 2, Przykład 4
+  kotwica: A-p1
+  tagi: [wyklad::02, kol::1]
+  weryfikacja: |
+    a, x = symbols('a x')
+    op = lambda u, v: u + v - 3
+    assert solve(Eq(op(a, x), a), x) == [3]
+    assert solve(Eq(op(a, x), 3), x) == [6 - a]
