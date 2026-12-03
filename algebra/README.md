@@ -76,5 +76,7 @@ Treść.
 - Każde pole tekstowe w YAML zapisuj jako blok `|`.
 - Luka obejmuje cały wzór albo sam tekst. Wewnątrz luki nie może być `}}`.
 - Na telefonie mieści się około 358 px treści. Długie wzory łam przez `aligned`, a w jednej linii tekstu stosuj macierze najwyżej 4×4.
+- Wzór wyświetlany zawsze w trzech liniach: `$$` / wzór / `$$`. Jednoliniowe `$$…$$` renderuje się jak wzór w tekście.
+- Rachunek dłuższy niż pół linii zapisuj jako `$$\begin{aligned}…\end{aligned}$$` i każde „=” przenoś do nowej linii (`&\quad=`). Długie wzory w tekście łamią się na telefonie w połowie wyrażenia.
 - Notacja jak na wykładzie: `\operatorname{rz}`, `\operatorname{lin}`, $X(K)$, $M_{m\times n}(K)$, $D_{ij}$, $\arg z\in[0,2\pi)$.
 - Zadania w lekcjach to własne warianty zadań z list, a nie gotowe rozwiązania list.

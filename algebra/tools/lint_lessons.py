@@ -65,6 +65,11 @@ def lint_lessons(errors, warns, math_jobs):
         body_start = text[:m.end()].count('\n')
         body = text[m.end():]
 
+        # $$…$$ w jednej linii remark-math traktuje jak wzór w tekście (łamie się, nie jest wyśrodkowany)
+        for i, line in enumerate(body.split('\n')):
+            if re.match(r'^\s*\$\$.+\$\$\s*$', line):
+                E('wzór wyświetlany pisz w trzech liniach: $$ / wzór / $$', body_start + i + 1)
+
         # wzory
         sources = [(f'tldr[{i}]', t) for i, t in enumerate(tldr)] + [('treść', body)]
         for where, s in sources:

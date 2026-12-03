@@ -1,11 +1,11 @@
 {
   "file": "/algebra/Algebra.apkg",
-  "notes": 6,
-  "cards": 7,
+  "notes": 51,
+  "cards": 64,
   "perBlok": {
-    "A": 7
+    "A": 64
   },
-  "sourceHash": "9761a74a165c6dd555b5eb068aa607a54dd3c574153be391861b071cd6888260",
+  "sourceHash": "6c46cfa730a224af6e0a123e43b9b68a60d4d428b22ec987ba18f60b342b9d98",
   "built": "2026-12-03",
   "sources": [
     "algebra/karty/A_struktury.yaml"
