@@ -4,18 +4,30 @@
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.25.0",
-  "engines": { "node": ">=22.23.4" },
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "preview:worker": "pnpm build && wrangler dev",
-    "test": "node verify.mjs",
+    "test": "node verify.mjs && node verify-algebra.mjs",
     "deploy": "pnpm build && wrangler deploy",
-    "deploy:check": "pnpm build && wrangler deploy --dry-run"
+    "deploy:check": "pnpm build && wrangler deploy --dry-run",
+    "algebra:lint": "python3 algebra/tools/lint.py",
+    "algebra:deck": "python3 algebra/tools/build_deck.py",
+    "algebra:check": "ALGEBRA_SZKICE=1 astro build && ALGEBRA_SZKICE=1 node verify-algebra.mjs --dist && python3 algebra/tools/site_check.py"
   },
   "devDependencies": {
+    "@astrojs/markdown-remark": "^7.3.10",
     "astro": "7.4.5",
+    "katex": "^0.16.47",
+    "mathjax-full": "^3.2.2",
+    "rehype-katex": "^7.0.1",
+    "remark-directive": "^4.0.0",
+    "remark-math": "^6.0.0",
+    "unist-util-visit": "^5.2.0",
     "wrangler": "4.157.0"
   }
 }

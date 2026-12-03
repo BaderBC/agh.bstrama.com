@@ -1,6 +1,6 @@
 # agh.bstrama.com
 
-Strona główna jest pod `/`, kurs i testy BHP pod `/bhp`.
+Strona główna jest pod `/`, kurs i testy BHP pod `/bhp`, a kurs algebry z fiszkami Anki pod `/algebra` (szczegóły: [algebra/README.md](algebra/README.md)).
 
 Astro + pnpm + Cloudflare Workers Static Assets. Interakcje w zwykłym JavaScripcie. Bez Reacta i bazy danych.
 
@@ -51,7 +51,7 @@ W CI ustaw `CLOUDFLARE_ACCOUNT_ID` oraz `CLOUDFLARE_API_TOKEN` jako sekrety, a n
 - `wrangler.jsonc` – konfiguracja Cloudflare Workers.
 - `audit/report.json` – indywidualny audyt 180 pytań i 12 lekcji oraz wyniki przeglądów całości.
 
-Astro buduje pliki statyczne. Adapter `@astrojs/cloudflare` nie jest potrzebny przy tym sposobie wdrożenia. Nie ma kroku generowania danych Pythonem ani ręcznej edycji `dist/`.
+Astro buduje pliki statyczne. Adapter `@astrojs/cloudflare` nie jest potrzebny przy tym sposobie wdrożenia. Build nie uruchamia Pythona ani nie edytuje ręcznie `dist/`. Talię Anki algebry (`public/algebra/Algebra.apkg`) buduje się osobno przez `pnpm algebra:deck` i commituje razem z kartami, a `pnpm test` sprawdza, czy jest aktualna.
 
 Postęp zapisuje się w localStorage pod kluczem `bhp-jutro-v2`. Po audycie pytań przenoszone są oznaczenia ukończonych lekcji. Dawne odpowiedzi i wyniki pozostają pod kluczem `bhp-jutro-v1`; nie są przypisywane do zmienionych pytań. Przeglądarka przechowuje dane osobno dla każdej domeny.
 

@@ -1,0 +1,61 @@
+---
+import Layout from '../layouts/AlgebraLayout.astro';
+import { bloki, deckInfo, kolLabel, lessons } from '../lib/algebra/data.js';
+
+const available = new Map((await lessons()).map((l) => [l.data.blok, l]));
+const deck = deckInfo();
+const list = bloki.filter((b) => b.blok !== 'X' || available.has('X'));
+---
+
+<Layout title="Algebra – kurs od zera" description="Lekcje, zadania z rozwiązaniami i fiszki Anki do algebry (AGH, MTM).">
+  <h1>Algebra</h1>
+  <p class="alg-lead">Cały materiał z wykładów i list zadań: lekcja → zadania z rozwiązaniami → fiszki do codziennej powtórki.</p>
+
+  <ol class="alg-steps">
+    <li><b>Przeczytaj lekcję</b> i przejdź przykłady rozwiązane krok po kroku.</li>
+    <li><b>Zrób zadania</b> sam, rozwiązanie odsłaniaj dopiero po próbie.</li>
+    <li><b>Powtarzaj fiszki</b> w Anki codziennie (talia na dole strony).</li>
+  </ol>
+
+  <h2 class="alg-h2">Lekcje</h2>
+  <div class="lesson-list">
+    {list.map((b) => {
+      const l = available.get(b.blok);
+      const inner = (
+        <>
+          <span class="row-index">{b.blok}</span>
+          <span class="alg-row-title">{b.tytul}{l?.data.szkic && <span class="alg-draft"> szkic</span>}</span>
+          <span class="alg-row-meta">{l ? `${l.data.minuty} min · ${kolLabel(b.kolokwium)}` : 'wkrótce'}</span>
+          <span class="done alg-done" aria-label="Przerobiona">✓</span>
+        </>
+      );
+      return l ? (
+        <a class="lesson-row alg-row" href={`/algebra/${b.slug}`} data-lesson-row={b.slug}>{inner}</a>
+      ) : (
+        <div class="lesson-row alg-row alg-soon">{inner}</div>
+      );
+    })}
+  </div>
+
+  <h2 class="alg-h2" id="fiszki">Fiszki Anki</h2>
+  {deck ? (
+    <div class="alg-deck">
+      <a class="button" href={deck.file} download>Pobierz talię (.apkg)</a>
+      <span class="muted">{deck.cards} kart · aktualizacja {deck.built}</span>
+    </div>
+  ) : (
+    <p class="muted">Talia pojawi się razem z pierwszą lekcją.</p>
+  )}
+  <ul class="alg-notes">
+    <li>Otwórz plik w Anki (komputer, AnkiDroid lub AnkiMobile): Plik → Importuj.</li>
+    <li>Po aktualizacji pobierz i zaimportuj talię jeszcze raz: karty się poprawią, a postępy zostaną.</li>
+    <li>Każdy blok to osobna podtalia, więc możesz uczyć się tylko tego, co jest na najbliższym kolokwium.</li>
+  </ul>
+
+  <h2 class="alg-h2">Zaliczenie</h2>
+  <ul class="alg-notes">
+    <li>Dwa kolokwia; obecność obowiązkowa.</li>
+    <li>Co najmniej 50% punktów to zaliczenie, poniżej 30% brak zaliczenia, a pomiędzy decyduje aktywność na ćwiczeniach.</li>
+    <li>Dwa terminy poprawkowe na tych samych zasadach.</li>
+  </ul>
+</Layout>
